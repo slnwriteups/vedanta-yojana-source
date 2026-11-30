@@ -1297,6 +1297,19 @@
           "warnings": 15
         }
       }
+    },
+    {
+      "checkedAt": "2026-11-30T13:45:03.244Z",
+      "trigger": "weekly",
+      "pages": 548,
+      "errors": 0,
+      "warnings": 15,
+      "byCheck": {
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        }
+      }
     }
   ]
 }
