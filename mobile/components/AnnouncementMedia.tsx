@@ -1,15 +1,21 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ComponentType } from "react";
 import { Image, Linking, Pressable, StyleSheet, Text, View } from "react-native";
+import { requireOptionalNativeModule } from "expo";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { announcementMediaUrl, type Announcement } from "../../content-lib/announcements.ts";
 import { radius, spacing, typography, useTheme } from "../theme";
 import { useT } from "../ui-strings.ts";
 
 /**
- * An announcement's poster and video. The poster is shown at its own
- * proportions; the video opens in the device's player, so no native video
- * module is needed and this ships by over-the-air update.
+ * Builds that carry the ExpoVideo native module (expo-video) play the
+ * video inside the announcement. Older installs, which an over-the-air
+ * update also reaches, lack it -- importing expo-video there would crash --
+ * so they keep a button that opens the video in the device's player.
  */
+const InlineVideo: ComponentType<{ uri: string; label: string }> | null =
+  requireOptionalNativeModule("ExpoVideo") !== null ? require("./AnnouncementVideo").AnnouncementVideo : null;
+
+/** An announcement's poster and video. The poster is shown at its own proportions. */
 export function AnnouncementMedia({ announcement }: { announcement: Announcement }) {
   const theme = useTheme();
   const t = useT();
@@ -29,7 +35,9 @@ export function AnnouncementMedia({ announcement }: { announcement: Announcement
   if (!image && !video) return null;
   return (
     <View style={styles.media}>
-      {video ? (
+      {video && InlineVideo ? (
+        <InlineVideo uri={announcementMediaUrl(video.src)} label={t("whatsNewWatchVideo")} />
+      ) : video ? (
         <Pressable
           onPress={() => void Linking.openURL(announcementMediaUrl(video.src))}
           accessibilityRole="link"

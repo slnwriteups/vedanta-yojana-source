@@ -69,7 +69,8 @@ function offlineResponse() {
 async function networkFirst(request, cacheName, cacheKey = request) {
   const cache = await caches.open(cacheName);
   const network = fetch(request).then(async (response) => {
-    if (response.ok && response.type === "basic") await cache.put(cacheKey, response.clone());
+    // Failing to keep a copy must never cost the reader the response itself.
+    if (response.ok && response.type === "basic") await cache.put(cacheKey, response.clone()).catch(() => {});
     return response;
   });
   const keptCopy = () => cache.match(cacheKey, { ignoreSearch: true });
@@ -109,6 +110,9 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
   if (url.pathname.startsWith(`${SCOPE_PATH}/_ping`)) return;
+  // Video and audio are fetched in Range pieces (206 Partial Content), which
+  // the Cache API cannot store; leave them to the browser.
+  if (request.headers.has("range")) return;
 
   if (isPasuramPdf(url)) {
     // Keyed without the query string, so one kept copy per Pasuram.
