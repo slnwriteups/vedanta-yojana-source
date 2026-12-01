@@ -110,11 +110,20 @@ const SAME_DAY_EQUIVALENTS: Array<{ name: string; published: string; when: strin
  * Sravana Vratam days); the Ashramam's general rule for either is not yet
  * established, so years it hasn't published keep the engine's rule.
  */
-export const PUBLISHED_DATE_GOVERNS: ReadonlySet<string> = new Set(["Commencement of Navaratri Puja", "Sravana Vratam"]);
+export const PUBLISHED_DATE_GOVERNS: ReadonlySet<string> = new Set([
+  "Commencement of Navaratri Puja",
+  "Sravana Vratam",
+  // The Ashramam's own acharyas, which the engine also computes (from
+  // andavan.org): where a star falls twice in the month the Ashramam's
+  // day decides -- Gopalarya on 17 Oct 2026, not the engine's 20 Sep.
+  "Srimad Akkur Andavan Sri Srinivasa Mahadesikan Tirunakshatram",
+  "Tirukkudantai Desikan Srigopalarya Mahadesikan Tirunakshatram",
+  "Srimad Tirutturaippundi Andavan Srinivasa Ramanuja Mahadesikan Tirunakshatram",
+]);
 
 /**
  * Published observances the engine doesn't compute, so nothing to pair
- * them with: the Ashramam's acharyas and its own observances. A test
+ * them with: the Ashramam's own observances. A test
  * requires every published name to be here or a value of EQUIVALENTS,
  * so a new issue's names are always classified.
  */
@@ -137,9 +146,6 @@ export const ASHRAMAM_ONLY_OBSERVANCES: ReadonlySet<string> = new Set([
   "Kadai Mugam",
   "Mudavan Muzhukku",
   "Naraka Chaturdasi Snanam",
-  "Srimad Akkur Andavan Sri Srinivasa Mahadesikan Tirunakshatram",
-  "Tirukkudantai Desikan Srigopalarya Mahadesikan Tirunakshatram",
-  "Srimad Tirutturaippundi Andavan Srinivasa Ramanuja Mahadesikan Tirunakshatram",
 ]);
 
 /**

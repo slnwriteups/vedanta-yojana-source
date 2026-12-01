@@ -812,10 +812,123 @@ function azhagiyasingar(pattam: number): string {
 for (const [pattam, tamilMonth, nakshatra] of AZHAGIYASINGAR_STARS) {
   STAR_FESTIVALS.push({ name: `${azhagiyasingar(pattam)} Tirunakshatram`, tamilMonth, nakshatra });
 }
-STAR_FESTIVALS.push(
-  { name: `${azhagiyasingar(46)} Ashrama Sweekaram`, tamilMonth: 0, nakshatra: 14 },
-  { name: `${azhagiyasingar(45)} Ashrama Sweekaram`, tamilMonth: 6, nakshatra: 25 }
-);
+/** Ashrama Sweekarams: [pattam, Tamil month, nakshatram]. */
+const AZHAGIYASINGAR_ASHRAMAMS: Array<[number, number, number]> = [
+  [46, 0, 14],
+  [45, 6, 25],
+];
+for (const [pattam, tamilMonth, nakshatra] of AZHAGIYASINGAR_ASHRAMAMS) {
+  STAR_FESTIVALS.push({ name: `${azhagiyasingar(pattam)} Ashrama Sweekaram`, tamilMonth, nakshatra });
+}
+
+/**
+ * The Brahmatantra Swatantra Parakala Swamis (the pontiffs of Sri
+ * Parakala Mutt, 1st–36th), from the Mutt's lineage page
+ * (parakalamatham.org, "Lineage from Prakrta Acharya to Perumal"). Only
+ * the swamis whose tirunakshatram the page gives are listed; it gives no
+ * date for any Ashrama Sweekaram beyond the year.
+ *
+ * Given by solar (Tamil) month: [pattam, Tamil month, nakshatram].
+ */
+const PARAKALA_SOLAR_STARS: Array<[number, number, number]> = [
+  [1, 5, 21], // Purattasi, Sravanam
+  [25, 0, 3], // Mesha, Rohini
+  [36, 0, 26], // Mesha, Revathi
+];
+
+/**
+ * Given by lunar (amanta, Chandramana) month, as the Mutt reckons them:
+ * [pattam, lunar month (0 Chaitra), nakshatram, paksha or null]. The
+ * 27th is left out: the page's "Shravana, Shukla, Phalguni" (the owner
+ * reads it as his peetarohanam, 1829) doesn't say Purva or Uttara
+ * Phalguni, and both fall in Shravana Shukla every year (3 and 4 Aug
+ * 1829 at Mysore), so no calculation settles it. Add him as "27th
+ * Parakala Swami Peetarohanam" once the Mutt's tithi or the star's
+ * Tamil/Kannada name is found.
+ */
+const PARAKALA_LUNAR_STARS: Array<[number, number, number, "shukla" | "krishna" | null]> = [
+  [21, 1, 5, "shukla"], // Vaishaka, Shukla, Tiruvadirai
+  [28, 3, 19, "shukla"], // Ashada, Shukla/Poornima, Poorada
+  [29, 8, 0, "shukla"], // Margashirsha, Shukla, Asvini
+  [30, 1, 15, "shukla"], // Vaishaka, Shukla/Poornima, Vishaka
+  [31, 2, 21, "krishna"], // Jyeshta, Krishna Panchami, Tiruvona
+  [33, 3, 6, null], // Aashada, Punarvasu
+];
+
+function parakalaSwami(pattam: number): string {
+  return `${ordinal(pattam)} Parakala Swami Tirunakshatram`;
+}
+
+/**
+ * Whether nakshatram occurrence `segment` is the one kept in nija lunar
+ * month `month`, reckoned as the nakshatram begins. A star falls once in
+ * most months, and that is the day, whatever the paksha (in 2026
+ * Vishakha begins just after Vaishaka Poornima ends). When it falls
+ * twice, the occurrence in the given paksha is kept, else the second.
+ */
+function isParakalaStar(segment: Segment, month: number, paksha: "shukla" | "krishna" | null): boolean {
+  const inMonth = (ms: number) => {
+    const m = lunarMonthAt(ms + MS_PER_MINUTE);
+    return m.index === month && !m.adhika;
+  };
+  if (!inMonth(segment.start)) return false;
+  const pakshaOf = (s: Segment) => (tithiAt(s.start + MS_PER_MINUTE).index < 15 ? "shukla" : "krishna");
+  // The same nakshatram one sidereal month (27.32 days) away.
+  const occurrence = (direction: 1 | -1): Segment => {
+    const s = nakshatraAt((segment.start + segment.end) / 2 + direction * 27.32 * MS_PER_DAY);
+    if (s.index === (segment.index + 26) % 27) return nakshatraAt(s.end + MS_PER_MINUTE);
+    if (s.index === (segment.index + 1) % 27) return nakshatraAt(s.start - MS_PER_MINUTE);
+    return s;
+  };
+  const earlier = occurrence(-1);
+  const later = occurrence(1);
+  const other = [earlier, later].find((s) => s.index === segment.index && inMonth(s.start));
+  if (!other) return true;
+  const isSecond = other === earlier;
+  if (paksha && pakshaOf(segment) !== pakshaOf(other)) return pakshaOf(segment) === paksha;
+  return isSecond;
+}
+
+for (const [pattam, tamilMonth, nakshatra] of PARAKALA_SOLAR_STARS) {
+  STAR_FESTIVALS.push({ name: parakalaSwami(pattam), tamilMonth, nakshatra });
+}
+
+/**
+ * The acharyas of Srirangam Srimad Andavan Ashramam, from andavan.org
+ * ("Our Present Acharya", "Our Previous Acharyas" and each acharya's
+ * page): [name, Tamil month, nakshatram]. The three the Ashramam's Pādukā
+ * prints are named as it prints them, so the two lists merge.
+ */
+const ANDAVAN_STARS: Array<[string, number, number]> = [
+  ["Sri Sakshat Swami Tirunakshatram", 0, 5], // Chittirai Thiruvadhirai
+  ["Tirukkudantai Desikan Srigopalarya Mahadesikan Tirunakshatram", 5, 19], // Purattasi Pooradam
+  ["Srimad Vazhuthur Andavan Sri Vedanta Ramanuja Mahadesikan Tirunakshatram", 4, 24], // Avani Purattathi
+  ["Srimad Tirutturaippundi Andavan Srinivasa Ramanuja Mahadesikan Tirunakshatram", 6, 25], // Aippasi Uthirattathi
+  ["Srimad Periandavan Sri Srinivasa Mahadesikan Tirunakshatram", 10, 7], // Masi Pusam
+  ["Srimad Chinnandavan Sri Paduka Sevaka Ramanuja Mahadesikan Tirunakshatram", 7, 9], // Karthigai Magam
+  ["Srimad Kadanthethi Andavan Sri Srinivasa Ramanuja Mahadesikan Tirunakshatram", 4, 18], // Avani Mulam
+  ["Srimad Nammandavan Sri Vedanta Ramanuja Mahadesikan Tirunakshatram", 4, 24], // Avani Purattathi
+  ["Srimad Akkur Andavan Sri Srinivasa Mahadesikan Tirunakshatram", 5, 25], // Purattasi Uthirattathi
+  ["Srimad Thenbirai Andavan Sri Ranganatha Mahadesikan Tirunakshatram", 4, 26], // Avani Revati
+  ["Srimad Tirukkudantai Andavan Sri Vedanta Ramanuja Mahadesikan Tirunakshatram", 11, 7], // Panguni Pusam
+  ["Srimad Mysore Andavan Srinivasa Ramanuja Mahadesikan Tirunakshatram", 4, 11], // Avani Uthiram
+  ["Srimad Srimushnam Andavan Sri Rangaramanuja Mahadesikan Tirunakshatram", 1, 5], // Vaikasi Thiruvadhirai
+  ["Srimad Andavan Srivaraha Mahadesikan Tirunakshatram", 9, 20], // Thai Uthiradam (present acharya)
+  // Ashrama Sweekarams: the star at Srirangam's sunrise on the sannyasa day
+  // the page gives (the engine's, where the page names no star).
+  // 6 Dec 1781: Karthigai, Krishna Panchami -- Ayilyam.
+  ["Tirukkudantai Desikan Srigopalarya Mahadesikan Ashrama Sweekaram", 7, 8],
+  // 6 Nov 1946: the 21st day of Aippasi -- Uthirattathi.
+  ["Srimad Thenbirai Andavan Sri Ranganatha Mahadesikan Ashrama Sweekaram", 6, 25],
+  // 5 April 1963: Panguni, Shukla Dvadashi, Makam (as the page gives).
+  ["Srimad Tirukkudantai Andavan Sri Vedanta Ramanuja Mahadesikan Ashrama Sweekaram", 11, 9],
+  // 1 June 1989: Vaikasi 19 -- Aswini.
+  ["Srimad Srimushnam Andavan Sri Rangaramanuja Mahadesikan Ashrama Sweekaram", 1, 0],
+];
+
+for (const [name, tamilMonth, nakshatra] of ANDAVAN_STARS) {
+  STAR_FESTIVALS.push({ name, tamilMonth, nakshatra });
+}
 
 /** Aradhanams, by the sraddha rule: [pattam, Tamil month, tithi]. */
 const ARADHANAMS: Array<[number, number, number]> = [
@@ -832,6 +945,7 @@ export const FESTIVAL_NAMES: readonly string[] = Array.from(
     ...TAMIL_MONTH_TITHI_FESTIVALS.map((f) => f.name),
     ...STAR_FESTIVALS.map((f) => f.name),
     ...ARADHANAMS.map(([pattam]) => `${azhagiyasingar(pattam)} Aradhanam`),
+    ...PARAKALA_LUNAR_STARS.map(([pattam]) => parakalaSwami(pattam)),
     "Sravanam",
     "Rohini",
     "Swathi",
@@ -1040,6 +1154,9 @@ function starFestivalsOn(cal: SunCalendar, d: number): string[] {
     // Karthigai Deepam: Krittika at sunrise in Karthigai.
     if (segment.index === 2 && starMonth === 7 && dayAtPoint(cal, segment, "sunrise") === d) names.push("Karthigai Deepam");
     if (dayOfStar(cal, segment) !== d) continue;
+    for (const [pattam, month, nakshatra, paksha] of PARAKALA_LUNAR_STARS) {
+      if (nakshatra === segment.index && isParakalaStar(segment, month, paksha)) names.push(parakalaSwami(pattam));
+    }
     const rules = STAR_FESTIVALS.filter((rule) => rule.nakshatra === segment.index && rule.tamilMonth === starMonth);
     if (rules.length === 0 || recursInSameTamilMonth(cal, segment, starMonth)) continue;
     for (const rule of rules) {
@@ -1085,8 +1202,57 @@ function festivalsOn(cal: SunCalendar, d: number): string[] {
   if (punyakalamRasiOn(cal, d - 1) === 9) names.push("Kanu Pandigai");
 
   // Mahalaya Amavasya is itself the month's Amavasya tarpanam.
-  const unique = Array.from(new Set(names));
+  const unique = withInstitutionDays(cal, d, Array.from(new Set(names)));
   return unique.includes("Mahalaya Amavasya") ? unique.filter((name) => name !== "Amavasya Tarpanam") : unique;
+}
+
+/**
+ * Each institution's acharya days are kept on the date the institution
+ * reckons for its own place, so all of India sees one date (the day can
+ * otherwise move with a few minutes' difference in sunrise): Sri Ahobila
+ * Mutt's at Chennai (its printed calendar's place), Sri Parakala Mutt's at
+ * Mysore, Srimad Andavan Ashramam's at Srirangam (the Pādukā's place).
+ * A place on another clock keeps its own sunrise.
+ */
+type Institution = "ahobila" | "parakala" | "andavan";
+
+const INSTITUTION_PLACES: Record<Institution, PanchangamPlace> = {
+  ahobila: { latitude: 13.08, longitude: 80.27, timeZone: "Asia/Kolkata" },
+  parakala: { latitude: 12.2958, longitude: 76.6394, timeZone: "Asia/Kolkata" },
+  andavan: { latitude: 10.8625, longitude: 78.6896, timeZone: "Asia/Kolkata" },
+};
+
+const INSTITUTION_OF = new Map<string, Institution>([
+  ["Sri Adivan Satagopa Jeeyar", "ahobila"],
+  ...AZHAGIYASINGAR_STARS.map(([pattam]): [string, Institution] => [`${azhagiyasingar(pattam)} Tirunakshatram`, "ahobila"]),
+  ...AZHAGIYASINGAR_ASHRAMAMS.map(([pattam]): [string, Institution] => [`${azhagiyasingar(pattam)} Ashrama Sweekaram`, "ahobila"]),
+  ...ARADHANAMS.map(([pattam]): [string, Institution] => [`${azhagiyasingar(pattam)} Aradhanam`, "ahobila"]),
+  ...PARAKALA_SOLAR_STARS.map(([pattam]): [string, Institution] => [parakalaSwami(pattam), "parakala"]),
+  ...PARAKALA_LUNAR_STARS.map(([pattam]): [string, Institution] => [parakalaSwami(pattam), "parakala"]),
+  ...ANDAVAN_STARS.map(([name]): [string, Institution] => [name, "andavan"]),
+]);
+
+/** Each institution's place's calendar, shared across computations (the day memo stays small: only days viewed). */
+const institutionCalendars = new Map<Institution, SunCalendar>();
+function institutionCalendar(institution: Institution): SunCalendar {
+  let cal = institutionCalendars.get(institution);
+  if (!cal) institutionCalendars.set(institution, (cal = new SunCalendar(INSTITUTION_PLACES[institution])));
+  return cal;
+}
+
+/** On Indian time, `names` with each acharya day replaced by the one its institution's place keeps on day `d`. */
+function withInstitutionDays(cal: SunCalendar, d: number, names: string[]): string[] {
+  const { timeZone } = cal.place;
+  if (timeZone !== "Asia/Kolkata" && timeZone !== "Asia/Calcutta") return names;
+  const own = names.filter((name) => !INSTITUTION_OF.has(name));
+  const institutional = new Set<string>();
+  for (const institution of Object.keys(INSTITUTION_PLACES) as Institution[]) {
+    const ref = institutionCalendar(institution);
+    for (const name of [...starFestivalsOn(ref, d), ...tithiFestivalsOn(ref, d)]) {
+      if (INSTITUTION_OF.get(name) === institution) institutional.add(name);
+    }
+  }
+  return [...own, ...institutional];
 }
 
 // ---------------------------------------------------------------------------
