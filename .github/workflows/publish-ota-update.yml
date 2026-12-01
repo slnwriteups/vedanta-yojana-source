@@ -72,7 +72,7 @@ jobs:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
           COMMIT_SUBJECT: ${{ github.event.head_commit.message || 'Manual OTA publish' }}
         run: |
-          RUNTIME="android $(node -p "require('./app.json').expo.version"), ios $(node -p "require('./app.json').expo.ios.version || require('./app.json').expo.version")"
+          RUNTIME="android $(node -p "require('./app.json').expo.version"), ios $(node -p "const e = require('./app.json').expo; e.ios.runtimeVersion || e.ios.version || e.version")"
           # Skips rather than fails when the credential is absent, the same
           # convention as deploy-request-analytics.yml: a visible warning,
           # not a red X on every merge until the secret exists.
