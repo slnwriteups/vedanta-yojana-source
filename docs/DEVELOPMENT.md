@@ -216,6 +216,12 @@ the workflow is ever narrowed to one:
   the app asks for once (see `autoEnableNotifications` in
   `services/pushNotifications.ts`), and readers turn them off in the
   phone's settings; there is no in-app switch.
+  The What's New video works the same way: builds that carry
+  `expo-video` play it inside the announcement
+  (`mobile/components/AnnouncementVideo.tsx`), and older builds, which
+  lack its native module, show a button that opens it in the device's
+  player instead (`mobile/components/AnnouncementMedia.tsx`;
+  `mobile/tests/announcement-video.test.ts` keeps the import guarded).
 - **Baseline:** v16 is the first OTA-enabled build (EAS build
   `1f5e3c13-39f7-4766-82ba-57712d373153`, production-signed). v15 and
   earlier have OTA disabled and must be upgraded to v16 by installing

@@ -101,7 +101,8 @@
       ],
       "./plugins/with-gradle-jvm-args.js",
       "./plugins/with-android-multi-window.js",
-      "expo-notifications"
+      "expo-notifications",
+      "expo-video"
     ],
     "extra": {
       "router": {},
