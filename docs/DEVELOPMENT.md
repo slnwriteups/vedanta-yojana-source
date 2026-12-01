@@ -185,7 +185,11 @@ the workflow is ever narrowed to one:
   `appVersion`, so the runtime is `1.0.3` on Android and `1.1.0` on iOS
   (`expo.ios.version`); update URL
   `https://u.expo.dev/fd9baa2d-92be-4e6f-88d4-9c9830516db1`; channel
-  `production` (`mobile/eas.json`); the app checks for an update on
+  `production` (`mobile/eas.json`). iOS 1.3.1 (build for in-app video)
+  pins `expo.ios.runtimeVersion` to `1.3.0`: the App Store needs a new
+  version string for every release, but keeping the runtime lets the
+  same updates reach both iOS 1.3.0 and 1.3.1 installs (the JavaScript
+  checks for native modules a build may lack); the app checks for an update on
   every launch and applies a downloaded update on the next restart.
 - **What OTA carries:** the JavaScript bundle and everything compiled
   into it — the interface strings, all Divya Desam records (including
