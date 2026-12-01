@@ -126,11 +126,40 @@ export function WhatsNewList({
           </div>
           <h3 className="mt-2 font-semibold">{announcement.title}</h3>
           <p className="mt-1 whitespace-pre-line text-sm text-[var(--muted)]">{announcement.body}</p>
+          <AnnouncementMedia announcement={announcement} />
           {announcement.link ? <AnnouncementLink {...announcement.link} /> : null}
           {markSeen && announcement.body.length > 1000 ? <ExitAnnouncementButton /> : null}
         </li>
       ))}
     </ul>
+  );
+}
+
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const mediaUrl = (src: string) => (src.startsWith("/") ? `${BASE_PATH}${src}` : src);
+
+/** The notice's poster and video, side by side on wide screens, stacked on phones. */
+function AnnouncementMedia({ announcement }: { announcement: Announcement }) {
+  const { image, video } = announcement;
+  if (!image && !video) return null;
+  return (
+    <div className="mt-3 grid gap-3 sm:grid-cols-2">
+      {video ? (
+        // "#t=0.5" makes browsers that skip preloading (iOS Safari) show a frame instead of black.
+        <video
+          controls
+          playsInline
+          preload="metadata"
+          src={`${mediaUrl(video.src)}#t=0.5`}
+          className="max-h-[70vh] w-full rounded-md bg-black object-contain"
+        />
+      ) : null}
+      {image ? (
+        <a href={mediaUrl(image.src)} target="_blank" rel="noopener noreferrer">
+          <img src={mediaUrl(image.src)} alt={image.alt} loading="lazy" className="max-h-[70vh] w-full rounded-md object-contain" />
+        </a>
+      ) : null}
+    </div>
   );
 }
 

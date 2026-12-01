@@ -1,6 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import {
+  announcementMediaUrl,
   formatAnnouncementDate,
   sortAnnouncements,
   announcementLocalDate,
@@ -101,6 +104,32 @@ test("parseAnnouncements only accepts site paths and https links", () => {
   }
   assert.ok(parseAnnouncements({ announcements: [entry({ link: { href: "/library", label: "Library" } })] }));
   assert.ok(parseAnnouncements({ announcements: [entry({ link: { href: "https://example.com", label: "x" } })] }));
+});
+
+test("parseAnnouncements keeps an image and a video on our site or https, and rejects anything else", () => {
+  const [withMedia] = parseAnnouncements({
+    announcements: [entry({ image: { src: "/announcements/p.jpg", alt: "Poster" }, video: { src: "https://example.com/v.mp4" } })],
+  })!;
+  assert.deepEqual(withMedia.image, { src: "/announcements/p.jpg", alt: "Poster" });
+  assert.deepEqual(withMedia.video, { src: "https://example.com/v.mp4" });
+  for (const src of ["javascript:alert(1)", "http://example.com/p.jpg", "data:image/png;base64,x", "//evil.example/p.jpg", ""]) {
+    assert.equal(parseAnnouncements({ announcements: [entry({ image: { src, alt: "x" } })] }), null, `image ${src}`);
+    assert.equal(parseAnnouncements({ announcements: [entry({ video: { src } })] }), null, `video ${src}`);
+  }
+  assert.equal(parseAnnouncements({ announcements: [entry({ image: { src: "/p.jpg" } })] }), null, "image needs alt text");
+});
+
+test("announcementMediaUrl makes site paths absolute for the app", () => {
+  assert.equal(announcementMediaUrl("/announcements/p.jpg"), "https://vedantayojana.org/announcements/p.jpg");
+  assert.equal(announcementMediaUrl("https://example.com/v.mp4"), "https://example.com/v.mp4");
+});
+
+test("every announcement image and video on our site exists in public/", () => {
+  for (const { image, video } of loadAnnouncements()) {
+    for (const src of [image?.src, video?.src]) {
+      if (src?.startsWith("/")) assert.ok(existsSync(join("public", src)), `missing public${src}`);
+    }
+  }
 });
 
 test("localizeAnnouncement falls back to English field by field", () => {

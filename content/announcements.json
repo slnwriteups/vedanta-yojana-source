@@ -14,6 +14,13 @@
         "href": "/divya-desams/tiruvelukkai",
         "label": "About Tiruvelukkai"
       },
+      "image": {
+        "src": "/announcements/tiruvelukkai-poster.jpg",
+        "alt": "Poster for the Sri Thiruvēlukkai Temple Development Kainkaryam, with the Trust's bank details"
+      },
+      "video": {
+        "src": "/announcements/tiruvelukkai-video.mp4"
+      },
       "translations": {
         "ta": {
           "title": "தயவுசெய்து காஞ்சிபுரம் திருவெலுக்கை கோயிலைப் புனரமைக்க உதவுங்கள்",

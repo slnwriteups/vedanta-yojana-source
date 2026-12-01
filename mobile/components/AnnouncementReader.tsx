@@ -5,6 +5,7 @@ import { formatAnnouncementDate, type Announcement } from "../../content-lib/ann
 import { layout, spacing, typography, useTheme } from "../theme";
 import { useT } from "../ui-strings.ts";
 import { Section } from "./Section";
+import { AnnouncementMedia } from "./AnnouncementMedia";
 
 /** Native reader uses the already loaded/localized announcement, including offline. */
 export function AnnouncementReader({ announcement, onClose }: {
@@ -29,6 +30,7 @@ export function AnnouncementReader({ announcement, onClose }: {
             <Text style={[styles.date, { color: theme.colors.muted }]}>{formatAnnouncementDate(announcement.date)}</Text>
             <Text accessibilityRole="header" style={[styles.title, { color: theme.colors.foreground }]}>{announcement.title}</Text>
             <Section text={announcement.body} />
+            <AnnouncementMedia announcement={announcement} />
           </View>
         </ScrollView>
       </View>
