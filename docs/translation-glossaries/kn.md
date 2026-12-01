@@ -411,3 +411,6 @@ pārāyaṇam (chanting) = ಪಾರಾಯಣ
 # --- reviewer's preferences, Sahasranaama batch 1 review
 upadesha / teaching / advice (of a sage) = ಉಪದೇಶ
 bed of arrows = ಶರಶಯ್ಯೆ
+
+# --- What's New: Kanchipuram renovation appeal
+bālālayam = ಬಾಲಾಲಯ

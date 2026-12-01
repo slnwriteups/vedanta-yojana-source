@@ -17,6 +17,7 @@ import { useLanguage } from "../language-context.ts";
 import { useT } from "../ui-strings.ts";
 import { readJSON, writeJSON } from "../storage";
 import { AnnouncementReader } from "./AnnouncementReader";
+import { AnnouncementMedia } from "./AnnouncementMedia";
 import { isAnnouncementReadLink } from "../content-lib/announcement-links.ts";
 
 /**
@@ -158,6 +159,7 @@ export function WhatsNewList({
               <Text style={[styles.title, { color: theme.colors.foreground }]}>{announcement.title}</Text>
             </Pressable>
           <Text style={[styles.body, { color: theme.colors.muted }]}>{announcement.body}</Text>
+          <AnnouncementMedia announcement={announcement} />
           {announcement.link ? (
             <Pressable
               onPress={() => openAction(announcement)}

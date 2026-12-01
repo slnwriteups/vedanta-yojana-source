@@ -338,3 +338,6 @@ upadesha / teaching / advice (of a sage) = ఉపదేశం
 bed of arrows = అంపశయ్య
 better rulers / able rulers = ఉత్తమ పరిపాలనా దక్షులు
 best (of means) = శ్రేష్ఠ
+
+# --- What's New: Kanchipuram renovation appeal
+bālālayam = బాలాలయం

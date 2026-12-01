@@ -130,6 +130,7 @@ const UI_STRINGS = {
     te: "అన్ని నవీకరణలను చూడండి",
   },
   whatsNewNewBadge: { en: "New", ta: "புதிது", kn: "ಹೊಸದು", hi: "नया", te: "కొత్తది" },
+  whatsNewWatchVideo: { en: "Watch the video", ta: "காணொளியைப் பாருங்கள்", kn: "ವೀಡಿಯೊ ನೋಡಿ", hi: "वीडियो देखें", te: "వీడియో చూడండి" },
   whatsNewAppTag: { en: "App", ta: "செயலி", kn: "ಆ್ಯಪ್", hi: "ऐप", te: "యాప్" },
   whatsNewWebsiteTag: { en: "Website", ta: "இணையதளம்", kn: "ಜಾಲತಾಣ", hi: "वेबसाइट", te: "వెబ్‌సైట్" },
   resumeButtonLabel: { en: "Resume", ta: "தொடரவும்", kn: "ಮುಂದುವರಿಸಿ", hi: "जारी रखें", te: "కొనసాగించండి" },

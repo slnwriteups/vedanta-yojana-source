@@ -30,6 +30,17 @@ export interface AnnouncementLink {
   label: string;
 }
 
+/** A picture shown with the notice. `src` is a site path ("/announcements/x.jpg") or a full https:// URL. */
+export interface AnnouncementImage {
+  src: string;
+  alt: string;
+}
+
+/** A short video shown with the notice (played on the website, opened in the device's player in the app). */
+export interface AnnouncementVideo {
+  src: string;
+}
+
 export interface AnnouncementTranslation {
   title?: string;
   body?: string;
@@ -52,6 +63,8 @@ export interface Announcement {
   title: string;
   body: string;
   link?: AnnouncementLink;
+  image?: AnnouncementImage;
+  video?: AnnouncementVideo;
   translations?: Partial<Record<AnnouncementLanguage, AnnouncementTranslation>>;
 }
 
@@ -75,6 +88,29 @@ function parseLink(value: unknown): AnnouncementLink | null {
   return { href: value.href, label: value.label };
 }
 
+// Media must live on our site or another https host -- never javascript:, data: or http:.
+function isMediaSrc(value: unknown): value is string {
+  return isNonEmptyString(value) && ((value.startsWith("/") && !value.startsWith("//")) || value.startsWith("https://"));
+}
+
+function parseImage(value: unknown): AnnouncementImage | null {
+  if (!isRecord(value) || !isMediaSrc(value.src) || !isNonEmptyString(value.alt)) return null;
+  return { src: value.src, alt: value.alt };
+}
+
+function parseVideo(value: unknown): AnnouncementVideo | null {
+  if (!isRecord(value) || !isMediaSrc(value.src)) return null;
+  return { src: value.src };
+}
+
+/**
+ * The full URL of an announcement's image or video, for the app, where a
+ * site path has no page origin to resolve against.
+ */
+export function announcementMediaUrl(src: string): string {
+  return src.startsWith("/") ? `https://vedantayojana.org${src}` : src;
+}
+
 function parseTranslations(value: unknown): Announcement["translations"] | null {
   if (!isRecord(value)) return null;
   const result: NonNullable<Announcement["translations"]> = {};
@@ -93,7 +129,7 @@ function parseTranslations(value: unknown): Announcement["translations"] | null 
 
 function parseAnnouncement(value: unknown): Announcement | null {
   if (!isRecord(value)) return null;
-  const { id, date, pinnedUntil, publishAt, platforms, mobilePlatforms, title, body, link, translations } = value;
+  const { id, date, pinnedUntil, publishAt, platforms, mobilePlatforms, title, body, link, image, video, translations } = value;
   if (!isNonEmptyString(id) || !isNonEmptyString(title) || !isNonEmptyString(body)) return null;
   if (typeof date !== "string" || !DATE_PATTERN.test(date) || Number.isNaN(Date.parse(`${date}T00:00:00Z`))) return null;
   if (publishAt !== undefined && (typeof publishAt !== "string" || !PUBLISH_AT_PATTERN.test(publishAt) || !Number.isFinite(Date.parse(publishAt)))) return null;
@@ -104,6 +140,10 @@ function parseAnnouncement(value: unknown): Announcement | null {
 
   const parsedLink = link === undefined ? undefined : parseLink(link);
   if (parsedLink === null) return null;
+  const parsedImage = image === undefined ? undefined : parseImage(image);
+  if (parsedImage === null) return null;
+  const parsedVideo = video === undefined ? undefined : parseVideo(video);
+  if (parsedVideo === null) return null;
   const parsedTranslations = translations === undefined ? undefined : parseTranslations(translations);
   if (parsedTranslations === null) return null;
 
@@ -117,6 +157,8 @@ function parseAnnouncement(value: unknown): Announcement | null {
     title,
     body,
     ...(parsedLink ? { link: parsedLink } : {}),
+    ...(parsedImage ? { image: parsedImage } : {}),
+    ...(parsedVideo ? { video: parsedVideo } : {}),
     ...(parsedTranslations ? { translations: parsedTranslations } : {}),
   };
 }
