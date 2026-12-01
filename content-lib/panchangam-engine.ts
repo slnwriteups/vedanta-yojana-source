@@ -812,10 +812,14 @@ function azhagiyasingar(pattam: number): string {
 for (const [pattam, tamilMonth, nakshatra] of AZHAGIYASINGAR_STARS) {
   STAR_FESTIVALS.push({ name: `${azhagiyasingar(pattam)} Tirunakshatram`, tamilMonth, nakshatra });
 }
-STAR_FESTIVALS.push(
-  { name: `${azhagiyasingar(46)} Ashrama Sweekaram`, tamilMonth: 0, nakshatra: 14 },
-  { name: `${azhagiyasingar(45)} Ashrama Sweekaram`, tamilMonth: 6, nakshatra: 25 }
-);
+/** Ashrama Sweekarams: [pattam, Tamil month, nakshatram]. */
+const AZHAGIYASINGAR_ASHRAMAMS: Array<[number, number, number]> = [
+  [46, 0, 14],
+  [45, 6, 25],
+];
+for (const [pattam, tamilMonth, nakshatra] of AZHAGIYASINGAR_ASHRAMAMS) {
+  STAR_FESTIVALS.push({ name: `${azhagiyasingar(pattam)} Ashrama Sweekaram`, tamilMonth, nakshatra });
+}
 
 /**
  * The Brahmatantra Swatantra Parakala Swamis (the pontiffs of Sri
@@ -1186,8 +1190,57 @@ function festivalsOn(cal: SunCalendar, d: number): string[] {
   if (punyakalamRasiOn(cal, d - 1) === 9) names.push("Kanu Pandigai");
 
   // Mahalaya Amavasya is itself the month's Amavasya tarpanam.
-  const unique = Array.from(new Set(names));
+  const unique = withInstitutionDays(cal, d, Array.from(new Set(names)));
   return unique.includes("Mahalaya Amavasya") ? unique.filter((name) => name !== "Amavasya Tarpanam") : unique;
+}
+
+/**
+ * Each institution's acharya days are kept on the date the institution
+ * reckons for its own place, so all of India sees one date (the day can
+ * otherwise move with a few minutes' difference in sunrise): Sri Ahobila
+ * Mutt's at Chennai (its printed calendar's place), Sri Parakala Mutt's at
+ * Mysore, Srimad Andavan Ashramam's at Srirangam (the Pādukā's place).
+ * A place on another clock keeps its own sunrise.
+ */
+type Institution = "ahobila" | "parakala" | "andavan";
+
+const INSTITUTION_PLACES: Record<Institution, PanchangamPlace> = {
+  ahobila: { latitude: 13.08, longitude: 80.27, timeZone: "Asia/Kolkata" },
+  parakala: { latitude: 12.2958, longitude: 76.6394, timeZone: "Asia/Kolkata" },
+  andavan: { latitude: 10.8625, longitude: 78.6896, timeZone: "Asia/Kolkata" },
+};
+
+const INSTITUTION_OF = new Map<string, Institution>([
+  ["Sri Adivan Satagopa Jeeyar", "ahobila"],
+  ...AZHAGIYASINGAR_STARS.map(([pattam]): [string, Institution] => [`${azhagiyasingar(pattam)} Tirunakshatram`, "ahobila"]),
+  ...AZHAGIYASINGAR_ASHRAMAMS.map(([pattam]): [string, Institution] => [`${azhagiyasingar(pattam)} Ashrama Sweekaram`, "ahobila"]),
+  ...ARADHANAMS.map(([pattam]): [string, Institution] => [`${azhagiyasingar(pattam)} Aradhanam`, "ahobila"]),
+  ...PARAKALA_SOLAR_STARS.map(([pattam]): [string, Institution] => [parakalaSwami(pattam), "parakala"]),
+  ...PARAKALA_LUNAR_STARS.map(([pattam]): [string, Institution] => [parakalaSwami(pattam), "parakala"]),
+  ...ANDAVAN_STARS.map(([name]): [string, Institution] => [name, "andavan"]),
+]);
+
+/** Each institution's place's calendar, shared across computations (the day memo stays small: only days viewed). */
+const institutionCalendars = new Map<Institution, SunCalendar>();
+function institutionCalendar(institution: Institution): SunCalendar {
+  let cal = institutionCalendars.get(institution);
+  if (!cal) institutionCalendars.set(institution, (cal = new SunCalendar(INSTITUTION_PLACES[institution])));
+  return cal;
+}
+
+/** On Indian time, `names` with each acharya day replaced by the one its institution's place keeps on day `d`. */
+function withInstitutionDays(cal: SunCalendar, d: number, names: string[]): string[] {
+  const { timeZone } = cal.place;
+  if (timeZone !== "Asia/Kolkata" && timeZone !== "Asia/Calcutta") return names;
+  const own = names.filter((name) => !INSTITUTION_OF.has(name));
+  const institutional = new Set<string>();
+  for (const institution of Object.keys(INSTITUTION_PLACES) as Institution[]) {
+    const ref = institutionCalendar(institution);
+    for (const name of [...starFestivalsOn(ref, d), ...tithiFestivalsOn(ref, d)]) {
+      if (INSTITUTION_OF.get(name) === institution) institutional.add(name);
+    }
+  }
+  return [...own, ...institutional];
 }
 
 // ---------------------------------------------------------------------------
