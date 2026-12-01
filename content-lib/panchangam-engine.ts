@@ -885,6 +885,35 @@ for (const [pattam, tamilMonth, nakshatra] of PARAKALA_SOLAR_STARS) {
   STAR_FESTIVALS.push({ name: parakalaSwami(pattam), tamilMonth, nakshatra });
 }
 
+/**
+ * The acharyas of Srirangam Srimad Andavan Ashramam, from andavan.org
+ * ("Our Present Acharya", "Our Previous Acharyas" and each acharya's
+ * page): [name, Tamil month, nakshatram]. The three the Ashramam's Pādukā
+ * prints are named as it prints them, so the two lists merge.
+ */
+const ANDAVAN_STARS: Array<[string, number, number]> = [
+  ["Sri Sakshat Swami Tirunakshatram", 0, 5], // Chittirai Thiruvadhirai
+  ["Tirukkudantai Desikan Srigopalarya Mahadesikan Tirunakshatram", 5, 19], // Purattasi Pooradam
+  ["Srimad Vazhuthur Andavan Sri Vedanta Ramanuja Mahadesikan Tirunakshatram", 4, 24], // Avani Purattathi
+  ["Srimad Tirutturaippundi Andavan Srinivasa Ramanuja Mahadesikan Tirunakshatram", 6, 25], // Aippasi Uthirattathi
+  ["Srimad Periandavan Sri Srinivasa Mahadesikan Tirunakshatram", 10, 7], // Masi Pusam
+  ["Srimad Chinnandavan Sri Paduka Sevaka Ramanuja Mahadesikan Tirunakshatram", 7, 9], // Karthigai Magam
+  ["Srimad Kadanthethi Andavan Sri Srinivasa Ramanuja Mahadesikan Tirunakshatram", 4, 18], // Avani Mulam
+  ["Srimad Nammandavan Sri Vedanta Ramanuja Mahadesikan Tirunakshatram", 4, 24], // Avani Purattathi
+  ["Srimad Akkur Andavan Sri Srinivasa Mahadesikan Tirunakshatram", 5, 25], // Purattasi Uthirattathi
+  ["Srimad Thenbirai Andavan Sri Ranganatha Mahadesikan Tirunakshatram", 4, 26], // Avani Revati
+  ["Srimad Tirukkudantai Andavan Sri Vedanta Ramanuja Mahadesikan Tirunakshatram", 11, 7], // Panguni Pusam
+  ["Srimad Mysore Andavan Srinivasa Ramanuja Mahadesikan Tirunakshatram", 4, 11], // Avani Uthiram
+  ["Srimad Srimushnam Andavan Sri Rangaramanuja Mahadesikan Tirunakshatram", 1, 5], // Vaikasi Thiruvadhirai
+  ["Srimad Andavan Srivaraha Mahadesikan Tirunakshatram", 9, 20], // Thai Uthiradam (present acharya)
+  // Sannyasa on 5 April 1963: Panguni, Shukla Dvadashi, Makam.
+  ["Srimad Tirukkudantai Andavan Sri Vedanta Ramanuja Mahadesikan Ashrama Sweekaram", 11, 9],
+];
+
+for (const [name, tamilMonth, nakshatra] of ANDAVAN_STARS) {
+  STAR_FESTIVALS.push({ name, tamilMonth, nakshatra });
+}
+
 /** Aradhanams, by the sraddha rule: [pattam, Tamil month, tithi]. */
 const ARADHANAMS: Array<[number, number, number]> = [
   [45, 1, 8],
