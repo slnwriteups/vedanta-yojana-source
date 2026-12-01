@@ -79,6 +79,10 @@ test("the Ashramam's acharyas the engine computes from andavan.org merge with th
   assert.ok(shown(SRIRANGAM, "2026-12-01").includes("Srimad Chinnandavan Sri Paduka Sevaka Ramanuja Mahadesikan Tirunakshatram [C]"));
   assert.ok(shown(SRIRANGAM, "2027-03-20").includes("Srimad Tirukkudantai Andavan Sri Vedanta Ramanuja Mahadesikan Ashrama Sweekaram [C]"));
   assert.ok(shown(SRIRANGAM, "2027-02-05").includes("Srimad Andavan Srivaraha Mahadesikan Tirunakshatram [C]"));
+  // Ashrama Sweekarams by the star of each sannyasa day: Ayilyam (6 Dec 1781), Uthirattathi (6 Nov 1946), Aswini (1 Jun 1989).
+  assert.ok(shown(SRIRANGAM, "2027-11-20").includes("Tirukkudantai Desikan Srigopalarya Mahadesikan Ashrama Sweekaram [C]"));
+  assert.ok(shown(SRIRANGAM, "2027-11-10").includes("Srimad Thenbirai Andavan Sri Ranganatha Mahadesikan Ashrama Sweekaram [C]"));
+  assert.ok(shown(SRIRANGAM, "2027-06-01").includes("Srimad Srimushnam Andavan Sri Rangaramanuja Mahadesikan Ashrama Sweekaram [C]"));
 });
 
 test("the calculated Ekadasi on 22 Oct 2026 stays, attributed to the calculation", () => {

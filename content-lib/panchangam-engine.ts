@@ -910,8 +910,16 @@ const ANDAVAN_STARS: Array<[string, number, number]> = [
   ["Srimad Mysore Andavan Srinivasa Ramanuja Mahadesikan Tirunakshatram", 4, 11], // Avani Uthiram
   ["Srimad Srimushnam Andavan Sri Rangaramanuja Mahadesikan Tirunakshatram", 1, 5], // Vaikasi Thiruvadhirai
   ["Srimad Andavan Srivaraha Mahadesikan Tirunakshatram", 9, 20], // Thai Uthiradam (present acharya)
-  // Sannyasa on 5 April 1963: Panguni, Shukla Dvadashi, Makam.
+  // Ashrama Sweekarams: the star at Srirangam's sunrise on the sannyasa day
+  // the page gives (the engine's, where the page names no star).
+  // 6 Dec 1781: Karthigai, Krishna Panchami -- Ayilyam.
+  ["Tirukkudantai Desikan Srigopalarya Mahadesikan Ashrama Sweekaram", 7, 8],
+  // 6 Nov 1946: the 21st day of Aippasi -- Uthirattathi.
+  ["Srimad Thenbirai Andavan Sri Ranganatha Mahadesikan Ashrama Sweekaram", 6, 25],
+  // 5 April 1963: Panguni, Shukla Dvadashi, Makam (as the page gives).
   ["Srimad Tirukkudantai Andavan Sri Vedanta Ramanuja Mahadesikan Ashrama Sweekaram", 11, 9],
+  // 1 June 1989: Vaikasi 19 -- Aswini.
+  ["Srimad Srimushnam Andavan Sri Rangaramanuja Mahadesikan Ashrama Sweekaram", 1, 0],
 ];
 
 for (const [name, tamilMonth, nakshatra] of ANDAVAN_STARS) {
