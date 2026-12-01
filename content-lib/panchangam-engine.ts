@@ -817,6 +817,74 @@ STAR_FESTIVALS.push(
   { name: `${azhagiyasingar(45)} Ashrama Sweekaram`, tamilMonth: 6, nakshatra: 25 }
 );
 
+/**
+ * The Brahmatantra Swatantra Parakala Swamis (the pontiffs of Sri
+ * Parakala Mutt, 1st–36th), from the Mutt's lineage page
+ * (parakalamatham.org, "Lineage from Prakrta Acharya to Perumal"). Only
+ * the swamis whose tirunakshatram the page gives are listed; it gives no
+ * date for any Ashrama Sweekaram beyond the year.
+ *
+ * Given by solar (Tamil) month: [pattam, Tamil month, nakshatram].
+ */
+const PARAKALA_SOLAR_STARS: Array<[number, number, number]> = [
+  [1, 5, 21], // Purattasi, Sravanam
+  [25, 0, 3], // Mesha, Rohini
+  [36, 0, 26], // Mesha, Revathi
+];
+
+/**
+ * Given by lunar (amanta, Chandramana) month, as the Mutt reckons them:
+ * [pattam, lunar month (0 Chaitra), nakshatram, paksha or null]. The
+ * 27th ("Shravana, Shukla, Phalguni") is left out until the page's
+ * "Phalguni" is settled as Purva or Uttara Phalguni.
+ */
+const PARAKALA_LUNAR_STARS: Array<[number, number, number, "shukla" | "krishna" | null]> = [
+  [21, 1, 5, "shukla"], // Vaishaka, Shukla, Tiruvadirai
+  [28, 3, 19, "shukla"], // Ashada, Shukla/Poornima, Poorada
+  [29, 8, 0, "shukla"], // Margashirsha, Shukla, Asvini
+  [30, 1, 15, "shukla"], // Vaishaka, Shukla/Poornima, Vishaka
+  [31, 2, 21, "krishna"], // Jyeshta, Krishna Panchami, Tiruvona
+  [33, 3, 6, null], // Aashada, Punarvasu
+];
+
+function parakalaSwami(pattam: number): string {
+  return `${ordinal(pattam)} Parakala Swami Tirunakshatram`;
+}
+
+/**
+ * Whether nakshatram occurrence `segment` is the one kept in nija lunar
+ * month `month`, reckoned as the nakshatram begins. A star falls once in
+ * most months, and that is the day, whatever the paksha (in 2026
+ * Vishakha begins just after Vaishaka Poornima ends). When it falls
+ * twice, the occurrence in the given paksha is kept, else the second.
+ */
+function isParakalaStar(segment: Segment, month: number, paksha: "shukla" | "krishna" | null): boolean {
+  const inMonth = (ms: number) => {
+    const m = lunarMonthAt(ms + MS_PER_MINUTE);
+    return m.index === month && !m.adhika;
+  };
+  if (!inMonth(segment.start)) return false;
+  const pakshaOf = (s: Segment) => (tithiAt(s.start + MS_PER_MINUTE).index < 15 ? "shukla" : "krishna");
+  // The same nakshatram one sidereal month (27.32 days) away.
+  const occurrence = (direction: 1 | -1): Segment => {
+    const s = nakshatraAt((segment.start + segment.end) / 2 + direction * 27.32 * MS_PER_DAY);
+    if (s.index === (segment.index + 26) % 27) return nakshatraAt(s.end + MS_PER_MINUTE);
+    if (s.index === (segment.index + 1) % 27) return nakshatraAt(s.start - MS_PER_MINUTE);
+    return s;
+  };
+  const earlier = occurrence(-1);
+  const later = occurrence(1);
+  const other = [earlier, later].find((s) => s.index === segment.index && inMonth(s.start));
+  if (!other) return true;
+  const isSecond = other === earlier;
+  if (paksha && pakshaOf(segment) !== pakshaOf(other)) return pakshaOf(segment) === paksha;
+  return isSecond;
+}
+
+for (const [pattam, tamilMonth, nakshatra] of PARAKALA_SOLAR_STARS) {
+  STAR_FESTIVALS.push({ name: parakalaSwami(pattam), tamilMonth, nakshatra });
+}
+
 /** Aradhanams, by the sraddha rule: [pattam, Tamil month, tithi]. */
 const ARADHANAMS: Array<[number, number, number]> = [
   [45, 1, 8],
@@ -832,6 +900,7 @@ export const FESTIVAL_NAMES: readonly string[] = Array.from(
     ...TAMIL_MONTH_TITHI_FESTIVALS.map((f) => f.name),
     ...STAR_FESTIVALS.map((f) => f.name),
     ...ARADHANAMS.map(([pattam]) => `${azhagiyasingar(pattam)} Aradhanam`),
+    ...PARAKALA_LUNAR_STARS.map(([pattam]) => parakalaSwami(pattam)),
     "Sravanam",
     "Rohini",
     "Swathi",
@@ -1040,6 +1109,9 @@ function starFestivalsOn(cal: SunCalendar, d: number): string[] {
     // Karthigai Deepam: Krittika at sunrise in Karthigai.
     if (segment.index === 2 && starMonth === 7 && dayAtPoint(cal, segment, "sunrise") === d) names.push("Karthigai Deepam");
     if (dayOfStar(cal, segment) !== d) continue;
+    for (const [pattam, month, nakshatra, paksha] of PARAKALA_LUNAR_STARS) {
+      if (nakshatra === segment.index && isParakalaStar(segment, month, paksha)) names.push(parakalaSwami(pattam));
+    }
     const rules = STAR_FESTIVALS.filter((rule) => rule.nakshatra === segment.index && rule.tamilMonth === starMonth);
     if (rules.length === 0 || recursInSameTamilMonth(cal, segment, starMonth)) continue;
     for (const rule of rules) {

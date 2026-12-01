@@ -376,6 +376,26 @@ test("observances fall on the traditional calendar's dates in Chennai", () => {
   }
 });
 
+test("Parakala Swamis' tirunakshatrams fall once a year, on their lineage-page stars", () => {
+  const expected: Array<[string, string]> = [
+    // Solar month: Mesha Revathi, Mesha Rohini, Purattasi Sravanam.
+    ["2026-05-14", "36th Parakala Swami Tirunakshatram"],
+    ["2026-04-20", "25th Parakala Swami Tirunakshatram"],
+    ["2026-09-22", "1st Parakala Swami Tirunakshatram"],
+    // Lunar month: Vishakha begins just after Vaishaka Poornima ends in 2026, on it in 2027.
+    ["2026-05-02", "30th Parakala Swami Tirunakshatram"],
+    ["2027-05-20", "30th Parakala Swami Tirunakshatram"],
+    ["2026-07-03", "31st Parakala Swami Tirunakshatram"],
+    ["2026-12-20", "29th Parakala Swami Tirunakshatram"],
+    // Punarvasu falls twice in Ashada 2027 (5 Jul, 1 Aug): the second is kept.
+    ["2027-08-01", "33rd Parakala Swami Tirunakshatram"],
+  ];
+  for (const [date, name] of expected) {
+    assert.ok(observances(CHENNAI, date).includes(name), `${name} on ${date}: ${day(CHENNAI, date).festival}`);
+  }
+  assert.ok(!observances(CHENNAI, "2027-07-05").includes("33rd Parakala Swami Tirunakshatram"));
+});
+
 test("worldwide, each observance is kept by the reader's own sunrise and clock", () => {
   const expected: Array<[PanchangamPlace, string, string]> = [
     // New York keeps Periyazhvar a day before Chennai: Swathi holds New
