@@ -463,3 +463,6 @@ prologue (book chapter) = प्रस्तावना
 perception, inference, comparison = प्रत्यक्ष, अनुमान, उपमान
 karma-indriya = कर्मेंद्रिय
 ordinals for naamas = 8वाँ नाम / 428वें नाम (oblique)
+
+# --- What's New: Kanchipuram renovation appeal
+bālālayam = बालालयम्

@@ -450,3 +450,7 @@ imparted (by a sage or the Lord) = அருளிச்செய்யப்ப
 bondage = தளை
 counsel = ஆலோசனை
 Lord Krishna = பகவான் ஸ்ரீ கிருஷ்ணர்
+
+# --- What's New: Kanchipuram renovation appeal
+bālālayam = பாலாலயம்
+sanctum = கருவறை
