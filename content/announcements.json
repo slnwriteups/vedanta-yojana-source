@@ -1,6 +1,43 @@
 {
   "announcements": [
     {
+      "id": "2026-12-01-tiruvelukkai-temple-reconstruction",
+      "date": "2026-12-01",
+      "pinnedUntil": "2026-12-31",
+      "platforms": [
+        "app",
+        "website"
+      ],
+      "title": "Please help rebuild the Tiruvelukkai temple in Kanchipuram",
+      "body": "Sri Tiruvelukkai, the Divya Desam of Sri Yoga Narasimha Perumāḷ with Sri Amrutavalli Thāyār in Kanchipuram, is being rebuilt. We kindly request all readers to contribute to this Temple Development Kainkaryam, so that we may soon see our great Narasimha in all His glory once again.\n\nBank transfer (India): Sri Mukundavalli Kainkarya Sabha Religious and Charitable Trust, Union Bank of India, Kancheepuram branch. Account number 248912010002441, IFSC UBIN0824895. After contributing, please send a screenshot of the transaction to mukundavallitrust@gmail.com to receive a receipt. For queries: 6384671945.",
+      "link": {
+        "href": "/divya-desams/tiruvelukkai",
+        "label": "About Tiruvelukkai"
+      },
+      "translations": {
+        "ta": {
+          "title": "தயவுசெய்து காஞ்சிபுரம் திருவெலுக்கை கோயிலைப் புனரமைக்க உதவுங்கள்",
+          "body": "காஞ்சிபுரத்தில் ஸ்ரீ அம்ருதவல்லி தாயாருடன் ஸ்ரீ யோக நரசிம்ம பெருமாள் எழுந்தருளியுள்ள திவ்ய தேசமான ஸ்ரீ திருவெலுக்கை புனரமைக்கப்பட்டு வருகிறது. நம் மகத்தான நரசிம்மரை விரைவில் மீண்டும் அவருடைய முழு மகிமையுடன் தரிசிக்கும்படி, இந்தக் கோயில் மேம்பாட்டுக் கைங்கர்யத்திற்குப் பங்களிக்குமாறு அனைத்து வாசகர்களையும் அன்புடன் கேட்டுக்கொள்கிறோம்.\n\nவங்கிப் பரிமாற்றம் (இந்தியா): Sri Mukundavalli Kainkarya Sabha Religious and Charitable Trust, Union Bank of India, Kancheepuram கிளை. கணக்கு எண் 248912010002441, IFSC UBIN0824895. பங்களித்த பிறகு, ரசீது பெற, பரிவர்த்தனையின் ஸ்கிரீன்ஷாட்டை mukundavallitrust@gmail.com என்ற முகவரிக்கு அனுப்பவும். சந்தேகங்களுக்கு: 6384671945.",
+          "linkLabel": "திருவெலுக்கை பற்றி"
+        },
+        "kn": {
+          "title": "ದಯವಿಟ್ಟು ಕಾಂಚೀಪುರದ ತಿರುವೆಲುಕ್ಕೈ ದೇವಾಲಯದ ಪುನರ್ನಿರ್ಮಾಣಕ್ಕೆ ಸಹಾಯ ಮಾಡಿ",
+          "body": "ಕಾಂಚೀಪುರದಲ್ಲಿ ಶ್ರೀ ಅಮೃತವಲ್ಲಿ ತಾಯಾರ್ ಸಹಿತ ಶ್ರೀ ಯೋಗ ನರಸಿಂಹ ಪೆರುಮಾಳ್ ನೆಲೆಸಿರುವ ದಿವ್ಯ ದೇಶವಾದ ಶ್ರೀ ತಿರುವೆಲುಕ್ಕೈ ಪುನರ್ನಿರ್ಮಾಣಗೊಳ್ಳುತ್ತಿದೆ. ನಮ್ಮ ಮಹಾನ್ ನರಸಿಂಹನನ್ನು ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೊಮ್ಮೆ ಸಂಪೂರ್ಣ ವೈಭವದೊಂದಿಗೆ ದರ್ಶಿಸುವಂತಾಗಲು, ಈ ದೇವಾಲಯ ಅಭಿವೃದ್ಧಿ ಕೈಂಕರ್ಯಕ್ಕೆ ಕೊಡುಗೆ ನೀಡಬೇಕೆಂದು ಎಲ್ಲ ಓದುಗರನ್ನು ವಿನಮ್ರವಾಗಿ ಕೋರುತ್ತೇವೆ.\n\nಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆ (ಭಾರತ): Sri Mukundavalli Kainkarya Sabha Religious and Charitable Trust, Union Bank of India, Kancheepuram ಶಾಖೆ. ಖಾತೆ ಸಂಖ್ಯೆ 248912010002441, IFSC UBIN0824895. ಕೊಡುಗೆ ನೀಡಿದ ನಂತರ, ರಸೀದಿ ಪಡೆಯಲು ವಹಿವಾಟಿನ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅನ್ನು ದಯವಿಟ್ಟು mukundavallitrust@gmail.com ಗೆ ಕಳುಹಿಸಿ. ಪ್ರಶ್ನೆಗಳಿಗೆ: 6384671945.",
+          "linkLabel": "ತಿರುವೆಲುಕ್ಕೈ ಬಗ್ಗೆ"
+        },
+        "hi": {
+          "title": "कृपया कांचीपुरम् के तिरुवेलुक्कै मंदिर के पुनर्निर्माण में सहायता करें",
+          "body": "कांचीपुरम् में श्री अमृतवल्ली थायार सहित श्री योग नरसिंह पेरुमाल के दिव्य देश श्री तिरुवेलुक्कै का पुनर्निर्माण हो रहा है। हम सभी पाठकों से विनम्र निवेदन करते हैं कि वे इस मंदिर विकास कैंकर्यम् में योगदान दें, ताकि हम शीघ्र ही अपने महान नरसिंह के पुनः उनकी संपूर्ण महिमा में दर्शन कर सकें।\n\nबैंक ट्रांसफ़र (भारत): Sri Mukundavalli Kainkarya Sabha Religious and Charitable Trust, Union Bank of India, Kancheepuram शाखा। खाता संख्या 248912010002441, IFSC UBIN0824895। योगदान करने के बाद, रसीद प्राप्त करने के लिए कृपया लेन-देन का स्क्रीनशॉट mukundavallitrust@gmail.com पर भेजें। प्रश्नों के लिए: 6384671945।",
+          "linkLabel": "तिरुवेलुक्कै के बारे में"
+        },
+        "te": {
+          "title": "దయచేసి కాంచీపురంలోని తిరువెలుక్కై ఆలయ పునర్నిర్మాణానికి సహాయం చేయండి",
+          "body": "కాంచీపురంలో శ్రీ అమృతవల్లి తాయార్‌తో కూడి శ్రీ యోగ నరసింహ పెరుమాళ్ వెలసిన దివ్య దేశమైన శ్రీ తిరువెలుక్కై పునర్నిర్మాణం జరుగుతోంది. మన గొప్ప నరసింహుని త్వరలోనే మళ్లీ ఆయన సంపూర్ణ వైభవంతో దర్శించుకునేలా, ఈ ఆలయ అభివృద్ధి కైంకర్యానికి సహకారం అందించవలసిందిగా పాఠకులందరినీ వినయంగా కోరుతున్నాము.\n\nబ్యాంకు బదిలీ (భారతదేశం): Sri Mukundavalli Kainkarya Sabha Religious and Charitable Trust, Union Bank of India, Kancheepuram శాఖ. ఖాతా సంఖ్య 248912010002441, IFSC UBIN0824895. సహకారం అందించిన తర్వాత, రసీదు పొందడానికి లావాదేవీ స్క్రీన్‌షాట్‌ను దయచేసి mukundavallitrust@gmail.com కు పంపండి. సందేహాలకు: 6384671945.",
+          "linkLabel": "తిరువెలుక్కై గురించి"
+        }
+      }
+    },
+    {
       "id": "2026-11-23-sankalpam-before-sunrise",
       "date": "2026-11-23",
       "platforms": [
