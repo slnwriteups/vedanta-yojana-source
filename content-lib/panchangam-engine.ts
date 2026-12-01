@@ -839,8 +839,12 @@ const PARAKALA_SOLAR_STARS: Array<[number, number, number]> = [
 /**
  * Given by lunar (amanta, Chandramana) month, as the Mutt reckons them:
  * [pattam, lunar month (0 Chaitra), nakshatram, paksha or null]. The
- * 27th ("Shravana, Shukla, Phalguni") is left out until the page's
- * "Phalguni" is settled as Purva or Uttara Phalguni.
+ * 27th is left out: the page's "Shravana, Shukla, Phalguni" (the owner
+ * reads it as his peetarohanam, 1829) doesn't say Purva or Uttara
+ * Phalguni, and both fall in Shravana Shukla every year (3 and 4 Aug
+ * 1829 at Mysore), so no calculation settles it. Add him as "27th
+ * Parakala Swami Peetarohanam" once the Mutt's tithi or the star's
+ * Tamil/Kannada name is found.
  */
 const PARAKALA_LUNAR_STARS: Array<[number, number, number, "shukla" | "krishna" | null]> = [
   [21, 1, 5, "shukla"], // Vaishaka, Shukla, Tiruvadirai
