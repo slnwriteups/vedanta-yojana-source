@@ -188,8 +188,13 @@ the workflow is ever narrowed to one:
   `production` (`mobile/eas.json`). iOS 1.3.1 (build for in-app video)
   pins `expo.ios.runtimeVersion` to `1.3.0`: the App Store needs a new
   version string for every release, but keeping the runtime lets the
-  same updates reach both iOS 1.3.0 and 1.3.1 installs (the JavaScript
-  checks for native modules a build may lack); the app checks for an update on
+  same updates reach iOS 1.3.0, 1.3.1 and 1.3.2 installs (the JavaScript
+  checks for native modules a build may lack). 1.3.1 (build 30) crashes at
+  launch: its prebuilt ExpoVideo needed a newer ExpoModulesCore than the
+  lockfile held, so iOS's loader stops it before any JavaScript runs and
+  no OTA can reach it. 1.3.2 ships the matching core, and
+  `mobile/tests/ios-prebuilt-symbols.test.ts` checks every prebuilt module
+  against the installed core. The app checks for an update on
   every launch and applies a downloaded update on the next restart.
 - **What OTA carries:** the JavaScript bundle and everything compiled
   into it — the interface strings, all Divya Desam records (including
