@@ -85,31 +85,52 @@ jobs:
             fs.writeFileSync("eas.json", JSON.stringify(eas, null, 2) + "\n");
           '
 
-      - name: Upload existing build to App Store Connect
-        if: inputs.build_id != ''
+      # Build, or reuse the given build, without uploading yet: the app is
+      # link-checked first. iOS 1.3.1 and 1.3.2 passed CI and App Review and
+      # then crashed at launch (dyld "Symbol not found"), which only the
+      # finished app shows.
+      - name: Build on EAS (or use the given build)
+        id: build
         working-directory: mobile
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
           BUILD_ID: ${{ inputs.build_id }}
         run: |
-          case "$BUILD_ID" in
-            ''|*[!0-9a-f-]*) echo "::error::build_id must be an EAS build ID"; exit 1 ;;
-          esac
-          npx --yes eas-cli@latest submit --platform ios --profile production --id "$BUILD_ID" --non-interactive --wait
-          echo "Uploaded EAS build $BUILD_ID to App Store Connect." >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Build (and upload) on EAS
-        if: inputs.build_id == ''
-        working-directory: mobile
-        env:
-          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
-          SUBMIT: ${{ inputs.submit }}
-        run: |
           if [ -z "$EXPO_TOKEN" ]; then
             echo "::error::EXPO_TOKEN is not set"
             exit 1
           fi
-          ARGS="--platform ios --profile production --non-interactive"
-          if [ "$SUBMIT" = "true" ]; then ARGS="$ARGS --auto-submit"; fi
-          npx --yes eas-cli@latest build $ARGS
-          echo "EAS iOS build finished (submit: $SUBMIT). Details: https://expo.dev/accounts/slnwriteupss-team/projects/vedanta-yojana/builds" >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$BUILD_ID" ]; then
+            case "$BUILD_ID" in
+              *[!0-9a-f-]*) echo "::error::build_id must be an EAS build ID"; exit 1 ;;
+            esac
+            npx --yes eas-cli@latest build:view "$BUILD_ID" --json > build.json
+          else
+            npx --yes eas-cli@latest build --platform ios --profile production --non-interactive --wait --json > build.json
+          fi
+          node -e '
+            const b = [].concat(JSON.parse(require("fs").readFileSync("build.json", "utf8")))[0];
+            if (b.status !== "FINISHED" || !b.artifacts?.buildUrl) { console.error("EAS build not finished:", b.status); process.exit(1); }
+            const out = require("fs").createWriteStream(process.env.GITHUB_OUTPUT, { flags: "a" });
+            out.write(`id=${b.id}\nurl=${b.artifacts.buildUrl}\nversion=${b.appVersion} (${b.appBuildVersion})\n`);
+          '
+
+      - name: Check the app links at launch
+        working-directory: mobile
+        env:
+          IPA_URL: ${{ steps.build.outputs.url }}
+        run: |
+          command -v llvm-nm >/dev/null || ls /usr/bin/llvm-nm-* >/dev/null 2>&1 || sudo apt-get install -y llvm
+          curl -fsSL -o app.ipa "$IPA_URL"
+          node scripts/check-ios-links.mjs app.ipa
+          echo "Link check passed for ${{ steps.build.outputs.version }} (EAS build ${{ steps.build.outputs.id }})." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload to App Store Connect
+        if: inputs.submit || inputs.build_id != ''
+        working-directory: mobile
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+          BUILD_ID: ${{ steps.build.outputs.id }}
+        run: |
+          npx --yes eas-cli@latest submit --platform ios --profile production --id "$BUILD_ID" --non-interactive --wait
+          echo "Uploaded ${{ steps.build.outputs.version }} (EAS build $BUILD_ID) to App Store Connect." >> "$GITHUB_STEP_SUMMARY"
