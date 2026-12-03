@@ -1,32 +1,17 @@
-import { useEffect, useState, type ComponentType } from "react";
+import { useEffect, useState } from "react";
 import { Image, Linking, Pressable, StyleSheet, Text, View } from "react-native";
-import { requireOptionalNativeModule } from "expo";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { announcementMediaUrl, type Announcement } from "../../content-lib/announcements.ts";
 import { radius, spacing, typography, useTheme } from "../theme";
 import { useT } from "../ui-strings.ts";
 
-type InlineVideoComponent = ComponentType<{ uri: string; label: string }>;
-
 /**
- * Builds that carry the ExpoVideo native module (expo-video) play the
- * video inside the announcement. Older installs, which an over-the-air
- * update also reaches, lack it -- importing expo-video there would crash --
- * so the same button opens the video in the device's player instead.
- *
- * Called only when the reader taps Play, never at module load: Home
- * imports this file, and touching the video module at startup is the one
- * launch path in which iOS 1.3.1 (the first build with the module) differs
- * from 1.3.0, which runs the same JavaScript without crashing.
+ * The video opens in the device's player. The in-app player (expo-video)
+ * was removed: its prebuilt iOS framework did not match the app's
+ * ExpoModulesCore and React Native, and iOS 1.3.1 and 1.3.2 were killed at
+ * launch before any JavaScript ran. iOS 1.3.3 returns to 1.3.0's native
+ * modules; see docs/DEVELOPMENT.md before adding a native module again.
  */
-function loadInlineVideo(): InlineVideoComponent | null {
-  try {
-    return requireOptionalNativeModule("ExpoVideo") !== null ? require("./AnnouncementVideo").AnnouncementVideo : null;
-  } catch {
-    return null;
-  }
-}
-
 /** An announcement's poster and video. The poster is shown at its own proportions. */
 export function AnnouncementMedia({ announcement }: { announcement: Announcement }) {
   const theme = useTheme();
@@ -34,7 +19,6 @@ export function AnnouncementMedia({ announcement }: { announcement: Announcement
   const { image, video } = announcement;
   const imageUrl = image ? announcementMediaUrl(image.src) : null;
   const [aspectRatio, setAspectRatio] = useState(1);
-  const [InlineVideo, setInlineVideo] = useState<InlineVideoComponent | null>(null);
   useEffect(() => {
     if (!imageUrl) return;
     let cancelled = false;
@@ -47,20 +31,12 @@ export function AnnouncementMedia({ announcement }: { announcement: Announcement
   }, [imageUrl]);
   if (!image && !video) return null;
   const videoUrl = video ? announcementMediaUrl(video.src) : null;
-  const playVideo = () => {
-    if (!videoUrl) return;
-    const Inline = loadInlineVideo();
-    if (Inline) setInlineVideo(() => Inline);
-    else void Linking.openURL(videoUrl);
-  };
   return (
     <View style={styles.media}>
-      {videoUrl && InlineVideo ? (
-        <InlineVideo uri={videoUrl} label={t("whatsNewWatchVideo")} />
-      ) : videoUrl ? (
+      {videoUrl ? (
         <Pressable
-          onPress={playVideo}
-          accessibilityRole="button"
+          onPress={() => void Linking.openURL(videoUrl)}
+          accessibilityRole="link"
           style={[styles.videoButton, { borderColor: theme.colors.accent }]}
         >
           <Ionicons name="play-circle" size={22} color={theme.colors.accent} />

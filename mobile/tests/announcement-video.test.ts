@@ -5,17 +5,12 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 /**
- * expo-video needs the ExpoVideo native module, which installs from
- * before it was added lack -- and over-the-air updates still reach them.
- * Importing it there crashes the app, so it may be loaded only behind the
- * native-module check in AnnouncementMedia.tsx.
- *
- * iOS 1.3.1 (the first build with the module) crashed at launch on an
- * iPhone 17 while 1.3.0 ran the same JavaScript, and the only startup path
- * that differed was AnnouncementMedia probing ExpoVideo and loading
- * expo-video at module load (Home imports it). So nothing about the video
- * may run at startup: the module is probed and expo-video loaded only when
- * the reader taps Play.
+ * Announcement videos open in the device's player. The in-app player
+ * (expo-video) shipped in iOS 1.3.1 and 1.3.2, and both were killed at
+ * launch by iOS's loader before any JavaScript ran: its prebuilt framework
+ * did not match the app's ExpoModulesCore / React Native. iOS 1.3.3 went
+ * back to 1.3.0's native modules. Adding expo-video back is a native change
+ * that needs a new build and a passing scripts/check-ios-links.mjs run.
  */
 const MOBILE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -27,39 +22,20 @@ function sourceFiles(dir: string): string[] {
   });
 }
 
-const media = () => fs.readFileSync(path.join(MOBILE, "components", "AnnouncementMedia.tsx"), "utf8");
-
-/** AnnouncementMedia.tsx with every function body removed: what runs when the module loads. */
-function moduleScope(source: string): string {
-  let out = "";
-  let depth = 0;
-  for (const ch of source) {
-    if (ch === "{") depth++;
-    if (depth === 0) out += ch;
-    if (ch === "}") depth--;
-  }
-  return out;
-}
-
-test("expo-video is imported only by AnnouncementVideo.tsx", () => {
-  const importers = sourceFiles(MOBILE)
-    .filter((f) => /from\s+["']expo-video["']/.test(fs.readFileSync(f, "utf8")))
-    .map((f) => path.relative(MOBILE, f));
-  assert.deepEqual(importers, [path.join("components", "AnnouncementVideo.tsx")]);
+test("expo-video is not a dependency or config plugin of the app", () => {
+  const pkg = JSON.parse(fs.readFileSync(path.join(MOBILE, "package.json"), "utf8"));
+  assert.equal(pkg.dependencies?.["expo-video"], undefined);
+  const app = JSON.parse(fs.readFileSync(path.join(MOBILE, "app.json"), "utf8"));
+  const plugins = (app.expo.plugins as unknown[]).map((p) => (Array.isArray(p) ? p[0] : p));
+  assert.ok(!plugins.includes("expo-video"));
 });
 
-test("AnnouncementVideo.tsx is loaded only when the build has the ExpoVideo module", () => {
-  assert.doesNotMatch(media(), /^import[^;]*["']\.\/AnnouncementVideo["']/m);
-  assert.match(media(), /requireOptionalNativeModule\("ExpoVideo"\) !== null \? require\("\.\/AnnouncementVideo"\)/);
+test("no app source imports expo-video", () => {
+  const importers = sourceFiles(MOBILE).filter((f) => /(from\s+|require\(\s*|import\(\s*)["']expo-video["']/.test(fs.readFileSync(f, "utf8")));
+  assert.deepEqual(importers.map((f) => path.relative(MOBILE, f)), []);
 });
 
-test("nothing about the video runs at app startup: no ExpoVideo probe or expo-video load at module scope", () => {
-  const scope = moduleScope(media());
-  assert.doesNotMatch(scope, /requireOptionalNativeModule\s*\(/);
-  assert.doesNotMatch(scope, /require\(\s*["']\.\/AnnouncementVideo["']\s*\)/);
-});
-
-test("the inline player is loaded from the Play button's press handler", () => {
-  assert.match(media(), /function loadInlineVideo\(\)[\s\S]*require\("\.\/AnnouncementVideo"\)/);
-  assert.match(media(), /onPress=\{playVideo\}/);
+test("an announcement video opens in the device's player", () => {
+  const media = fs.readFileSync(path.join(MOBILE, "components", "AnnouncementMedia.tsx"), "utf8");
+  assert.match(media, /onPress=\{\(\) => void Linking\.openURL\(videoUrl\)\}/);
 });
