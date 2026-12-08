@@ -341,3 +341,42 @@ best (of means) = శ్రేష్ఠ
 
 # --- What's New: Kanchipuram renovation appeal
 bālālayam = బాలాలయం
+
+# --- Srirangam Adhyayana Utsavam schedule (content-lib/srirangam-utsavam.ts)
+Adhyayana Utsavam = అధ్యయన ఉత్సవం
+Pagal Pathu / Raapathu = పగల్ పత్తు / రాపత్తు
+Vaikuntha Ekadasi = వైకుంఠ ఏకాదశి
+Paramapada Vasal = పరమపద వాసల్
+Namperumal = నంపెరుమాళ్
+Moolasthanam = మూలస్థానం
+Araiyar Sevai = అరైయర్ సేవై
+Thiruppaavadai Goshti / Theertha Goshti = తిరుప్పావాడై గోష్ఠి / తీర్థ గోష్ఠి
+Thiruvaradhanam = తిరువారాధనం
+Screen (Thirai) = తెర (తిరై)
+the offering (to the Lord) = నివేదన
+public darshan = సర్వదర్శనం
+Veenai Ekantham = వీణ ఏకాంతం
+Rathnangi / Vairamudi / Thirukkaithala Sevai = రత్నాంగి / వైరముడి / తిరుక్కైత్తల సేవై
+Nachiyar Thirukkolam = నాచ్చియార్ తిరుక్కోలం
+Muthukkuri = ముత్తుక్కుఱి
+Thirumangai Mannan Vedupari = తిరుమంగై మన్నన్ వేడుపఱి
+Theerthavari = తీర్థవారి
+Nammalvar Moksham = నమ్ ఆళ్వార్ మోక్షం
+Saatrumurai / Iyarpa = సాట్రుముఱై / ఇయఱ్పా
+Thirunedunthandakam = తిరునెడుందాండకం
+Arjuna Mandapam / Santhanu Mandapam / Garuda Mandapam / Thirumamani Asthana Mandapam = అర్జున మండపం / సంతను మండపం / గరుడ మండపం / తిరుమామణి ఆస్థాన మండపం
+Nāthamunigal = నాథమునిగళ్
+Nanjeeyar / Vedānti = నంజీయర్ / వేదాంతి
+Periya Perumāl = పెరియ పెరుమాళ్
+Thiruvāymozhi / Thiruvāymozhi Thirunāl = తిరువాయ్మొళి / తిరువాయ్మొళి తిరునాళ్
+Mudhalāyiram / Periya Thirumozhi / Thirukkurunthāndakam = ముదలాయిరం / పెరియ తిరుమొళి / తిరుక్కుఱుందాండకం
+anadhyayana kālam = అనధ్యయన కాలం
+Thirukkārthigai Deepam = తిరుక్కార్తిగై దీపం
+archā vigraham = అర్చా విగ్రహం
+paddhati = పద్ధతి
+thousand-pillared hall = వేయి స్తంభాల మండపం
+Kona Vaiyāli = కోణ వైయాళి
+Mudhal Āzhwārs / Nānmugan Thiruvandhādhi = ముదల్ ఆళ్వార్లు / నాన్ముగన్ తిరువందాది
+Thiruvezhukkūtrirukkai / Madal / Rāmānuja Nūtrandhādhi = తిరువెళుకూట్రిరుక్కై / మడల్ / రామానుజ నూట్రందాది
+tulasi (offered to the Lord in the Sri Rangam utsavam) = తులసి
+Ratha Yātrā = రథయాత్ర

@@ -414,3 +414,42 @@ bed of arrows = ಶರಶಯ್ಯೆ
 
 # --- What's New: Kanchipuram renovation appeal
 bālālayam = ಬಾಲಾಲಯ
+
+# --- Srirangam Adhyayana Utsavam schedule (content-lib/srirangam-utsavam.ts)
+Adhyayana Utsavam = ಅಧ್ಯಯನ ಉತ್ಸವ
+Pagal Pathu / Raapathu = ಪಗಲ್ ಪತ್ತು / ರಾಪತ್ತು
+Vaikuntha Ekadasi = ವೈಕುಂಠ ಏಕಾದಶಿ
+Paramapada Vasal = ಪರಮಪದ ವಾಸಲ್
+Namperumal = ನಂಪೆರುಮಾಳ್
+Moolasthanam = ಮೂಲಸ್ಥಾನ
+Araiyar Sevai = ಅರೈಯರ್ ಸೇವೈ
+Thiruppaavadai Goshti / Theertha Goshti = ತಿರುಪ್ಪಾವಾಡೈ ಗೋಷ್ಠಿ / ತೀರ್ಥ ಗೋಷ್ಠಿ
+Thiruvaradhanam = ತಿರುವಾರಾಧನ
+Screen (Thirai) = ಪರದೆ (ತಿರೈ)
+the offering (to the Lord) = ನಿವೇದನೆ
+public darshan = ಸಾರ್ವಜನಿಕ ದರ್ಶನ
+Veenai Ekantham = ವೀಣೆ ಏಕಾಂತ
+Rathnangi / Vairamudi / Thirukkaithala Sevai = ರತ್ನಾಂಗಿ / ವೈರಮುಡಿ / ತಿರುಕ್ಕೈತ್ತಲ ಸೇವೈ
+Nachiyar Thirukkolam = ನಾಚ್ಚಿಯಾರ್ ತಿರುಕ್ಕೋಲ
+Muthukkuri = ಮುತ್ತುಕ್ಕುಱಿ
+Thirumangai Mannan Vedupari = ತಿರುಮಂಗೈ ಮನ್ನನ್ ವೇಡುಪಱಿ
+Theerthavari = ತೀರ್ಥವಾರಿ
+Nammalvar Moksham = ನಮ್ಮಾಳ್ವಾರ್ ಮೋಕ್ಷ
+Saatrumurai / Iyarpa = ಸಾಱ್ಱುಮುಱೈ / ಇಯಱ್ಪಾ
+Thirunedunthandakam = ತಿರುನೆಡುಂದಾಂಡಕಂ
+Arjuna Mandapam / Santhanu Mandapam / Garuda Mandapam / Thirumamani Asthana Mandapam = ಅರ್ಜುನ ಮಂಟಪ / ಸಂತನು ಮಂಟಪ / ಗರುಡ ಮಂಟಪ / ತಿರುಮಾಮಣಿ ಆಸ್ಥಾನ ಮಂಟಪ
+Nāthamunigal = ನಾಥಮುನಿಗಳು
+Nanjeeyar / Vedānti = ನಂಜೀಯರ್ / ವೇದಾಂತಿ
+Periya Perumāl = ಪೆರಿಯ ಪೆರುಮಾಳ್
+Thiruvāymozhi / Thiruvāymozhi Thirunāl = ತಿರುವಾಯ್ಮೊೞಿ / ತಿರುವಾಯ್ಮೊೞಿ ತಿರುನಾಳ್
+Mudhalāyiram / Periya Thirumozhi / Thirukkurunthāndakam = ಮುದಲಾಯಿರಂ / ಪೆರಿಯ ತಿರುಮೊೞಿ / ತಿರುಕ್ಕುಱುಂದಾಂಡಕಂ
+anadhyayana kālam = ಅನಧ್ಯಯನ ಕಾಲ
+Thirukkārthigai Deepam = ತಿರುಕ್ಕಾರ್ತಿಗೈ ದೀಪ
+archā vigraham = ಅರ್ಚಾ ವಿಗ್ರಹ
+paddhati = ಪದ್ಧತಿ
+thousand-pillared hall = ಸಾವಿರ ಕಂಬಗಳ ಮಂಟಪ
+Kona Vaiyāli = ಕೋಣ ವೈಯಾಳಿ
+Mudhal Āzhwārs / Nānmugan Thiruvandhādhi = ಮುದಲ್ ಆಳ್ವಾರರು / ನಾನ್ಮುಗನ್ ತಿರುವಂದಾದಿ
+Thiruvezhukkūtrirukkai / Madal / Rāmānuja Nūtrandhādhi = ತಿರುವೆೞುಕೂಱ್ಱಿರುಕ್ಕೈ / ಮಡಲ್ / ರಾಮಾನುಜ ನೂಱ್ಱಂದಾದಿ
+tulasi (offered to the Lord in the Sri Rangam utsavam) = ತುಳಸಿ
+Ratha Yātrā = ರಥಯಾತ್ರೆ

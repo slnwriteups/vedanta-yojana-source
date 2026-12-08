@@ -74,7 +74,21 @@
         "the-three-chariots",
         "hera-panchami-and-the-return",
         "the-meaning-of-the-chariots"
-      ]
+      ],
+      "translations": {
+        "ta": {
+          "title": "ரத யாத்திரை"
+        },
+        "kn": {
+          "title": "ರಥಯಾತ್ರೆ"
+        },
+        "hi": {
+          "title": "रथ यात्रा"
+        },
+        "te": {
+          "title": "రథయాత్ర"
+        }
+      }
     }
   ],
   "groups": [
@@ -163,7 +177,13 @@
       "title": "Sri Rangam",
       "order": 4,
       "chapters": [
-        "three-narasimha-shrines-of-sri-rangam"
+        "three-narasimha-shrines-of-sri-rangam",
+        "the-adhyayana-utsavam",
+        "thirunedunthandakam-the-eve",
+        "pagal-pathu",
+        "vaikuntha-ekadasi-and-the-paramapada-vasal",
+        "raapathu-and-the-vedupari",
+        "nammazhwar-moksham-and-iyarpa"
       ],
       "translations": {
         "ta": {
@@ -203,7 +223,13 @@
     "the-three-chariots",
     "hera-panchami-and-the-return",
     "the-meaning-of-the-chariots",
-    "three-narasimha-shrines-of-sri-rangam"
+    "three-narasimha-shrines-of-sri-rangam",
+    "the-adhyayana-utsavam",
+    "thirunedunthandakam-the-eve",
+    "pagal-pathu",
+    "vaikuntha-ekadasi-and-the-paramapada-vasal",
+    "raapathu-and-the-vedupari",
+    "nammazhwar-moksham-and-iyarpa"
   ],
   "resources": [],
   "translations": {

@@ -466,3 +466,42 @@ ordinals for naamas = 8वाँ नाम / 428वें नाम (oblique)
 
 # --- What's New: Kanchipuram renovation appeal
 bālālayam = बालालयम्
+
+# --- Srirangam Adhyayana Utsavam schedule (content-lib/srirangam-utsavam.ts)
+Adhyayana Utsavam = अध्ययन उत्सवम्
+Pagal Pathu / Raapathu = पगल् पत्तु / रापत्तु
+Vaikuntha Ekadasi = वैकुण्ठ एकादशी
+Paramapada Vasal = परमपद वासल्
+Namperumal = नम्पेरुमाल
+Moolasthanam = मूलस्थानम्
+Araiyar Sevai = अरैयर् सेवै
+Thiruppaavadai Goshti / Theertha Goshti = तिरुप्पावाडै गोष्ठी / तीर्थ गोष्ठी
+Thiruvaradhanam = तिरुवाराधनम्
+Screen (Thirai) = पर्दा (तिरै)
+the offering (to the Lord) = निवेदन
+public darshan = सार्वजनिक दर्शन
+Veenai Ekantham = वीणा एकान्तम्
+Rathnangi / Vairamudi / Thirukkaithala Sevai = रत्नांगी / वैरमुडि / तिरुक्कैत्तल सेवै
+Nachiyar Thirukkolam = नाच्चियार् तिरुक्कोलम्
+Muthukkuri = मुत्तुक्कुऱि
+Thirumangai Mannan Vedupari = तिरुमंगै मन्नन् वेडुपऱि
+Theerthavari = तीर्थवारी
+Nammalvar Moksham = नम्माळ्वार् मोक्षम्
+Saatrumurai / Iyarpa = साऱ्ऱुमुऱै / इयऱ्पा
+Thirunedunthandakam = तिरुनेडुन्दाण्डकम्
+Arjuna Mandapam / Santhanu Mandapam / Garuda Mandapam / Thirumamani Asthana Mandapam = अर्जुन मंडपम् / सन्तनु मंडपम् / गरुड मंडपम् / तिरुमामणि आस्थान मंडपम्
+Nāthamunigal = नाथमुनिगळ्
+Nanjeeyar / Vedānti = नंजीयर् / वेदान्ती
+Periya Perumāl = पेरिय पेरुमाल
+Thiruvāymozhi / Thiruvāymozhi Thirunāl = तिरुवाय्मोऴि / तिरुवाय्मोऴि तिरुनाळ्
+Mudhalāyiram / Periya Thirumozhi / Thirukkurunthāndakam = मुदलायिरम् / पेरिय तिरुमोऴि / तिरुक्कुरुन्दाण्डकम्
+anadhyayana kālam = अनध्ययन कालम्
+Thirukkārthigai Deepam = तिरुक्कार्तिगै दीपम्
+archā vigraham = अर्चा विग्रह
+paddhati = पद्धति
+thousand-pillared hall = सहस्र-स्तंभ मंडप
+Kona Vaiyāli = कोण वैयाळि
+Mudhal Āzhwārs / Nānmugan Thiruvandhādhi = मुदल् आळ्वार् / नान्मुगन् तिरुवंदादि
+Thiruvezhukkūtrirukkai / Madal / Rāmānuja Nūtrandhādhi = तिरुवेऴुकूऱ्ऱिरुक्कै / मडल् / रामानुज नूऱ्ऱन्दादि
+tulasi (offered to the Lord in the Sri Rangam utsavam) = तुलसी
+Ratha Yātrā = रथ यात्रा

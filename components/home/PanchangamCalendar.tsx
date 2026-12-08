@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { calendarDay, todayIn } from "@/content-lib/panchangam-place.ts";
 import { useLanguage } from "@/lib/language-context";
 import { timesInZoneLabel, useT } from "@/lib/ui-strings";
@@ -26,6 +26,7 @@ import {
 } from "@/content-lib/paduka-panchangam.ts";
 import { formatPanchangamTime } from "@/lib/panchangam-timings";
 import { dayObservances, observanceLine } from "@/content-lib/panchangam-observances.ts";
+import { srirangamUtsavamFor, UTSAVAM_LABELS, utsavamText, withNextDayDate, type UtsavamDay } from "@/content-lib/srirangam-utsavam.ts";
 import { setPanchangamPlace, usePanchangamPlace } from "@/lib/panchangam-place-store";
 import { PanchangamPlacePicker } from "./PanchangamPlacePicker";
 
@@ -160,6 +161,8 @@ export function PanchangamCalendar({ initialPanchangam }: { initialPanchangam?: 
   const nakshatram = data ? nakshatramOfDayLabel(data, language) : "";
   const hasData = Boolean(data && (data.tithi || data.nakshatram || data.festival));
   const paduka = useMemo(() => padukaPanchangamFor(selectedDate), [selectedDate]);
+  const utsavam = useMemo(() => srirangamUtsavamFor(formatDateKey(selectedDate)), [selectedDate]);
+  const utsavamBlock = utsavam ? <UtsavamBlock day={utsavam} /> : null;
   const showComputed = !isLoading && hasData;
   // The engine's observances merged with the Ashramam's published ones.
   const observances = data
@@ -324,6 +327,7 @@ export function PanchangamCalendar({ initialPanchangam }: { initialPanchangam?: 
               </span>
             </div>
             {picker}
+            {utsavamBlock}
 
             {/* Sankalpam Section for Selected Day */}
             {data.sankalpamText || paduka?.tarpanam ? (
@@ -337,7 +341,8 @@ export function PanchangamCalendar({ initialPanchangam }: { initialPanchangam?: 
             ) : null}
           </div>
         ) : (
-          <div className="py-2">
+          <div className="space-y-3 py-2">
+            {utsavamBlock}
             <p className="text-sm text-[var(--muted)]">{t("homeLocationUnavailable")}</p>
             {pickerOpen ? (
               picker
@@ -413,6 +418,43 @@ function GrahanamBlock({ grahanam }: { grahanam: GrahanamSummary }) {
         <p key={note} className="text-sm italic text-[var(--muted)]">{note}</p>
       ))}
       <p className="pt-1 text-sm text-[var(--foreground)]">{guidance}</p>
+    </div>
+  );
+}
+
+/**
+ * The day's schedule of the Srirangam Adhyayana Utsavam, in the temple's
+ * own times (IST) whichever place the calendar is set to.
+ */
+function UtsavamBlock({ day }: { day: UtsavamDay }) {
+  const { language } = useLanguage();
+  const locale = language || "en-US";
+  const text = (key: string) => utsavamText(key, language);
+  const time = (value: string) => withNextDayDate(formatPanchangamTime(value, locale), day.date, locale);
+  return (
+    <div className="space-y-3 rounded-md border border-[var(--accent)]/40 bg-[var(--background)] p-3">
+      <p className="text-xs font-semibold uppercase tracking-wide text-[var(--muted)]">{text(UTSAVAM_LABELS.heading)}</p>
+      {day.sections.map((section) => (
+        <div key={section.title.join()} className="space-y-1.5">
+          <p className="text-sm font-bold text-[var(--accent)]">{section.title.map(text).join(" · ")}</p>
+          {section.paramapadaVasal ? (
+            <p className="text-sm font-semibold text-[var(--foreground)]">
+              {section.paramapadaVasal === "closed"
+                ? text(UTSAVAM_LABELS.vasalClosed)
+                : `${text(UTSAVAM_LABELS.vasalOpen)}: ${time(section.paramapadaVasal)}`}
+            </p>
+          ) : null}
+          <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm">
+            {section.events.map((event) => (
+              <Fragment key={`${event.time}${event.text}`}>
+                <dt className="whitespace-nowrap font-semibold tabular-nums text-[var(--foreground)]">{time(event.time)}</dt>
+                <dd className="text-[var(--foreground)]">{text(event.text)}</dd>
+              </Fragment>
+            ))}
+          </dl>
+        </div>
+      ))}
+      <p className="text-xs italic text-[var(--muted)]">{text(UTSAVAM_LABELS.timesNote)}</p>
     </div>
   );
 }
