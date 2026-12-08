@@ -74,7 +74,21 @@
         "the-three-chariots",
         "hera-panchami-and-the-return",
         "the-meaning-of-the-chariots"
-      ]
+      ],
+      "translations": {
+        "ta": {
+          "title": "ரத யாத்திரை"
+        },
+        "kn": {
+          "title": "ರಥಯಾತ್ರೆ"
+        },
+        "hi": {
+          "title": "रथ यात्रा"
+        },
+        "te": {
+          "title": "రథయాత్ర"
+        }
+      }
     }
   ],
   "groups": [
