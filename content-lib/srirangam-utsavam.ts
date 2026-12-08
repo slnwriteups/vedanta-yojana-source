@@ -8,8 +8,9 @@
  * (9 Dec), Pagal Pathu / Thirumozhi Thirunal (10-19 Dec), Raapathu /
  * Thiruvaymozhi Thirunal (20-30 Dec) and Iyarpa Saatrumurai (30-31 Dec).
  * Times are transcribed exactly; only the wording of recurring items is
- * made uniform ("sponsor honours" and "Ubayadharar Mariyadhai" are the
- * same item on the posters).
+ * made uniform. At the owner's direction (8 December 2026) the sponsors'
+ * honours are left out: "Public darshan and sponsor honours" is shown as
+ * "Public darshan", and an hour given only to them is not listed.
  *
  * Times are the temple's, on Indian Standard Time, whichever place the
  * calendar is set to: 24-hour "HH:MM" or "HH:MM-HH:MM", with " (+1)" on
@@ -209,18 +210,6 @@ const PHRASES: Record<string, Localized> = {
     hi: "वेळ्ळि चम्बा निवेदन के लिए पर्दा",
     te: "వెళ్ళి చంబా నివేదన కోసం తెర",
   },
-  "Public darshan and Ubayadharar Mariyadhai (sponsor honours)": {
-    ta: "பொது தரிசனம் மற்றும் உபயதாரர் மரியாதை",
-    kn: "ಸಾರ್ವಜನಿಕ ದರ್ಶನ ಮತ್ತು ಉಭಯದಾರರ ಮರ್ಯಾದೆ (ದಾನಿಗಳಿಗೆ ಗೌರವ)",
-    hi: "सार्वजनिक दर्शन और उभयदार मर्यादा (दानदाताओं का सम्मान)",
-    te: "సర్వదర్శనం మరియు ఉభయదారుల మర్యాద (దాతలకు సన్మానం)",
-  },
-  "Ubayadharar Mariyadhai (sponsor honours)": {
-    ta: "உபயதாரர் மரியாதை",
-    kn: "ಉಭಯದಾರರ ಮರ್ಯಾದೆ (ದಾನಿಗಳಿಗೆ ಗೌರವ)",
-    hi: "उभयदार मर्यादा (दानदाताओं का सम्मान)",
-    te: "ఉభయదారుల మర్యాద (దాతలకు సన్మానం)",
-  },
   "Screen for the next procession": {
     ta: "அடுத்த புறப்பாட்டிற்குத் திரை",
     kn: "ಮುಂದಿನ ಮೆರವಣಿಗೆಗಾಗಿ ಪರದೆ",
@@ -408,7 +397,7 @@ const PAGAL_PATHU_COMMON = (screenEnd: string): UtsavamEvent[] => [
   ev("13:00-14:00", "Screen for Alankaram and the offering"),
   ev("14:00-15:00", "Thiruppaavadai Goshti"),
   ev("15:00-16:00", "Screen for the Velli Chambaa offering"),
-  ev("16:00-18:00", "Public darshan and Ubayadharar Mariyadhai (sponsor honours)"),
+  ev("16:00-18:00", "Public darshan"),
   ev(`18:00-${screenEnd}`, "Screen for the next procession"),
   ev("19:30", "Namperumal starts from Arjuna Mandapam"),
   ev("21:45", "Namperumal reaches Moolasthanam"),
@@ -423,13 +412,13 @@ const PAGAL_PATHU_TWO_SEVAIS = (secondSevai: string): UtsavamEvent[] => [
   ev("13:00-15:30", secondSevai),
   ev("15:30-16:15", "Thiruppaavadai Goshti"),
   ev("16:15-17:00", "Screen for the Velli Chambaa offering"),
-  ev("17:00-18:00", "Public darshan and Ubayadharar Mariyadhai (sponsor honours)"),
+  ev("17:00-18:00", "Public darshan"),
   ev("18:00-19:30", "Screen for the next procession"),
   ev("19:30", "Namperumal starts from Arjuna Mandapam"),
   ev("21:45", "Namperumal reaches Moolasthanam"),
 ];
 
-const RAAPATHU_COMMON = (honours: string): UtsavamEvent[] => [
+const RAAPATHU_COMMON: UtsavamEvent[] = [
   ev("12:00", "Namperumal leaves Moolasthanam"),
   ev("13:00", "Paramapada Vasal opens"),
   ev("15:00", "Arrival at Thirumamani Asthana Mandapam"),
@@ -438,7 +427,7 @@ const RAAPATHU_COMMON = (honours: string): UtsavamEvent[] => [
   ev("17:00-19:00", "Araiyar Sevai"),
   ev("19:00-19:30", "Thiruppaavadai Goshti"),
   ev("19:30-20:00", "Screen for the Velli Chambaa offering"),
-  ev("20:00-21:00", honours),
+  ev("20:00-21:00", "Public darshan"),
   ev("21:00-21:30", "Screen for the next procession"),
   ev("21:30", "Departure from Thirumamani Mandapam"),
   ev("22:30", "Veenai Ekantham"),
@@ -454,19 +443,16 @@ const pagal = (date: string, day: number, screenEnd: "19:00" | "19:30", twoSevai
   ],
 });
 
-// Raapathu Days 2, 3, 4, 6 and 9 share one poster: the sponsor honours
-// are "with public darshan on 23, 25 and 28 Dec", so not on 21 and 22 Dec.
+// Raapathu Days 2, 3, 4, 6 and 9 share one poster. Its 8-9 PM hour is
+// the sponsors' honours, with public darshan only on 23, 25 and 28 Dec;
+// the sponsors' honours are left out, so 21 and 22 Dec omit that hour.
 const raapathu = (date: string, day: number, withDarshan: boolean): UtsavamDay => ({
   date,
   sections: [
     {
       title: [`Raapathu – Day ${day}`],
       paramapadaVasal: "13:00-20:00",
-      events: RAAPATHU_COMMON(
-        withDarshan
-          ? "Public darshan and Ubayadharar Mariyadhai (sponsor honours)"
-          : "Ubayadharar Mariyadhai (sponsor honours)"
-      ),
+      events: RAAPATHU_COMMON.filter((e) => withDarshan || e.time !== "20:00-21:00"),
     },
   ],
 });
@@ -502,7 +488,7 @@ export const SRIRANGAM_UTSAVAM_2026: UtsavamDay[] = [
           ev("12:00-13:00", "Screen for Alankaram and the offering"),
           ev("14:00-15:00", "Thiruppaavadai Goshti"),
           ev("15:00-16:00", "Screen for the Velli Chambaa offering"),
-          ev("16:00-18:00", "Public darshan and Ubayadharar Mariyadhai (sponsor honours)"),
+          ev("16:00-18:00", "Public darshan"),
           ev("18:00-19:30", "Screen for the next procession"),
           ev("19:30", "Namperumal starts from Arjuna Mandapam"),
           ev("21:45", "Namperumal reaches Moolasthanam"),
@@ -539,7 +525,7 @@ export const SRIRANGAM_UTSAVAM_2026: UtsavamDay[] = [
           ev("11:00-11:30", "Screen for Alankaram and the offering"),
           ev("11:30-14:30", "Second Araiyar Sevai – Ravana Vadham"),
           ev("14:30-15:00", "Screen for the Velli Chambaa offering"),
-          ev("15:00-16:30", "Public darshan and Ubayadharar Mariyadhai (sponsor honours)"),
+          ev("15:00-16:30", "Public darshan"),
           ev("16:30-17:00", "Screen for the next procession"),
           ev("17:00", "Departure from Arjuna Mandapam"),
           ev("17:30", "Arrival at Ariyapadal Vasal"),
@@ -567,7 +553,7 @@ export const SRIRANGAM_UTSAVAM_2026: UtsavamDay[] = [
           ev("17:30-19:30", "Araiyar Sevai with public darshan"),
           ev("19:30-20:30", "Thiruppaavadai Goshti"),
           ev("20:30-21:30", "Screen for the Velli Chambaa offering"),
-          ev("21:30-23:00", "Public darshan and Ubayadharar Mariyadhai (sponsor honours)"),
+          ev("21:30-23:00", "Public darshan"),
           ev("23:00-00:00 (+1)", "Screen for the next procession"),
           ev("00:00 (+1)", "Departure from Thirumamani Mandapam"),
           ev("01:15 (+1)", "Veenai Ekantham"),
@@ -584,7 +570,7 @@ export const SRIRANGAM_UTSAVAM_2026: UtsavamDay[] = [
       {
         title: ["Raapathu – Day 5", "Vairamudi Sevai"],
         paramapadaVasal: "13:00-20:00",
-        events: RAAPATHU_COMMON("Public darshan and Ubayadharar Mariyadhai (sponsor honours)").map((e) =>
+        events: RAAPATHU_COMMON.map((e) =>
           e.text === "Arrival at Thirumamani Asthana Mandapam"
             ? ev(e.time, "Arrival at Thirumamani Asthana Mandapam (Vairamudi Sevai begins after arrival)")
             : e
@@ -608,7 +594,7 @@ export const SRIRANGAM_UTSAVAM_2026: UtsavamDay[] = [
           ev("18:30-21:30", "Araiyar Sevai"),
           ev("21:30-22:00", "Thiruppaavadai Goshti"),
           ev("22:00-22:30", "Screen for the Velli Chambaa offering"),
-          ev("22:30-23:00", "Public darshan and Ubayadharar Mariyadhai (sponsor honours)"),
+          ev("22:30-23:00", "Public darshan"),
           ev("23:00-23:30", "Screen for the next procession"),
           ev("23:30", "Departure from Thirumamani Mandapam"),
           ev("00:45 (+1)", "Veenai Ekantham"),
@@ -667,7 +653,7 @@ export const SRIRANGAM_UTSAVAM_2026: UtsavamDay[] = [
           ev("04:00-06:00", "Public darshan"),
           ev("06:00-07:00", "Nammalvar Moksham"),
           ev("07:00-08:00", "Sacred tulasi distribution and Theertha Goshti"),
-          ev("08:00-09:00", "Public darshan and Ubayadharar Mariyadhai (sponsor honours)"),
+          ev("08:00-09:00", "Public darshan"),
           ev("09:00-09:30", "Screen for the next procession"),
           ev("09:30", "Namperumal leaves Thirumamani Mandapam"),
           ev("10:30", "After recitations and honours for the Azhwars and Acharyas, Namperumal reaches Moolasthanam"),

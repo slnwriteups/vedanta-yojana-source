@@ -467,7 +467,6 @@ Thiruppaavadai Goshti / Theertha Goshti = திருப்பாவாடை �
 Thiruvaradhanam = திருவாராதனம்
 Screen (Thirai) = திரை
 the offering (to the Lord) = அமுது செய்தல்
-Ubayadharar Mariyadhai (sponsor honours) = உபயதாரர் மரியாதை
 public darshan = பொது தரிசனம்
 Veenai Ekantham = வீணை ஏகாந்தம்
 Rathnangi / Vairamudi / Thirukkaithala Sevai = ரத்னாங்கி / வைரமுடி / திருக்கைத்தல சேவை

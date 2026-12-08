@@ -56,10 +56,12 @@ test("Vaikuntha Ekadasi: the Paramapada Vasal opens at 5:15 AM in Vrischika Lagn
   assert.ok(section.events.some((e) => e.time === "05:15" && e.text === "Paramapada Vasal opens (Vrischika Lagnam)"));
 });
 
-test("Raapathu sponsor honours include public darshan only on 23, 25 and 28 Dec", () => {
-  const honours = (date: string) => srirangamUtsavamFor(date)!.sections[0].events.find((e) => e.time === "20:00-21:00")!.text;
-  for (const date of ["2026-12-21", "2026-12-22"]) assert.equal(honours(date), "Ubayadharar Mariyadhai (sponsor honours)");
-  for (const date of ["2026-12-23", "2026-12-25", "2026-12-28"]) assert.match(honours(date), /^Public darshan and/);
+test("no sponsor honours are listed; 8-9 PM public darshan on Raapathu 23, 25 and 28 Dec only", () => {
+  const all = SRIRANGAM_UTSAVAM_2026.flatMap((d) => d.sections.flatMap((s) => s.events.map((e) => e.text)));
+  assert.ok(!all.some((text) => /sponsor|Ubayadharar/i.test(text)));
+  const eightPm = (date: string) => srirangamUtsavamFor(date)!.sections[0].events.find((e) => e.time === "20:00-21:00")?.text;
+  for (const date of ["2026-12-21", "2026-12-22"]) assert.equal(eightPm(date), undefined);
+  for (const date of ["2026-12-23", "2026-12-25", "2026-12-28"]) assert.equal(eightPm(date), "Public darshan");
 });
 
 test("Pagal Pathu procession screen ends at 7:00 PM on 11-12 Dec and 7:30 PM on 14-15 Dec", () => {

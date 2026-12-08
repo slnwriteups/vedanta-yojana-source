@@ -479,7 +479,6 @@ Thiruppaavadai Goshti / Theertha Goshti = तिरुप्पावाडै �
 Thiruvaradhanam = तिरुवाराधनम्
 Screen (Thirai) = पर्दा (तिरै)
 the offering (to the Lord) = निवेदन
-Ubayadharar Mariyadhai (sponsor honours) = उभयदार मर्यादा
 public darshan = सार्वजनिक दर्शन
 Veenai Ekantham = वीणा एकान्तम्
 Rathnangi / Vairamudi / Thirukkaithala Sevai = रत्नांगी / वैरमुडि / तिरुक्कैत्तल सेवै

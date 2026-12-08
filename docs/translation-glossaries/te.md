@@ -354,7 +354,6 @@ Thiruppaavadai Goshti / Theertha Goshti = తిరుప్పావాడై �
 Thiruvaradhanam = తిరువారాధనం
 Screen (Thirai) = తెర (తిరై)
 the offering (to the Lord) = నివేదన
-Ubayadharar Mariyadhai (sponsor honours) = ఉభయదారుల మర్యాద
 public darshan = సర్వదర్శనం
 Veenai Ekantham = వీణ ఏకాంతం
 Rathnangi / Vairamudi / Thirukkaithala Sevai = రత్నాంగి / వైరముడి / తిరుక్కైత్తల సేవై
