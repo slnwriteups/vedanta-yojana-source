@@ -1544,6 +1544,19 @@
           "warnings": 15
         }
       }
+    },
+    {
+      "checkedAt": "2026-12-08T17:43:47.159Z",
+      "trigger": "deploy",
+      "pages": 554,
+      "errors": 0,
+      "warnings": 15,
+      "byCheck": {
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        }
+      }
     }
   ]
 }
