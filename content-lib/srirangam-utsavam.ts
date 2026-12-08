@@ -69,11 +69,11 @@ const PHRASES: Record<string, Localized> = {
     hi: "परमपद वासल् बंद रहेगा",
     te: "పరమపద వాసల్ మూసి ఉంటుంది",
   },
-  "Temple times, Indian Standard Time. (+1): after midnight, the next day.": {
-    ta: "கோயில் நேரங்கள், இந்திய நேரப்படி. (+1): நள்ளிரவுக்குப் பின், மறுநாள்.",
-    kn: "ದೇವಾಲಯದ ಸಮಯಗಳು, ಭಾರತೀಯ ಕಾಲಮಾನದಲ್ಲಿ. (+1): ಮಧ್ಯರಾತ್ರಿಯ ನಂತರ, ಮರುದಿನ.",
-    hi: "मंदिर का समय, भारतीय मानक समय में। (+1): आधी रात के बाद, अगला दिन।",
-    te: "ఆలయ సమయాలు, భారత కాలమానం ప్రకారం. (+1): అర్ధరాత్రి తర్వాత, మరుసటి రోజు.",
+  "Temple times, Indian Standard Time. A time after midnight shows the next day's date.": {
+    ta: "கோயில் நேரங்கள், இந்திய நேரப்படி. நள்ளிரவுக்குப் பிந்தைய நேரத்துடன் மறுநாளின் தேதி காட்டப்பட்டுள்ளது.",
+    kn: "ದೇವಾಲಯದ ಸಮಯಗಳು, ಭಾರತೀಯ ಕಾಲಮಾನದಲ್ಲಿ. ಮಧ್ಯರಾತ್ರಿಯ ನಂತರದ ಸಮಯದೊಂದಿಗೆ ಮರುದಿನದ ದಿನಾಂಕವನ್ನು ತೋರಿಸಲಾಗಿದೆ.",
+    hi: "मंदिर का समय, भारतीय मानक समय में। आधी रात के बाद के समय के साथ अगले दिन का दिनांक दिया गया है।",
+    te: "ఆలయ సమయాలు, భారత కాలమానం ప్రకారం. అర్ధరాత్రి తర్వాతి సమయంతో మరుసటి రోజు తేదీ చూపబడింది.",
   },
 
   // Titles
@@ -689,8 +689,24 @@ export const UTSAVAM_LABELS = {
   heading: "Srirangam · Adhyayana Utsavam",
   vasalOpen: "Paramapada Vasal open",
   vasalClosed: "Paramapada Vasal is closed",
-  timesNote: "Temple times, Indian Standard Time. (+1): after midnight, the next day.",
+  timesNote: "Temple times, Indian Standard Time. A time after midnight shows the next day's date.",
 } as const;
+
+/**
+ * A formatted temple time with its "(+1)" replaced by the next day's date
+ * in the reader's locale: on the 30 December entry, "2:00 AM (+1)" reads
+ * "2:00 AM (31 Dec)", so rites after midnight carry their own date.
+ */
+export function withNextDayDate(formatted: string, dateKey: string, locale: string): string {
+  if (!formatted.includes("(+1)")) return formatted;
+  const [year, month, day] = dateKey.split("-").map(Number);
+  const next = new Date(Date.UTC(year, month - 1, day + 1)).toLocaleDateString(locale, {
+    day: "numeric",
+    month: "short",
+    timeZone: "UTC",
+  });
+  return formatted.replace("(+1)", `(${next})`);
+}
 
 /** The schedule for `dateKey` (YYYY-MM-DD), or null on a day the utsavam has none. */
 export function srirangamUtsavamFor(

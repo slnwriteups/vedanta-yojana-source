@@ -6,6 +6,7 @@ import {
   isKnownUtsavamPhrase,
   srirangamUtsavamFor,
   utsavamText,
+  withNextDayDate,
 } from "../../content-lib/srirangam-utsavam.ts";
 import { formatPanchangamTime } from "../../lib/panchangam-timings.ts";
 
@@ -80,4 +81,24 @@ test("30 Dec carries both Nammalvar Moksham and Iyarpa Saatrumurai", () => {
 test("no schedule outside the utsavam", () => {
   assert.equal(srirangamUtsavamFor("2026-12-08"), null);
   assert.equal(srirangamUtsavamFor("2026-12-31"), null);
+});
+
+test("24 Dec, Raapathu Day 5: Vairamudi Sevai after the 3 PM arrival; Paramapada Vasal 1-8 PM", () => {
+  const [day5] = srirangamUtsavamFor("2026-12-24")!.sections;
+  assert.deepEqual(day5.title, ["Raapathu – Day 5", "Vairamudi Sevai"]);
+  assert.equal(day5.paramapadaVasal, "13:00-20:00");
+  const arrival = day5.events.find((e) => e.time === "15:00")!;
+  assert.equal(arrival.text, "Arrival at Thirumamani Asthana Mandapam (Vairamudi Sevai begins after arrival)");
+  for (const lang of LANGS) assert.notEqual(utsavamText(arrival.text, lang), arrival.text);
+});
+
+test("times after midnight carry the next day's date: the 30 Dec Iyarpa rites read 31 Dec", () => {
+  assert.equal(withNextDayDate("2:00 AM – 4:00 AM (+1)", "2026-12-30", "en-GB"), "2:00 AM – 4:00 AM (31 Dec)");
+  assert.equal(withNextDayDate("9:30 AM", "2026-12-30", "en-GB"), "9:30 AM");
+  assert.equal(withNextDayDate("11:00 PM – 3:00 AM (+1)", "2026-12-29", "en-US"), "11:00 PM – 3:00 AM (Dec 30)");
+  const iyarpa = srirangamUtsavamFor("2026-12-30")!.sections[1];
+  assert.deepEqual(
+    iyarpa.events.filter((e) => e.time.endsWith("(+1)")).map((e) => e.time),
+    ["21:00-02:00 (+1)", "02:00-04:00 (+1)", "04:00-05:00 (+1)", "05:00-06:00 (+1)"]
+  );
 });

@@ -28,7 +28,7 @@ import {
 } from "../../content-lib/paduka-panchangam.ts";
 import { formatPanchangamTime } from "../services/panchangamTimings.ts";
 import { dayObservances, observanceLine } from "../../content-lib/panchangam-observances.ts";
-import { srirangamUtsavamFor, UTSAVAM_LABELS, utsavamText, type UtsavamDay } from "../../content-lib/srirangam-utsavam.ts";
+import { srirangamUtsavamFor, UTSAVAM_LABELS, utsavamText, withNextDayDate, type UtsavamDay } from "../../content-lib/srirangam-utsavam.ts";
 import { setPanchangamPlace, usePanchangamPlace } from "../services/panchangamPlaceStore.ts";
 import { PanchangamPlacePicker } from "./PanchangamPlacePicker";
 import { PanchangamDatePicker } from "./PanchangamDatePicker";
@@ -491,7 +491,7 @@ function UtsavamBlock({ day }: { day: UtsavamDay }) {
   const { language } = useLanguage();
   const locale = language || "en-US";
   const text = (key: string) => utsavamText(key, language);
-  const time = (value: string) => formatPanchangamTime(value, locale);
+  const time = (value: string) => withNextDayDate(formatPanchangamTime(value, locale), day.date, locale);
   const fg = theme.colors.foreground;
   return (
     <View style={[styles.grahanamBox, styles.utsavamBox, { borderColor: theme.colors.accent, backgroundColor: theme.colors.background }]}>

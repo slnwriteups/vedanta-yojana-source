@@ -26,7 +26,7 @@ import {
 } from "@/content-lib/paduka-panchangam.ts";
 import { formatPanchangamTime } from "@/lib/panchangam-timings";
 import { dayObservances, observanceLine } from "@/content-lib/panchangam-observances.ts";
-import { srirangamUtsavamFor, UTSAVAM_LABELS, utsavamText, type UtsavamDay } from "@/content-lib/srirangam-utsavam.ts";
+import { srirangamUtsavamFor, UTSAVAM_LABELS, utsavamText, withNextDayDate, type UtsavamDay } from "@/content-lib/srirangam-utsavam.ts";
 import { setPanchangamPlace, usePanchangamPlace } from "@/lib/panchangam-place-store";
 import { PanchangamPlacePicker } from "./PanchangamPlacePicker";
 
@@ -430,7 +430,7 @@ function UtsavamBlock({ day }: { day: UtsavamDay }) {
   const { language } = useLanguage();
   const locale = language || "en-US";
   const text = (key: string) => utsavamText(key, language);
-  const time = (value: string) => formatPanchangamTime(value, locale);
+  const time = (value: string) => withNextDayDate(formatPanchangamTime(value, locale), day.date, locale);
   return (
     <div className="space-y-3 rounded-md border border-[var(--accent)]/40 bg-[var(--background)] p-3">
       <p className="text-xs font-semibold uppercase tracking-wide text-[var(--muted)]">{text(UTSAVAM_LABELS.heading)}</p>
