@@ -3,6 +3,7 @@
     {
       "id": "2026-12-08-srirangam-adhyayana-utsavam",
       "date": "2026-12-08",
+      "pinnedUntil": "2026-12-31",
       "platforms": [
         "app",
         "website"
@@ -39,7 +40,6 @@
     {
       "id": "2026-12-01-play-store-testers",
       "date": "2026-12-01",
-      "pinnedUntil": "2026-12-15",
       "platforms": [
         "app",
         "website"
