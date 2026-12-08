@@ -466,3 +466,28 @@ ordinals for naamas = 8वाँ नाम / 428वें नाम (oblique)
 
 # --- What's New: Kanchipuram renovation appeal
 bālālayam = बालालयम्
+
+# --- Srirangam Adhyayana Utsavam schedule (content-lib/srirangam-utsavam.ts)
+Adhyayana Utsavam = अध्ययन उत्सवम्
+Pagal Pathu / Raapathu = पगल् पत्तु / रापत्तु
+Vaikuntha Ekadasi = वैकुण्ठ एकादशी
+Paramapada Vasal = परमपद वासल्
+Namperumal = नम्पेरुमाल
+Moolasthanam = मूलस्थानम्
+Araiyar Sevai = अरैयर् सेवै
+Thiruppaavadai Goshti / Theertha Goshti = तिरुप्पावाडै गोष्ठी / तीर्थ गोष्ठी
+Thiruvaradhanam = तिरुवाराधनम्
+Screen (Thirai) = पर्दा (तिरै)
+the offering (to the Lord) = निवेदन
+Ubayadharar Mariyadhai (sponsor honours) = उभयदार मर्यादा
+public darshan = सार्वजनिक दर्शन
+Veenai Ekantham = वीणा एकान्तम्
+Rathnangi / Vairamudi / Thirukkaithala Sevai = रत्नांगी / वैरमुडि / तिरुक्कैत्तल सेवै
+Nachiyar Thirukkolam = नाच्चियार् तिरुक्कोलम्
+Muthukkuri = मुत्तुक्कुऱि
+Thirumangai Mannan Vedupari = तिरुमंगै मन्नन् वेडुपऱि
+Theerthavari = तीर्थवारी
+Nammalvar Moksham = नम्माळ्वार् मोक्षम्
+Saatrumurai / Iyarpa = साऱ्ऱुमुऱै / इयऱ्पा
+Thirunedunthandakam = तिरुनेडुन्दाण्डकम्
+Arjuna / Santhanu / Garuda / Thirumamani Asthana Mandapam = अर्जुन / सन्तनु / गरुड / तिरुमामणि आस्थान मण्डपम्

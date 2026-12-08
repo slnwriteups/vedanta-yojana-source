@@ -414,3 +414,28 @@ bed of arrows = ಶರಶಯ್ಯೆ
 
 # --- What's New: Kanchipuram renovation appeal
 bālālayam = ಬಾಲಾಲಯ
+
+# --- Srirangam Adhyayana Utsavam schedule (content-lib/srirangam-utsavam.ts)
+Adhyayana Utsavam = ಅಧ್ಯಯನ ಉತ್ಸವ
+Pagal Pathu / Raapathu = ಪಗಲ್ ಪತ್ತು / ರಾಪತ್ತು
+Vaikuntha Ekadasi = ವೈಕುಂಠ ಏಕಾದಶಿ
+Paramapada Vasal = ಪರಮಪದ ವಾಸಲ್
+Namperumal = ನಂಪೆರುಮಾಳ್
+Moolasthanam = ಮೂಲಸ್ಥಾನ
+Araiyar Sevai = ಅರೈಯರ್ ಸೇವೈ
+Thiruppaavadai Goshti / Theertha Goshti = ತಿರುಪ್ಪಾವಾಡೈ ಗೋಷ್ಠಿ / ತೀರ್ಥ ಗೋಷ್ಠಿ
+Thiruvaradhanam = ತಿರುವಾರಾಧನ
+Screen (Thirai) = ಪರದೆ (ತಿರೈ)
+the offering (to the Lord) = ನಿವೇದನೆ
+Ubayadharar Mariyadhai (sponsor honours) = ಉಭಯದಾರರ ಮರ್ಯಾದೆ
+public darshan = ಸಾರ್ವಜನಿಕ ದರ್ಶನ
+Veenai Ekantham = ವೀಣೆ ಏಕಾಂತ
+Rathnangi / Vairamudi / Thirukkaithala Sevai = ರತ್ನಾಂಗಿ / ವೈರಮುಡಿ / ತಿರುಕ್ಕೈತ್ತಲ ಸೇವೈ
+Nachiyar Thirukkolam = ನಾಚ್ಚಿಯಾರ್ ತಿರುಕ್ಕೋಲ
+Muthukkuri = ಮುತ್ತುಕ್ಕುಱಿ
+Thirumangai Mannan Vedupari = ತಿರುಮಂಗೈ ಮನ್ನನ್ ವೇಡುಪಱಿ
+Theerthavari = ತೀರ್ಥವಾರಿ
+Nammalvar Moksham = ನಮ್ಮಾಳ್ವಾರ್ ಮೋಕ್ಷ
+Saatrumurai / Iyarpa = ಸಾಱ್ಱುಮುಱೈ / ಇಯಱ್ಪಾ
+Thirunedunthandakam = ತಿರುನೆಡುಂದಾಂಡಕಂ
+Arjuna / Santhanu / Garuda / Thirumamani Asthana Mandapam = ಅರ್ಜುನ / ಸಂತನು / ಗರುಡ / ತಿರುಮಾಮಣಿ ಆಸ್ಥಾನ ಮಂಟಪ

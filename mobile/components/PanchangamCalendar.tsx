@@ -21,12 +21,14 @@ import { fetchPanchangam, type PanchangamData } from "../services/panchangamServ
 import {
   localizePadukaFestival,
   localizePadukaTarpanam,
+  padukaDateKey,
   padukaPanchangamFor,
   type PadukaPanchangamDay,
   type PadukaTarpanam,
 } from "../../content-lib/paduka-panchangam.ts";
 import { formatPanchangamTime } from "../services/panchangamTimings.ts";
 import { dayObservances, observanceLine } from "../../content-lib/panchangam-observances.ts";
+import { srirangamUtsavamFor, UTSAVAM_LABELS, utsavamText, type UtsavamDay } from "../../content-lib/srirangam-utsavam.ts";
 import { setPanchangamPlace, usePanchangamPlace } from "../services/panchangamPlaceStore.ts";
 import { PanchangamPlacePicker } from "./PanchangamPlacePicker";
 import { PanchangamDatePicker } from "./PanchangamDatePicker";
@@ -130,6 +132,8 @@ export function PanchangamCalendar({ initialPanchangam }: { initialPanchangam?: 
   const nakshatram = data ? nakshatramOfDayLabel(data, language) : "";
   const hasData = Boolean(data && (data.tithi || data.nakshatram || data.festival));
   const paduka = useMemo(() => padukaPanchangamFor(selectedDate), [selectedDate]);
+  const utsavam = useMemo(() => srirangamUtsavamFor(padukaDateKey(selectedDate)), [selectedDate]);
+  const utsavamBlock = utsavam ? <UtsavamBlock day={utsavam} /> : null;
   const showComputed = !isLoading && hasData;
   // The engine's observances merged with the Ashramam's published ones.
   const observances = data
@@ -363,6 +367,7 @@ export function PanchangamCalendar({ initialPanchangam }: { initialPanchangam?: 
               </View>
             </View>
             </TourTarget>
+            {utsavamBlock}
 
             {data.sankalpamText || paduka?.tarpanam ? (
               <SankalpamSection
@@ -376,6 +381,7 @@ export function PanchangamCalendar({ initialPanchangam }: { initialPanchangam?: 
           </View>
         ) : (
           <View>
+            {utsavamBlock}
             <Text style={[styles.unavailable, { color: theme.colors.muted }]}>{t("homeLocationUnavailable")}</Text>
             <TourTarget id="panchangam-place" style={styles.chooseTarget}>
             <Pressable
@@ -472,6 +478,43 @@ function GrahanamBlock({ grahanam }: { grahanam: GrahanamSummary }) {
         <Text key={note} style={[styles.zoneNote, { color: theme.colors.muted }]}>{note}</Text>
       ))}
       <Text style={[styles.grahanamGuidance, { color: theme.colors.foreground }]}>{guidance}</Text>
+    </View>
+  );
+}
+
+/**
+ * The day's schedule of the Srirangam Adhyayana Utsavam, in the temple's
+ * own times (IST) whichever place the calendar is set to.
+ */
+function UtsavamBlock({ day }: { day: UtsavamDay }) {
+  const theme = useTheme();
+  const { language } = useLanguage();
+  const locale = language || "en-US";
+  const text = (key: string) => utsavamText(key, language);
+  const time = (value: string) => formatPanchangamTime(value, locale);
+  const fg = theme.colors.foreground;
+  return (
+    <View style={[styles.grahanamBox, styles.utsavamBox, { borderColor: theme.colors.accent, backgroundColor: theme.colors.background }]}>
+      <Text style={[styles.utsavamHeading, { color: theme.colors.muted }]}>{text(UTSAVAM_LABELS.heading)}</Text>
+      {day.sections.map((section) => (
+        <View key={section.title.join()} style={styles.utsavamSection}>
+          <Text style={[styles.festival, { color: theme.colors.accent }]}>{section.title.map(text).join(" · ")}</Text>
+          {section.paramapadaVasal ? (
+            <Text style={[styles.rowValue, styles.utsavamVasal, { color: fg }]}>
+              {section.paramapadaVasal === "closed"
+                ? text(UTSAVAM_LABELS.vasalClosed)
+                : `${text(UTSAVAM_LABELS.vasalOpen)}: ${time(section.paramapadaVasal)}`}
+            </Text>
+          ) : null}
+          {section.events.map((event) => (
+            <View key={`${event.time}${event.text}`} style={styles.utsavamRow}>
+              <Text style={[styles.utsavamTime, { color: fg }]}>{time(event.time)}</Text>
+              <Text style={[styles.utsavamText, { color: fg }]}>{text(event.text)}</Text>
+            </View>
+          ))}
+        </View>
+      ))}
+      <Text style={[styles.zoneNote, { color: theme.colors.muted }]}>{text(UTSAVAM_LABELS.timesNote)}</Text>
     </View>
   );
 }
@@ -766,6 +809,36 @@ const styles = StyleSheet.create({
     borderRadius: radius.md,
     padding: spacing.sm,
     gap: spacing.xs,
+  },
+  utsavamBox: {
+    marginTop: spacing.sm,
+    gap: spacing.sm,
+  },
+  utsavamHeading: {
+    fontSize: typography.eyebrow,
+    fontWeight: "700",
+    textTransform: "uppercase",
+    letterSpacing: 0.5,
+  },
+  utsavamSection: {
+    gap: spacing.xs,
+  },
+  utsavamVasal: {
+    textAlign: "left",
+  },
+  utsavamRow: {
+    flexDirection: "row",
+    gap: spacing.sm,
+  },
+  utsavamTime: {
+    fontSize: typography.small,
+    fontWeight: "600",
+    width: 132,
+    fontVariant: ["tabular-nums"],
+  },
+  utsavamText: {
+    fontSize: typography.small,
+    flex: 1,
   },
   grahanamGuidance: {
     fontSize: typography.small,

@@ -341,3 +341,28 @@ best (of means) = శ్రేష్ఠ
 
 # --- What's New: Kanchipuram renovation appeal
 bālālayam = బాలాలయం
+
+# --- Srirangam Adhyayana Utsavam schedule (content-lib/srirangam-utsavam.ts)
+Adhyayana Utsavam = అధ్యయన ఉత్సవం
+Pagal Pathu / Raapathu = పగల్ పత్తు / రాపత్తు
+Vaikuntha Ekadasi = వైకుంఠ ఏకాదశి
+Paramapada Vasal = పరమపద వాసల్
+Namperumal = నంపెరుమాళ్
+Moolasthanam = మూలస్థానం
+Araiyar Sevai = అరైయర్ సేవై
+Thiruppaavadai Goshti / Theertha Goshti = తిరుప్పావాడై గోష్ఠి / తీర్థ గోష్ఠి
+Thiruvaradhanam = తిరువారాధనం
+Screen (Thirai) = తెర (తిరై)
+the offering (to the Lord) = నివేదన
+Ubayadharar Mariyadhai (sponsor honours) = ఉభయదారుల మర్యాద
+public darshan = సర్వదర్శనం
+Veenai Ekantham = వీణ ఏకాంతం
+Rathnangi / Vairamudi / Thirukkaithala Sevai = రత్నాంగి / వైరముడి / తిరుక్కైత్తల సేవై
+Nachiyar Thirukkolam = నాచ్చియార్ తిరుక్కోలం
+Muthukkuri = ముత్తుక్కుఱి
+Thirumangai Mannan Vedupari = తిరుమంగై మన్నన్ వేడుపఱి
+Theerthavari = తీర్థవారి
+Nammalvar Moksham = నమ్ ఆళ్వార్ మోక్షం
+Saatrumurai / Iyarpa = సాట్రుముఱై / ఇయఱ్పా
+Thirunedunthandakam = తిరునెడుందాండకం
+Arjuna / Santhanu / Garuda / Thirumamani Asthana Mandapam = అర్జున / సంతను / గరుడ / తిరుమామణి ఆస్థాన మండపం

@@ -454,3 +454,28 @@ Lord Krishna = பகவான் ஸ்ரீ கிருஷ்ணர்
 # --- What's New: Kanchipuram renovation appeal
 bālālayam = பாலாலயம்
 sanctum = கருவறை
+
+# --- Srirangam Adhyayana Utsavam schedule (content-lib/srirangam-utsavam.ts)
+Adhyayana Utsavam = அத்யயன உற்சவம்
+Pagal Pathu / Raapathu = பகல் பத்து / இராப்பத்து
+Vaikuntha Ekadasi = வைகுண்ட ஏகாதசி
+Paramapada Vasal = பரமபத வாசல்
+Namperumal = நம்பெருமாள்
+Moolasthanam = மூலஸ்தானம்
+Araiyar Sevai = அரையர் சேவை
+Thiruppaavadai Goshti / Theertha Goshti = திருப்பாவாடை கோஷ்டி / தீர்த்த கோஷ்டி
+Thiruvaradhanam = திருவாராதனம்
+Screen (Thirai) = திரை
+the offering (to the Lord) = அமுது செய்தல்
+Ubayadharar Mariyadhai (sponsor honours) = உபயதாரர் மரியாதை
+public darshan = பொது தரிசனம்
+Veenai Ekantham = வீணை ஏகாந்தம்
+Rathnangi / Vairamudi / Thirukkaithala Sevai = ரத்னாங்கி / வைரமுடி / திருக்கைத்தல சேவை
+Nachiyar Thirukkolam = நாச்சியார் திருக்கோலம்
+Muthukkuri = முத்துக்குறி
+Thirumangai Mannan Vedupari = திருமங்கை மன்னன் வேடுபறி
+Theerthavari = தீர்த்தவாரி
+Nammalvar Moksham = நம்மாழ்வார் மோக்ஷம்
+Saatrumurai / Iyarpa = சாற்றுமுறை / இயற்பா
+Thirunedunthandakam = திருநெடுந்தாண்டகம்
+Arjuna / Santhanu / Garuda / Thirumamani Asthana Mandapam = அர்ஜுன / சந்தனு / கருட / திருமாமணி ஆஸ்தான மண்டபம்
