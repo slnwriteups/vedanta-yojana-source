@@ -396,6 +396,15 @@
       "batch": 13,
       "proposedAt": "2026-12-09",
       "status": "pending"
+    },
+    {
+      "en": "Kārtika",
+      "forms": {
+        "ta": "கார்த்திகை"
+      },
+      "batch": 14,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
     }
   ]
 }

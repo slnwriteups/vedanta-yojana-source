@@ -1,0 +1,27 @@
+{
+  "book": "temples-and-festivals",
+  "batch": 16,
+  "langs": [
+    "ta"
+  ],
+  "items": [
+    {
+      "id": "padmavathi-brahmotsavam-rituals.title",
+      "en": "13847dcff4"
+    },
+    {
+      "id": "padmavathi-brahmotsavam-rituals.0",
+      "en": "ba2715747a"
+    },
+    {
+      "id": "padmavathi-brahmotsavam-rituals.1",
+      "en": "5c2531a3df"
+    },
+    {
+      "id": "padmavathi-brahmotsavam-rituals.2",
+      "en": "4b7d9f0e5c"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-09"
+}

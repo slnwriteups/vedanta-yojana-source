@@ -1,0 +1,27 @@
+{
+  "book": "temples-and-festivals",
+  "batch": 24,
+  "langs": [
+    "ta"
+  ],
+  "items": [
+    {
+      "id": "padmavathi-eighth-day-rathotsavam.title",
+      "en": "c646b381fa"
+    },
+    {
+      "id": "padmavathi-eighth-day-rathotsavam.0",
+      "en": "25e05e9512"
+    },
+    {
+      "id": "padmavathi-eighth-day-rathotsavam.1",
+      "en": "b4d7b3bab2"
+    },
+    {
+      "id": "padmavathi-eighth-day-rathotsavam.2",
+      "en": "1b8940b370"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-09"
+}
