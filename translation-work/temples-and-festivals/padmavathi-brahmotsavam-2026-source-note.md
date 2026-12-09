@@ -5,19 +5,12 @@ Companion editorial note for the 12-section series in `content/library/temples-a
 ## Source
 
 - **Canonical English:** the owner's draft "Śrī Padmavathi Ammavaru Kārtika Brahmotsavam: Nine Days at Tiruchanur, from the Elephant Flag to Pañcamī Tīrtham", supplied in the Claude Code session of 9 December 2026 (embedded between `BEGIN/END ENGLISH SOURCE` markers).
+- **Context copy:** the owner's PDF "Padmavathi Karthika Brahmotsavam", supplied 9 December 2026. Its text matches the embedded draft before the two corrections below.
 - **Editorial model:** the Tirumala Navarātri Brahmotsavam part of the same blog (`the-festival-of-brahma` … `the-ninth-day-chakrasnanam`).
-
-## Editorial references (18 links): NOT SUPPLIED
-
-The assignment asks for the 18 links under the draft's editorial-references heading to be kept here. The embedded draft has no such heading and no links. Nothing has been invented in their place.
-
-**Needed from the owner:** the 18 reference links (or the draft section that holds them), to be pasted below.
-
-<!-- Paste the 18 editorial reference links here. -->
 
 ## What was done to the English
 
-Wording, facts and attributions are unchanged. Only these schema and typography changes were made:
+Apart from the two owner corrections below, wording, facts and attributions are unchanged. Only these schema and typography changes were made:
 
 1. Curly quotes and apostrophes became straight ones (`"`, `'`), the house convention (TRANSLATION-GUIDE §4).
 2. Each of the 12 headed sections became one chapter, in the draft's order. Its heading is the chapter title, and its date label is the first body paragraph.
@@ -33,16 +26,17 @@ Wording, facts and attributions are unchanged. Only these schema and typography 
 | The temple's sthala purāṇam | Opening ¶5; Day 9 ¶2 ("According to Tiruchanur's temple tradition") | narrative past, attributed |
 | TTD's reports of 6–9 December 2026 | Rituals ¶3 (third-day example; "TTD recorded it on the second day"); Days 1–4 | past: what occurred |
 | TTD's programme for 10–15 December, as of 9 December 2026 | Days 5–9, Puṣpayāgam | scheduled or future ("is scheduled", "is due to") and descriptive present |
-| Earlier festival reports used for ritual context | Rituals ¶2 ("TTD describes … Gaja Patākam"); Day 5 ¶2 ("TTD describes the elephant"); Day 9 ¶3 ("TTD's account of the previous year") | attributed to TTD |
+| Earlier festival reports used for ritual context | Rituals ¶2 ("TTD describes … Gaja Patākam"); Day 5 ¶2 ("TTD describes the elephant") | attributed to TTD |
+| The previous year's Pañcamī Tīrtham | Day 9 ¶3 ("At the previous year's Pañcamī Tīrtham, the priests offered the sari …") | past: what occurred last year |
 
-## Concerns for the owner (English unchanged pending a decision)
+## Owner corrections (9 December 2026)
 
-Recorded by the engine in `source-concerns.json`:
+Both concerns recorded by the engine in `source-concerns.json` are now resolved by the owner's corrections. The English was settled first, and the translations were then re-run through the engine.
 
-1. **Day 5 title "Garland" vs body "necklace".** The title calls the Lakṣmī Kāsula Hāram a garland; the body calls it a necklace. The translations follow the English: "garland" (माला / மாலை / ಮಾಲೆ / మాల) in the title, "necklace" (हार / ஆரம் / ಹಾರ / హారం) in the body.
-2. **Day 9 ¶3: who received the sari.** "The offering of a sari and a Snāpana Tirumañjanam for Ammavaru and Chakrattāzhwār" leaves open whether the sari went to both or to Ammavaru only. The translations keep the same ambiguity.
+1. **Day 5 title.** It is now "The Fifth Day — Gaja Vāhanam and the Necklace from Tirumala". The body keeps "Lakṣmī Kāsula Hāram". Translated titles were re-run in batches 53 (hi), 55 (ta), 57 (kn) and 59 (te).
+2. **Day 9 ¶3.** The sentence about the previous year now reads: "At the previous year's Pañcamī Tīrtham, the priests offered the sari to Ammavaru at the Pañcamī Tīrtha Maṇḍapam. Snāpana Tirumañjanam was performed there for both Ammavaru and Chakrattāzhwār." This paragraph was re-run in batches 54 (hi), 56 (ta), 58 (kn) and 60 (te). The other Day 9 paragraphs came back unchanged from the engine's store.
 
-No factual or theological correction is proposed.
+No other factual or theological correction is proposed.
 
 ## Distinctions checked in every locale
 

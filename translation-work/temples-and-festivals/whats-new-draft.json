@@ -1,0 +1,31 @@
+{
+  "_draft": "DRAFT, not published. content/announcements.json requires a real YYYY-MM-DD date and publishes on the next deploy, so this entry stays here until the owner sets the release date (the deploy date) and approves moving it into content/announcements.json. Replace PENDING in both id and date, then delete this _draft key.",
+  "id": "PENDING-padmavathi-karthika-brahmotsavam",
+  "date": "PENDING",
+  "platforms": ["app", "website"],
+  "title": "Śrī Padmavathi Ammavaru Kārtika Brahmotsavam",
+  "body": "A new series in Temples and Festivals follows the nine days at Tiruchanur, from the raising of the elephant flag to Pañcamī Tīrtham and Puṣpayāgam, in English, Hindi, Tamil, Kannada and Telugu.",
+  "link": { "href": "/library/temples-and-festivals/where-sri-padmavathi-appeared", "label": "Open the series" },
+  "translations": {
+    "ta": {
+      "title": "ஸ்ரீ பத்மாவதி அம்மவாரு கார்த்திகை பிரம்மோற்சவம்",
+      "body": "திருக்கோயில்களும் திருவிழாக்களும் பகுதியில் உள்ள ஒரு புதிய தொடர், யானைக் கொடியேற்றம் முதல் பஞ்சமி தீர்த்தம், புஷ்பயாகம் வரை திருச்சானூரின் ஒன்பது நாட்களையும் ஆங்கிலம், இந்தி, தமிழ், கன்னடம், தெலுங்கு ஆகிய மொழிகளில் பின்தொடர்கிறது.",
+      "linkLabel": "தொடரைத் திறக்க"
+    },
+    "kn": {
+      "title": "ಶ್ರೀ ಪದ್ಮಾವತಿ ಅಮ್ಮವಾರು ಕಾರ್ತಿಕ ಬ್ರಹ್ಮೋತ್ಸವ",
+      "body": "ದೇವಾಲಯಗಳು ಮತ್ತು ಉತ್ಸವಗಳು ವಿಭಾಗದಲ್ಲಿನ ಹೊಸ ಸರಣಿಯು ಗಜ ಧ್ವಜದ ಆರೋಹಣದಿಂದ ಪಂಚಮೀ ತೀರ್ಥ ಮತ್ತು ಪುಷ್ಪಯಾಗದವರೆಗೆ ತಿರುಚಾನೂರಿನ ಒಂಬತ್ತು ದಿನಗಳನ್ನು ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ, ತಮಿಳು, ಕನ್ನಡ ಮತ್ತು ತೆಲುಗಿನಲ್ಲಿ ಅನುಸರಿಸುತ್ತದೆ.",
+      "linkLabel": "ಸರಣಿಯನ್ನು ತೆರೆಯಿರಿ"
+    },
+    "hi": {
+      "title": "श्री पद्मावती अम्मवारु कार्तिक ब्रह्मोत्सवम्",
+      "body": "मंदिर और उत्सव खंड में एक नई शृंखला गज ध्वज के आरोहण से लेकर पंचमी तीर्थम् और पुष्पयागम् तक तिरुचानूर के नौ दिनों का अनुसरण करती है, अंग्रेज़ी, हिंदी, तमिऴ्, कन्नड और तेलुगु में।",
+      "linkLabel": "शृंखला खोलें"
+    },
+    "te": {
+      "title": "శ్రీ పద్మావతి అమ్మవారి కార్తీక బ్రహ్మోత్సవం",
+      "body": "ఆలయాలు మరియు ఉత్సవాలు విభాగంలోని కొత్త సిరీస్, గజ ధ్వజారోహణం నుండి పంచమీ తీర్థం, పుష్పయాగం వరకు తిరుచానూరులో జరిగే తొమ్మిది రోజులను ఇంగ్లీషు, హిందీ, తమిళం, కన్నడం, తెలుగు భాషలలో అనుసరిస్తుంది.",
+      "linkLabel": "సిరీస్ తెరవండి"
+    }
+  }
+}

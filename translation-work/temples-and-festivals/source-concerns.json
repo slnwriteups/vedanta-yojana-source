@@ -7,7 +7,8 @@
       "note": "The title calls the Lakṣmī Kāsula Hāram a 'Garland', while the body (item 3) calls it a 'necklace'. Translated faithfully as माला in the title and हार in the body; the owner may wish to align the English.",
       "batch": 8,
       "translator": "claude-code-session-2026-12-09",
-      "status": "open"
+      "status": "resolved",
+      "resolution": "Owner correction 2026-12-09: title is now \"The Fifth Day — Gaja Vāhanam and the Necklace from Tirumala\"; \"Lakṣmī Kāsula Hāram\" kept in the body. Translations re-run (batches 53, 55, 57, 59)."
     },
     {
       "id": "padmavathi-ninth-day-panchami-tirtham.2",
@@ -15,7 +16,8 @@
       "note": "'the offering of a sari and a Snāpana Tirumañjanam for Ammavaru and Chakrattāzhwār' leaves open whether the sari was offered to both or only to Ammavaru. Translated with the same ambiguity; the owner may wish to make it explicit in the English.",
       "batch": 25,
       "translator": "claude-code-session-2026-12-09",
-      "status": "open"
+      "status": "resolved",
+      "resolution": "Owner correction 2026-12-09: the sentence now reads \"At the previous year's Pañcamī Tīrtham, the priests offered the sari to Ammavaru at the Pañcamī Tīrtha Maṇḍapam. Snāpana Tirumañjanam was performed there for both Ammavaru and Chakrattāzhwār.\" Translations re-run (batches 54, 56, 58, 60)."
     }
   ]
 }
