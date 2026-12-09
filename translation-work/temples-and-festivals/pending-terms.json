@@ -1,0 +1,401 @@
+{
+  "note": "Proposed terms awaiting owner approval. Not binding until approved into docs/translation-glossaries/.",
+  "terms": [
+    {
+      "en": "Ammavaru",
+      "forms": {
+        "hi": "अम्मवारु"
+      },
+      "batch": 1,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Śrī Padmavathi",
+      "forms": {
+        "hi": "श्री पद्मावती"
+      },
+      "batch": 1,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Tiruchanur",
+      "forms": {
+        "hi": "तिरुचानूर"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Pañcamī Tīrtham",
+      "forms": {
+        "hi": "पंचमी तीर्थम्"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Padma Sarovaram",
+      "forms": {
+        "hi": "पद्म सरोवरम्"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "sthala purāṇam",
+      "forms": {
+        "hi": "स्थल पुराणम्"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Śrī Stuti",
+      "forms": {
+        "hi": "श्री स्तुति"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Swami Vedanta Desika",
+      "forms": {
+        "hi": "स्वामी वेदांत देशिक"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Śrī Pāñcarātra Āgama",
+      "forms": {
+        "hi": "श्री पांचरात्र आगम"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Māḍa streets",
+      "forms": {
+        "hi": "माड वीथियाँ"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Kārtika Śukla Pañcamī",
+      "forms": {
+        "hi": "कार्तिक शुक्ल पंचमी"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Koil Āzhwār Tirumañjanam",
+      "forms": {
+        "hi": "कोयिल आळ्वार् तिरुमंजनम्"
+      },
+      "batch": 3,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Lakṣa Kumkumārchana",
+      "forms": {
+        "hi": "लक्ष कुंकुमार्चना"
+      },
+      "batch": 3,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Gaja Patākam",
+      "forms": {
+        "hi": "गज पताकम्"
+      },
+      "batch": 3,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Kāliya",
+      "forms": {
+        "hi": "कालिय"
+      },
+      "batch": 3,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "TTD",
+      "forms": {
+        "hi": "टीटीडी"
+      },
+      "batch": 3,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Chinna Śeṣa Vāhanam",
+      "forms": {
+        "hi": "चिन्न शेष वाहनम्"
+      },
+      "batch": 4,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Gopāla Krishna",
+      "forms": {
+        "hi": "गोपाल कृष्ण"
+      },
+      "batch": 4,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Pedda Śeṣa Vāhanam",
+      "forms": {
+        "hi": "पेद्द शेष वाहनम्"
+      },
+      "batch": 5,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Ādiśeṣa",
+      "forms": {
+        "hi": "आदिशेष"
+      },
+      "batch": 5,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Paramapadanātha Alankāram",
+      "forms": {
+        "hi": "परमपदनाथ अलंकारम्"
+      },
+      "batch": 5,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Sarasvatī",
+      "forms": {
+        "hi": "सरस्वती"
+      },
+      "batch": 5,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "ārati",
+      "forms": {
+        "hi": "आरती"
+      },
+      "batch": 5,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Mutyāpu Pandiri Vāhanam",
+      "forms": {
+        "hi": "मुत्यापु पंदिरि वाहनम्"
+      },
+      "batch": 6,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Kāliya Mardana Alankāram",
+      "forms": {
+        "hi": "कालिय मर्दन अलंकारम्"
+      },
+      "batch": 6,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Yoga Narasiṃha",
+      "forms": {
+        "hi": "योग नरसिंह"
+      },
+      "batch": 6,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Yamunā",
+      "forms": {
+        "hi": "यमुना"
+      },
+      "batch": 6,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Kalpavṛkṣa",
+      "forms": {
+        "hi": "कल्पवृक्ष"
+      },
+      "batch": 7,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Śrī Rājamannār Alankāram",
+      "forms": {
+        "hi": "श्री राजमन्नार् अलंकारम्"
+      },
+      "batch": 7,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Paṭṭābhirāma",
+      "forms": {
+        "hi": "पट्टाभिराम"
+      },
+      "batch": 7,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Hanumanta Vāhanam",
+      "forms": {
+        "hi": "हनुमंत वाहनम्"
+      },
+      "batch": 7,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Lakṣmī Kāsula Hāram",
+      "forms": {
+        "hi": "लक्ष्मी कासुल हारम्"
+      },
+      "batch": 8,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Pasupu Maṇḍapam",
+      "forms": {
+        "hi": "पसुपु मंडपम्"
+      },
+      "batch": 8,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Śrī Venkateswara",
+      "forms": {
+        "hi": "श्री वेंकटेश्वर"
+      },
+      "batch": 8,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Mahālakṣmī",
+      "forms": {
+        "hi": "महालक्ष्मी"
+      },
+      "batch": 8,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Sarvabhūpāla Vāhanam",
+      "forms": {
+        "hi": "सर्वभूपाल वाहनम्"
+      },
+      "batch": 9,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Svarṇa Ratham",
+      "forms": {
+        "hi": "स्वर्ण रथम्"
+      },
+      "batch": 9,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "sevā",
+      "forms": {
+        "hi": "सेवा"
+      },
+      "batch": 9,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Sūryaprabha Vāhanam",
+      "forms": {
+        "hi": "सूर्यप्रभा वाहनम्"
+      },
+      "batch": 10,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Chandraprabha Vāhanam",
+      "forms": {
+        "hi": "चंद्रप्रभा वाहनम्"
+      },
+      "batch": 10,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Aśva Vāhanam",
+      "forms": {
+        "hi": "अश्व वाहनम्"
+      },
+      "batch": 11,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Śrīvāri Paḍi Sāre",
+      "forms": {
+        "hi": "श्रीवारि पडि सारे"
+      },
+      "batch": 12,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Pañcamī Tīrtha Maṇḍapam",
+      "forms": {
+        "hi": "पंचमी तीर्थ मंडपम्"
+      },
+      "batch": 12,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    },
+    {
+      "en": "Puṣpayāgam",
+      "forms": {
+        "hi": "पुष्पयागम्"
+      },
+      "batch": 13,
+      "proposedAt": "2026-12-09",
+      "status": "pending"
+    }
+  ]
+}

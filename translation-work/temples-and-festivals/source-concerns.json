@@ -1,0 +1,13 @@
+{
+  "note": "English passages a translator found ambiguous. For the owner to settle in the English (Standard §1 rule 1); translations follow the English as written until then.",
+  "concerns": [
+    {
+      "id": "padmavathi-fifth-day.title",
+      "english": "The Fifth Day — The Elephant and a Garland from Tirumala",
+      "note": "The title calls the Lakṣmī Kāsula Hāram a 'Garland', while the body (item 3) calls it a 'necklace'. Translated faithfully as माला in the title and हार in the body; the owner may wish to align the English.",
+      "batch": 8,
+      "translator": "claude-code-session-2026-12-09",
+      "status": "open"
+    }
+  ]
+}

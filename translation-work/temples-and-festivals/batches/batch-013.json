@@ -1,0 +1,23 @@
+{
+  "book": "temples-and-festivals",
+  "batch": 13,
+  "langs": [
+    "hi"
+  ],
+  "items": [
+    {
+      "id": "padmavathi-pushpayagam.title",
+      "en": "b702b20c6a"
+    },
+    {
+      "id": "padmavathi-pushpayagam.0",
+      "en": "7c21f2e068"
+    },
+    {
+      "id": "padmavathi-pushpayagam.1",
+      "en": "c80e4ec96d"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-09"
+}

@@ -89,6 +89,29 @@
           "title": "రథయాత్ర"
         }
       }
+    },
+    {
+      "title": "Śrī Padmavathi Ammavaru Kārtika Brahmotsavam",
+      "order": 4,
+      "chapters": [
+        "where-sri-padmavathi-appeared",
+        "padmavathi-brahmotsavam-rituals",
+        "padmavathi-first-day",
+        "padmavathi-second-day",
+        "padmavathi-third-day",
+        "padmavathi-fourth-day",
+        "padmavathi-fifth-day",
+        "padmavathi-sixth-day",
+        "padmavathi-seventh-day",
+        "padmavathi-eighth-day-rathotsavam",
+        "padmavathi-ninth-day-panchami-tirtham",
+        "padmavathi-pushpayagam"
+      ],
+      "translations": {
+        "hi": {
+          "title": "श्री पद्मावती अम्मवारु कार्तिक ब्रह्मोत्सवम्"
+        }
+      }
     }
   ],
   "groups": [
@@ -199,6 +222,24 @@
           "title": "శ్రీరంగం"
         }
       }
+    },
+    {
+      "title": "Tiruchanur",
+      "order": 5,
+      "chapters": [
+        "where-sri-padmavathi-appeared",
+        "padmavathi-brahmotsavam-rituals",
+        "padmavathi-first-day",
+        "padmavathi-second-day",
+        "padmavathi-third-day",
+        "padmavathi-fourth-day",
+        "padmavathi-fifth-day",
+        "padmavathi-sixth-day",
+        "padmavathi-seventh-day",
+        "padmavathi-eighth-day-rathotsavam",
+        "padmavathi-ninth-day-panchami-tirtham",
+        "padmavathi-pushpayagam"
+      ]
     }
   ],
   "chapterOrder": [
@@ -229,7 +270,19 @@
     "pagal-pathu",
     "vaikuntha-ekadasi-and-the-paramapada-vasal",
     "raapathu-and-the-vedupari",
-    "nammazhwar-moksham-and-iyarpa"
+    "nammazhwar-moksham-and-iyarpa",
+    "where-sri-padmavathi-appeared",
+    "padmavathi-brahmotsavam-rituals",
+    "padmavathi-first-day",
+    "padmavathi-second-day",
+    "padmavathi-third-day",
+    "padmavathi-fourth-day",
+    "padmavathi-fifth-day",
+    "padmavathi-sixth-day",
+    "padmavathi-seventh-day",
+    "padmavathi-eighth-day-rathotsavam",
+    "padmavathi-ninth-day-panchami-tirtham",
+    "padmavathi-pushpayagam"
   ],
   "resources": [],
   "translations": {

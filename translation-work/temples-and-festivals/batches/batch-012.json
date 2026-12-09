@@ -1,0 +1,31 @@
+{
+  "book": "temples-and-festivals",
+  "batch": 12,
+  "langs": [
+    "hi"
+  ],
+  "items": [
+    {
+      "id": "padmavathi-ninth-day-panchami-tirtham.title",
+      "en": "109fe0f9d6"
+    },
+    {
+      "id": "padmavathi-ninth-day-panchami-tirtham.0",
+      "en": "84869f4695"
+    },
+    {
+      "id": "padmavathi-ninth-day-panchami-tirtham.1",
+      "en": "6248d6ef22"
+    },
+    {
+      "id": "padmavathi-ninth-day-panchami-tirtham.2",
+      "en": "4ff4bf3935"
+    },
+    {
+      "id": "padmavathi-ninth-day-panchami-tirtham.3",
+      "en": "c8939fe116"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-09"
+}
