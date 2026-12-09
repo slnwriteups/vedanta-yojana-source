@@ -4,8 +4,9 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { LanguageCode } from "../../content-lib/schemas/language.ts";
 import { classify, splitParagraphs } from "../../scripts/translation/mechanical.ts";
-import { hash, readJson, ROOT, WORK_DIR, workDir, writeJson } from "../../scripts/translation/work.ts";
+import { fold, hash, readJson, ROOT, WORK_DIR, workDir, writeJson } from "../../scripts/translation/work.ts";
 import { checkTerms, loadGlossaryRules, termsIn, unglossedTerms } from "./glossary.ts";
+import { loadPending } from "./pending-terms.ts";
 import { blocking, checkRecord, type Issue } from "./validate.ts";
 
 /**
@@ -172,6 +173,31 @@ function cardSections(names: string[]): string {
  * mechanical findings, and how approved chapters render the same terms.
  * Examples never come from the chapter under review.
  */
+/** Pending (unapproved) terms whose English occurs in the chapter, with the form proposed for this language. */
+function pendingTermsSection(book: string, record: any, lang: LanguageCode, experiment?: string): string[] {
+  const en = fold(`${record.title}\n${record.body}`);
+  const terms = loadPending(book, experiment).filter((t) => t.status === "pending" && en.includes(fold(t.en).trim()));
+  if (!terms.length) return [];
+  return ["## Pending terms in this chapter", "", "Proposed by the translator, not yet approved. Judge each proposed form as used here.", "", ...terms.map((t) => `- ${t.en} = ${t.forms[lang] ?? "(none proposed for this language; the glossary form applies if listed under the paragraph)"}`), ""];
+}
+
+export interface ReviewerQuestion { id: string; kind: "spelling" | "theology"; chapters: string[]; langs: LanguageCode[]; where: string; question: string; existing: Record<string, string>; proposed: Record<string, string> }
+
+/** Open questions from translation-work/<book>/reviewer-questions.json for this chapter and language: existing wording beside the proposed change. */
+function questionsSection(book: string, chapter: string, lang: LanguageCode, experiment?: string): string[] {
+  const f = path.join(workDir(book, experiment), "reviewer-questions.json");
+  if (!fs.existsSync(f)) return [];
+  const qs = readJson<{ questions: ReviewerQuestion[] }>(f).questions.filter((q) => q.chapters.includes(chapter) && q.langs.includes(lang));
+  if (!qs.length) return [];
+  const L = ["## Open questions for the reviewer", "", "Not applied. Answer spelling questions under `paragraphs`; put theological ones in `theologicalConcerns` for the owner.", ""];
+  for (const q of qs) {
+    L.push(`### ${q.id} (${q.kind}): ${q.where}`, "", q.question, "");
+    if (q.existing.en) L.push(`- EN: ${q.existing.en}`);
+    L.push(`- Existing ${lang.toUpperCase()}: ${q.existing[lang] ?? "(unchanged)"}`, `- Proposed ${lang.toUpperCase()}: ${q.proposed[lang] ?? "no change"}`, "");
+  }
+  return L;
+}
+
 export function reviewPacket(opts: { book: string; chapter: string; lang: LanguageCode; record: any; file: string; experiment?: string }): { markdown: string; template: ReviewReply } {
   const { book, chapter, lang, record } = opts;
   const t = record.translations?.[lang];
@@ -197,6 +223,7 @@ export function reviewPacket(opts: { book: string; chapter: string; lang: Langua
   L.push("## Mechanical findings", "");
   const general = issues.filter((i) => !i.paragraph);
   L.push(general.length ? general.map((i) => `- ${i.level} ${i.field} ${i.rule}: ${i.detail}`).join("\n") : "- none outside paragraphs", "");
+  L.push(...pendingTermsSection(book, record, lang, opts.experiment), ...questionsSection(book, chapter, lang, opts.experiment));
   L.push(`## Title`, "", `EN: ${record.title}`, `${lang.toUpperCase()}: ${t.title ?? "(missing)"}`, "");
   L.push("## Paragraphs", "");
   en.forEach((p, i) => {

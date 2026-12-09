@@ -1,0 +1,115 @@
+{
+  "note": "Open spelling and theological questions for the independent reviewer of the Padmavathi Kārtika Brahmotsavam series. Each lists the existing wording in the chapters and the proposed change, if any. Nothing here has been applied, reviewed or approved. Spelling answers go in the review reply's paragraphs; theological answers go in theologicalConcerns and stay with the owner.",
+  "questions": [
+    {
+      "id": "Q1-mutyapu",
+      "kind": "spelling",
+      "chapters": [
+        "padmavathi-third-day"
+      ],
+      "langs": [
+        "hi",
+        "ta",
+        "kn",
+        "te"
+      ],
+      "where": "¶1 (date line). Telugu also in padmavathi-brahmotsavam-rituals ¶3 and padmavathi-third-day ¶2.",
+      "question": "Should the vāhanam name follow the English transliteration (Mutyāpu) in every language, or the native Telugu word (ముత్యపు, 'of pearls') in Telugu only? Telugu is currently the only language that departs from the transliteration. The chapter titles translate the sense instead ('Beneath the Pearl Canopy'), which is not in question.",
+      "existing": {
+        "en": "Mutyāpu Pandiri Vāhanam",
+        "hi": "मुत्यापु पंदिरि वाहनम्",
+        "ta": "முத்யாபு பந்திரி வாகனம்",
+        "kn": "ಮುತ್ಯಾಪು ಪಂದಿರಿ ವಾಹನ",
+        "te": "ముత్యపు పందిరి వాహనం"
+      },
+      "proposed": {
+        "te": "Option A: keep ముత్యపు పందిరి వాహనం (native Telugu). Option B: ముత్యాపు పందిరి వాహనం (matches the other languages). No change proposed for hi, ta, kn."
+      }
+    },
+    {
+      "id": "Q2-panchami-vowel",
+      "kind": "spelling",
+      "chapters": [
+        "where-sri-padmavathi-appeared",
+        "padmavathi-ninth-day-panchami-tirtham"
+      ],
+      "langs": [
+        "kn",
+        "te"
+      ],
+      "where": "where-sri-padmavathi-appeared ¶1 and ¶5; padmavathi-ninth-day-panchami-tirtham title, ¶1–¶3.",
+      "question": "Kannada and Telugu write the festival name with a long ī (Pañcamī Tīrtham) and the tithi with a short i (Kārtika Śukla Pañcamī). Is that distinction right, or should one spelling be used throughout? Hindi and Tamil use पंचमी / பஞ்சமி in both places.",
+      "existing": {
+        "kn": "ಪಂಚಮೀ ತೀರ್ಥ (festival); ಕಾರ್ತಿಕ ಶುಕ್ಲ ಪಂಚಮಿಯಂದು (tithi)",
+        "te": "పంచమీ తీర్థం (festival); కార్తీక శుక్ల పంచమి నాడు (tithi)"
+      },
+      "proposed": {
+        "kn": "Keep as is, or use ಪಂಚಮಿ ತೀರ್ಥ throughout.",
+        "te": "Keep as is, or use పంచమి తీర్థం throughout."
+      }
+    },
+    {
+      "id": "Q3-te-hanuman-glossary",
+      "kind": "spelling",
+      "chapters": [
+        "padmavathi-fourth-day"
+      ],
+      "langs": [
+        "te"
+      ],
+      "where": "Glossary only. This series uses హనుమంత వాహనం (¶1, ¶3) and never the bare name, so its text is not affected.",
+      "question": "The Telugu glossary has two entries for Hanumān: line 48 'హనుమంతుడు' and line 310 'హనుమాన్'. Both agree on హనుమంత వాహనం for the vāhanam. Which bare form should the glossary keep for future chapters?",
+      "existing": {
+        "te": "docs/translation-glossaries/te.md:48 Hanumān = హనుమంతుడు; te.md:310 Hanumān = హనుమాన్"
+      },
+      "proposed": {
+        "te": "No change to this series. Glossary decision for the owner."
+      }
+    },
+    {
+      "id": "Q4-ta-hamsa",
+      "kind": "spelling",
+      "chapters": [
+        "padmavathi-second-day"
+      ],
+      "langs": [
+        "ta"
+      ],
+      "where": "Title, ¶1 and ¶3.",
+      "question": "Tamil uses ஹம்ஸம் for the bare Haṃsa (title: ஆதிசேஷனும் ஹம்ஸமும்; ¶3: ஹம்ஸத்தின் மீது). The glossary has only 'Hamsa Vāhanam = ஹம்ஸ வாகனம்', so the bare form was not added to the pending terms. Is ஹம்ஸம் acceptable, or should it be அன்னம் / ஹம்ஸ வாகனம்?",
+      "existing": {
+        "ta": "இரண்டாம் நாள் — ஆதிசேஷனும் ஹம்ஸமும் · அம்மவாரு ஹம்ஸத்தின் மீது சரஸ்வதி அலங்காரத்தில் காட்சியளித்தார்."
+      },
+      "proposed": {
+        "ta": "Keep ஹம்ஸம், and add 'Haṃsa = ஹம்ஸம்' to the pending terms if the reviewer agrees."
+      }
+    },
+    {
+      "id": "T1-rests-upon",
+      "kind": "theology",
+      "chapters": [
+        "padmavathi-second-day"
+      ],
+      "langs": [
+        "hi",
+        "ta",
+        "kn",
+        "te"
+      ],
+      "where": "¶2, second sentence.",
+      "question": "English: 'Paramapadam, where Śrīman Nārāyaṇa rests upon Ādiśeṣa.' The Tamil verb பள்ளிகொண்டிருக்கும் means 'reclines', a specific posture the English does not state. Is it acceptable, or does it add to the English? Hindi, Kannada and Telugu use more neutral verbs. The owner decides the theological sense.",
+      "existing": {
+        "en": "Paramapadam, where Śrīman Nārāyaṇa rests upon Ādiśeṣa",
+        "hi": "जहाँ श्रीमन्नारायण आदिशेष पर विराजते हैं",
+        "ta": "ஸ்ரீமன் நாராயணன் ஆதிசேஷன் மீது பள்ளிகொண்டிருக்கும் பரமபதத்தை",
+        "kn": "ಶ್ರೀಮನ್ ನಾರಾಯಣನು ಆದಿಶೇಷನ ಮೇಲೆ ವಿರಮಿಸುವ ಪರಮಪದವನ್ನು",
+        "te": "శ్రీమన్నారాయణుడు ఆదిశేషునిపై విశ్రమించే పరమపదాన్ని"
+      },
+      "proposed": {
+        "ta": "ஸ்ரீமன் நாராயணன் ஆதிசேஷன் மீது எழுந்தருளியிருக்கும் பரமபதத்தை",
+        "kn": "Reviewer to confirm ವಿರಮಿಸುವ matches 'rests upon'; no change proposed.",
+        "te": "Reviewer to confirm విశ్రమించే matches 'rests upon'; no change proposed."
+      }
+    }
+  ]
+}
