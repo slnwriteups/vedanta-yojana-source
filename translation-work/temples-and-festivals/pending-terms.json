@@ -91,11 +91,12 @@
         "hi": "स्वामी वेदांत देशिक",
         "ta": "ஸ்வாமி வேதாந்த தேசிகன்",
         "kn": "ಸ್ವಾಮಿ ವೇದಾಂತ ದೇಶಿಕನ್",
-        "te": "స్వామి వేదాంత దేశికన్"
+        "te": "స్వామి వేదాంత దేశికులు"
       },
       "batch": 2,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "pending",
+      "ownerDecision": "2026-12-09: owner chose దేశికులు as the respectful Telugu form (as in te.md). Still pending approve-terms."
     },
     {
       "en": "Śrī Pāñcarātra Āgama",
@@ -275,16 +276,17 @@
       "status": "pending"
     },
     {
-      "en": "Mutyāpu Pandiri Vāhanam",
+      "en": "Mutyapu Pandiri Vāhanam",
       "forms": {
-        "hi": "मुत्यापु पंदिरि वाहनम्",
-        "ta": "முத்யாபு பந்திரி வாகனம்",
-        "kn": "ಮುತ್ಯಾಪು ಪಂದಿರಿ ವಾಹನ",
+        "hi": "मुत्यपु पंदिरि वाहनम्",
+        "ta": "முத்யபு பந்திரி வாகனம்",
+        "kn": "ಮುತ್ಯಪು ಪಂದಿರಿ ವಾಹನ",
         "te": "ముత్యపు పందిరి వాహనం"
       },
       "batch": 6,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "pending",
+      "ownerDecision": "2026-12-09: owner chose the spelling Mutyapu (short a), matching the Telugu ముత్యపు; hi/ta/kn forms follow. Still pending approve-terms."
     },
     {
       "en": "Kāliya Mardana Alankāram",
@@ -528,6 +530,16 @@
       "batch": 14,
       "proposedAt": "2026-12-09",
       "status": "pending"
+    },
+    {
+      "en": "Haṃsa",
+      "forms": {
+        "ta": "ஹம்ஸம்"
+      },
+      "batch": 67,
+      "proposedAt": "2026-12-09",
+      "status": "pending",
+      "ownerDecision": "2026-12-09: owner asked for Haṃsa = ஹம்ஸம் in the Tamil glossary. Entered here by hand because merge skips glossary needles (hamsa exists in hi/kn/te). Approve with approve-terms to write it to ta.md."
     }
   ]
 }

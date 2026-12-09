@@ -1,0 +1,15 @@
+{
+  "book": "temples-and-festivals",
+  "batch": 64,
+  "langs": [
+    "hi"
+  ],
+  "items": [
+    {
+      "id": "padmavathi-third-day.0",
+      "en": "abd74c3812"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-09"
+}

@@ -35,6 +35,7 @@ Both concerns recorded by the engine in `source-concerns.json` are now resolved 
 
 1. **Day 5 title.** It is now "The Fifth Day — Gaja Vāhanam and the Necklace from Tirumala". The body keeps "Lakṣmī Kāsula Hāram". Translated titles were re-run in batches 53 (hi), 55 (ta), 57 (kn) and 59 (te).
 2. **Day 9 ¶3.** The sentence about the previous year now reads: "At the previous year's Pañcamī Tīrtham, the priests offered the sari to Ammavaru at the Pañcamī Tīrtha Maṇḍapam. Snāpana Tirumañjanam was performed there for both Ammavaru and Chakrattāzhwār." This paragraph was re-run in batches 54 (hi), 56 (ta), 58 (kn) and 60 (te). The other Day 9 paragraphs came back unchanged from the engine's store.
+3. **Day 3 ¶1 spelling (owner decision, later the same day).** "Mutyāpu" is now "Mutyapu", matching the Telugu ముత్యపు. Re-run in batches 64 (hi मुत्यपु), 65 (ta முத்யபு) and 66 (kn ಮುತ್ಯಪು); batch 67 (te) came back unchanged.
 
 No other factual or theological correction is proposed.
 

@@ -31,7 +31,8 @@
       "reasoning": "The vāhanam name is a Telugu word (ముత్యపు, of pearls). The glossaries already treat the parallel Telugu name this way: Muthyāla Pallaki is ముత్యాల పల్లకి in te.md:39 and is transliterated in hi.md:42, ta.md:41 and kn.md:42. Writing ముత్యాపు in Telugu would produce a non-word. No text changed.",
       "ownerFollowUp": "Authorial, optional: the English romanisation Mutyāpu has a long ā that the Telugu word ముత్యపు (mutyapu) does not. If the owner changes the English to Mutyapu, hi/ta/kn ¶1 should follow (e.g. मुत्यपु / முத்யபு / ಮುತ್ಯಪು) through the workflow.",
       "decidedBy": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
-      "decidedAt": "2026-12-09"
+      "decidedAt": "2026-12-09",
+      "ownerDecision": "2026-12-09: use Mutyapu. English padmavathi-third-day ¶1 changed; hi/ta/kn ¶1 re-translated (batches 64–66: मुत्यपु / முத்யபு / ಮುತ್ಯಪು); te unchanged. All four third-day pairs need a new independent review."
     },
     {
       "id": "Q2-panchami-vowel",
@@ -107,7 +108,8 @@
       "affected": "padmavathi-second-day title and ¶3 (ta).",
       "reasoning": "The English keeps the Sanskrit Haṃsa rather than translating it as swan, so a transliteration is the faithful choice; ஹம்ஸம் is the Tamil -ம் form of the glossary ஹம்ஸ (ta.md:37 Hamsa Vāhanam = ஹம்ஸ வாகனம்). A pending term could not be added through merge: the engine skips Haṃsa because hamsa is already a glossary needle in hi/kn/te. Adding Haṃsa = ஹம்ஸம் to ta.md is left to the owner.",
       "decidedBy": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
-      "decidedAt": "2026-12-09"
+      "decidedAt": "2026-12-09",
+      "ownerDecision": "2026-12-09: add Haṃsa = ஹம்ஸம் to the Tamil glossary; entered as a pending term for approve-terms."
     },
     {
       "id": "T1-rests-upon",
@@ -147,5 +149,8 @@
       "decidedBy": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
       "decidedAt": "2026-12-09"
     }
+  ],
+  "ownerDecisions": [
+    "2026-12-09: Swami Vedanta Desika — Telugu దేశికులు is the respectful form; ledger te form changed from దేశికన్ to దేశికులు, pending approve-terms."
   ]
 }
