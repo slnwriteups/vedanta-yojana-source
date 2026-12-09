@@ -248,7 +248,21 @@
         "padmavathi-eighth-day-rathotsavam",
         "padmavathi-ninth-day-panchami-tirtham",
         "padmavathi-pushpayagam"
-      ]
+      ],
+      "translations": {
+        "ta": {
+          "title": "திருச்சானூர்"
+        },
+        "kn": {
+          "title": "ತಿರುಚಾನೂರು"
+        },
+        "hi": {
+          "title": "तिरुचानूर"
+        },
+        "te": {
+          "title": "తిరుచానూరు"
+        }
+      }
     }
   ],
   "chapterOrder": [
