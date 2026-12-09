@@ -1,0 +1,15 @@
+{
+  "book": "temples-and-festivals",
+  "batch": 27,
+  "langs": [
+    "kn"
+  ],
+  "items": [
+    {
+      "id": "@part.3.title",
+      "en": "d671bdc4b8"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-09"
+}
