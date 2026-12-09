@@ -1,5 +1,5 @@
 {
-  "note": "Open spelling and theological questions for the independent reviewer of the Padmavathi Kārtika Brahmotsavam series. Each lists the existing wording in the chapters and the proposed change, if any. Nothing here has been applied, reviewed or approved. Spelling answers go in the review reply's paragraphs; theological answers go in theologicalConcerns and stay with the owner.",
+  "note": "Open spelling and theological questions for the independent reviewer of the Padmavathi Kārtika Brahmotsavam series. Each lists the existing wording in the chapters and the proposed change, if any. Nothing here has been applied, reviewed or approved. Spelling answers go in the review reply's paragraphs; theological answers go in theologicalConcerns and stay with the owner. Decisions recorded by the independent reviewer on 2026-12-09 (decision fields).",
   "questions": [
     {
       "id": "Q1-mutyapu",
@@ -24,7 +24,14 @@
       },
       "proposed": {
         "te": "Option A: keep ముత్యపు పందిరి వాహనం (native Telugu). Option B: ముత్యాపు పందిరి వాహనం (matches the other languages). No change proposed for hi, ta, kn."
-      }
+      },
+      "status": "resolved",
+      "decision": "Keep as is. Telugu keeps the native ముత్యపు పందిరి వాహనం; hi, ta and kn keep the transliteration of the English (मुत्यापु / முத்யாபு / ಮುತ್ಯಾಪು).",
+      "affected": "padmavathi-third-day ¶1 (all four languages); te also padmavathi-brahmotsavam-rituals ¶3 and padmavathi-third-day ¶2, which translate the sense (ముత్యాల పందిరి) and are unaffected.",
+      "reasoning": "The vāhanam name is a Telugu word (ముత్యపు, of pearls). The glossaries already treat the parallel Telugu name this way: Muthyāla Pallaki is ముత్యాల పల్లకి in te.md:39 and is transliterated in hi.md:42, ta.md:41 and kn.md:42. Writing ముత్యాపు in Telugu would produce a non-word. No text changed.",
+      "ownerFollowUp": "Authorial, optional: the English romanisation Mutyāpu has a long ā that the Telugu word ముత్యపు (mutyapu) does not. If the owner changes the English to Mutyapu, hi/ta/kn ¶1 should follow (e.g. मुत्यपु / முத்யபு / ಮುತ್ಯಪು) through the workflow.",
+      "decidedBy": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "decidedAt": "2026-12-09"
     },
     {
       "id": "Q2-panchami-vowel",
@@ -46,7 +53,13 @@
       "proposed": {
         "kn": "Keep as is, or use ಪಂಚಮಿ ತೀರ್ಥ throughout.",
         "te": "Keep as is, or use పంచమి తీర్థం throughout."
-      }
+      },
+      "status": "resolved",
+      "decision": "Keep as is: ಪಂಚಮೀ ತೀರ್ಥ / పంచమీ తీర్థం for the festival name, ಪಂಚಮಿಯಂದು / పంచమి నాడు for the tithi.",
+      "affected": "where-sri-padmavathi-appeared ¶1, ¶5; padmavathi-ninth-day-panchami-tirtham title, ¶1–¶4 (kn, te). Consistent in every occurrence.",
+      "reasoning": "The English writes Pañcamī in both places. The festival name is a Sanskrit compound (पञ्चमीतीर्थ) and keeps the long ī, as Telugu usage for this festival does; the tithi standing alone with a case ending is nativised with short i in Kannada and Telugu (cf. ನಾಗರ ಪಂಚಮಿ, వసంత పంచమి). The same pattern already appears in this series for ಸರಸ್ವತೀ ಅಲಂಕಾರ / ಸರಸ್ವತಿಯನ್ನು. No text changed.",
+      "decidedBy": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "decidedAt": "2026-12-09"
     },
     {
       "id": "Q3-te-hanuman-glossary",
@@ -64,7 +77,13 @@
       },
       "proposed": {
         "te": "No change to this series. Glossary decision for the owner."
-      }
+      },
+      "status": "resolved",
+      "decision": "No conflict for this book. te.md:48 (హనుమంతుడు) is the general entry; te.md:310 (హనుమాన్) sits inside the azhwar-vaibhavam book section (te.md:192–310) and applies to that book only.",
+      "affected": "padmavathi-fourth-day ¶3 (te). Correction to the question: this series does use the bare name once, ఆయనను మోస్తున్న హనుమంతుడు in ¶3, which matches te.md:48. ¶1 and the vāhanam keep హనుమంత వాహనం.",
+      "reasoning": "Book sections override the general line only for their own book; Telugu Sanskrit-root usage favours హనుమంతుడు. No text or glossary change needed.",
+      "decidedBy": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "decidedAt": "2026-12-09"
     },
     {
       "id": "Q4-ta-hamsa",
@@ -82,7 +101,13 @@
       },
       "proposed": {
         "ta": "Keep ஹம்ஸம், and add 'Haṃsa = ஹம்ஸம்' to the pending terms if the reviewer agrees."
-      }
+      },
+      "status": "resolved",
+      "decision": "Keep ஹம்ஸம் (title, ¶3); do not use அன்னம்.",
+      "affected": "padmavathi-second-day title and ¶3 (ta).",
+      "reasoning": "The English keeps the Sanskrit Haṃsa rather than translating it as swan, so a transliteration is the faithful choice; ஹம்ஸம் is the Tamil -ம் form of the glossary ஹம்ஸ (ta.md:37 Hamsa Vāhanam = ஹம்ஸ வாகனம்). A pending term could not be added through merge: the engine skips Haṃsa because hamsa is already a glossary needle in hi/kn/te. Adding Haṃsa = ஹம்ஸம் to ta.md is left to the owner.",
+      "decidedBy": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "decidedAt": "2026-12-09"
     },
     {
       "id": "T1-rests-upon",
@@ -109,7 +134,18 @@
         "ta": "ஸ்ரீமன் நாராயணன் ஆதிசேஷன் மீது எழுந்தருளியிருக்கும் பரமபதத்தை",
         "kn": "Reviewer to confirm ವಿರಮಿಸುವ matches 'rests upon'; no change proposed.",
         "te": "Reviewer to confirm విశ్రమించే matches 'rests upon'; no change proposed."
-      }
+      },
+      "status": "resolved",
+      "decision": "Fidelity correction applied in Tamil: பள்ளிகொண்டிருக்கும் → எழுந்தருளியிருக்கும். hi विराजते, kn ವಿರಮಿಸುವ and te విశ్రమించే kept.",
+      "affected": "padmavathi-second-day ¶2, second sentence (ta changed; hi, kn, te unchanged).",
+      "reasoning": "The English \"rests upon\" names no posture; பள்ளிகொண்டிருக்கும் (reclines) adds one. எழுந்தருளியிருக்கும் is the neutral Tamil for a deity abiding in a place. kn ವಿರಮಿಸು and te విశ్రమించు translate \"rests\" directly; hi विराजना is the neutral word for a deity being present. This is a fidelity judgement only; no theological question remains unless the owner wants the English itself to specify a posture.",
+      "correction": {
+        "batch": 62,
+        "translator": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy-corrections",
+        "status": "changed; needs a further independent review"
+      },
+      "decidedBy": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "decidedAt": "2026-12-09"
     }
   ]
 }
