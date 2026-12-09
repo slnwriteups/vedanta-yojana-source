@@ -1,0 +1,27 @@
+{
+  "book": "temples-and-festivals",
+  "batch": 43,
+  "langs": [
+    "te"
+  ],
+  "items": [
+    {
+      "id": "padmavathi-first-day.title",
+      "en": "b71d81e255"
+    },
+    {
+      "id": "padmavathi-first-day.0",
+      "en": "a039a188cd"
+    },
+    {
+      "id": "padmavathi-first-day.1",
+      "en": "c5cb7cfaae"
+    },
+    {
+      "id": "padmavathi-first-day.2",
+      "en": "2290998554"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-09"
+}
