@@ -662,22 +662,22 @@
   "padmavathi-second-day.ta": {
     "advisory": [
       {
-        "status": "changes-requested",
-        "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+        "status": "approved",
+        "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
         "kind": "ai",
-        "at": "2026-12-09T18:16:09.810Z",
-        "textHash": "43b97cc5f9",
-        "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/padmavathi-second-day.ta.json",
+        "at": "2026-12-09T18:21:37.384Z",
+        "textHash": "e7a190968c",
+        "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-padmavathi-second-day-ta.json",
         "independence": "verified"
       }
     ],
     "linguistic": {
-      "status": "changes-requested",
-      "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "status": "approved",
+      "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
       "kind": "ai",
-      "at": "2026-12-09T18:16:09.810Z",
-      "textHash": "43b97cc5f9",
-      "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/padmavathi-second-day.ta.json",
+      "at": "2026-12-09T18:21:37.384Z",
+      "textHash": "e7a190968c",
+      "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-padmavathi-second-day-ta.json",
       "independence": "verified"
     }
   },
@@ -1014,44 +1014,44 @@
   "where-sri-padmavathi-appeared.ta": {
     "advisory": [
       {
-        "status": "changes-requested",
-        "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+        "status": "approved",
+        "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
         "kind": "ai",
-        "at": "2026-12-09T18:16:11.566Z",
-        "textHash": "69c2221823",
-        "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/where-sri-padmavathi-appeared.ta.json",
+        "at": "2026-12-09T18:21:37.041Z",
+        "textHash": "7c7eab8689",
+        "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-where-sri-padmavathi-appeared-ta.json",
         "independence": "verified"
       }
     ],
     "linguistic": {
-      "status": "changes-requested",
-      "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "status": "approved",
+      "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
       "kind": "ai",
-      "at": "2026-12-09T18:16:11.566Z",
-      "textHash": "69c2221823",
-      "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/where-sri-padmavathi-appeared.ta.json",
+      "at": "2026-12-09T18:21:37.041Z",
+      "textHash": "7c7eab8689",
+      "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-where-sri-padmavathi-appeared-ta.json",
       "independence": "verified"
     }
   },
   "where-sri-padmavathi-appeared.te": {
     "advisory": [
       {
-        "status": "changes-requested",
-        "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+        "status": "approved",
+        "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
         "kind": "ai",
-        "at": "2026-12-09T18:16:11.692Z",
-        "textHash": "f43d18d150",
-        "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/where-sri-padmavathi-appeared.te.json",
+        "at": "2026-12-09T18:21:37.213Z",
+        "textHash": "d3921d4a31",
+        "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-where-sri-padmavathi-appeared-te.json",
         "independence": "verified"
       }
     ],
     "linguistic": {
-      "status": "changes-requested",
-      "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "status": "approved",
+      "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
       "kind": "ai",
-      "at": "2026-12-09T18:16:11.692Z",
-      "textHash": "f43d18d150",
-      "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/where-sri-padmavathi-appeared.te.json",
+      "at": "2026-12-09T18:21:37.213Z",
+      "textHash": "d3921d4a31",
+      "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-where-sri-padmavathi-appeared-te.json",
       "independence": "verified"
     }
   }
