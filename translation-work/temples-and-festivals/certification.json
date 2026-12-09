@@ -883,21 +883,21 @@
     "advisory": [
       {
         "status": "approved",
-        "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+        "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
         "kind": "ai",
-        "at": "2026-12-09T18:16:10.890Z",
-        "textHash": "21d195818b",
-        "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/padmavathi-third-day.hi.json",
+        "at": "2026-12-09T18:25:05.185Z",
+        "textHash": "32fa1841a0",
+        "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-third-hi.json",
         "independence": "verified"
       }
     ],
     "linguistic": {
       "status": "approved",
-      "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
       "kind": "ai",
-      "at": "2026-12-09T18:16:10.890Z",
-      "textHash": "21d195818b",
-      "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/padmavathi-third-day.hi.json",
+      "at": "2026-12-09T18:25:05.185Z",
+      "textHash": "32fa1841a0",
+      "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-third-hi.json",
       "independence": "verified"
     }
   },
@@ -905,21 +905,21 @@
     "advisory": [
       {
         "status": "approved",
-        "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+        "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
         "kind": "ai",
-        "at": "2026-12-09T18:16:11.030Z",
-        "textHash": "0c5665f402",
-        "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/padmavathi-third-day.kn.json",
+        "at": "2026-12-09T18:25:05.336Z",
+        "textHash": "d4e2c35f7b",
+        "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-third-kn.json",
         "independence": "verified"
       }
     ],
     "linguistic": {
       "status": "approved",
-      "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
       "kind": "ai",
-      "at": "2026-12-09T18:16:11.030Z",
-      "textHash": "0c5665f402",
-      "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/padmavathi-third-day.kn.json",
+      "at": "2026-12-09T18:25:05.336Z",
+      "textHash": "d4e2c35f7b",
+      "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-third-kn.json",
       "independence": "verified"
     }
   },
@@ -927,21 +927,21 @@
     "advisory": [
       {
         "status": "approved",
-        "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+        "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
         "kind": "ai",
-        "at": "2026-12-09T18:16:11.138Z",
-        "textHash": "44cfd80178",
-        "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/padmavathi-third-day.ta.json",
+        "at": "2026-12-09T18:25:05.488Z",
+        "textHash": "3dcade5d97",
+        "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-third-ta.json",
         "independence": "verified"
       }
     ],
     "linguistic": {
       "status": "approved",
-      "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
       "kind": "ai",
-      "at": "2026-12-09T18:16:11.138Z",
-      "textHash": "44cfd80178",
-      "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/padmavathi-third-day.ta.json",
+      "at": "2026-12-09T18:25:05.488Z",
+      "textHash": "3dcade5d97",
+      "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-third-ta.json",
       "independence": "verified"
     }
   },
@@ -949,21 +949,21 @@
     "advisory": [
       {
         "status": "approved",
-        "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+        "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
         "kind": "ai",
-        "at": "2026-12-09T18:16:11.263Z",
-        "textHash": "43ad1053ee",
-        "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/padmavathi-third-day.te.json",
+        "at": "2026-12-09T18:25:05.622Z",
+        "textHash": "7f02464f07",
+        "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-third-te.json",
         "independence": "verified"
       }
     ],
     "linguistic": {
       "status": "approved",
-      "by": "independent-review-session-01WaFasb5zFDHuXXP1Ueskyy",
+      "by": "second-independent-review-session_01WaFasYxPmpbzntdwbNw35J",
       "kind": "ai",
-      "at": "2026-12-09T18:16:11.263Z",
-      "textHash": "43ad1053ee",
-      "file": "../../../tmp/claude-0/s/073521001094/scratchpad/rv/replies/padmavathi-third-day.te.json",
+      "at": "2026-12-09T18:25:05.622Z",
+      "textHash": "7f02464f07",
+      "file": "../../../tmp/claude-0/s/273887950213/scratchpad/reply-third-te.json",
       "independence": "verified"
     }
   },
