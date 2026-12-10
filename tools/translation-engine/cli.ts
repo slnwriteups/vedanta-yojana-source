@@ -155,6 +155,9 @@ const FIX: Record<string, string> = {
   "source-needs-review": "owner: complete the editorial review of the English",
 };
 
+// A thrown Error is a usage or input problem: report it in one line (exit 2)
+// instead of crashing with a stack trace. VY_DEBUG=1 shows the stack.
+try {
 switch (command) {
   case "check": {
     const ts = targets();
@@ -451,4 +454,9 @@ switch (command) {
   default:
     console.error("Commands: check, baseline, remediation, glossary, terms, approve-terms, repair-verses, certify, review-packet, record-review, approve-theology, approve-set, status (see the header of tools/translation-engine/cli.ts)");
     process.exit(2);
+}
+} catch (e) {
+  if (process.env.VY_DEBUG) throw e;
+  console.error(`${command}: ${e instanceof Error ? e.message : String(e)}`);
+  process.exit(2);
 }
