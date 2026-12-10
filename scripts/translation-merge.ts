@@ -226,7 +226,7 @@ writeJson(manifestFile, manifest);
 console.log(`Batch ${manifest.batch}: ${accepted} paragraph translations stored, ${rejected} rejected, ${warnings} warning(s).`);
 if (report.length) console.log(report.join("\n"));
 if (concerns.length) console.log(`English concerns for the owner (${path.relative(ROOT, path.join(workDir(bookSlug, experiment), "source-concerns.json"))}): ${concerns.map((c) => c.id).join(", ")}`);
-if (proposed.length) console.log(`New terms proposed (pending owner approval, not in the glossaries): ${proposed.map((t) => t.en).join(", ")}`);
+if (proposed.length) console.log(`Terms proposed or given new language forms (pending owner approval, not in the glossaries): ${proposed.map((t) => t.en).join(", ")}`);
 if (written.length) console.log(`Written to ${experiment ? path.relative(ROOT, candidatesDir) : "content/"}: ${written.join(", ")}`);
 if (held.length) console.log(`Complete but NOT written (blocking errors; the prose stays in the store):\n  ${held.join("\n  ")}`);
 if (waiting.length) console.log(`Waiting for more batches: ${waiting.join("; ")}`);

@@ -44,6 +44,13 @@ npm run test:translation-engine
 # Owner only, at their own terminal (refused in agent sessions, CI and non-interactive shells):
 node tools/translation-engine/cli.ts approve-theology --book=<slug> --chapter=<slug> --lang=te
 node tools/translation-engine/cli.ts approve-terms --book=<slug>
+# or, for a whole reviewed series in one confirmation (theology for every pair + all pending terms):
+node tools/translation-engine/cli.ts approve-set --book=<slug> --set=<name> --show   # read-only preview
+node tools/translation-engine/cli.ts approve-set --book=<slug> --set=<name>          # owner terminal only
+# Exception the owner authorised (10 Dec 2026): an approval the owner gives in chat, recorded by the agent
+# session. Needs the digest the owner was shown and the owner's verbatim words; every record is labelled
+# channel "chat" with the recording session, and the exact-text checks still apply. Never infer approval.
+node tools/translation-engine/cli.ts approve-set --book=<slug> --set=<name> --chat-approval=<file with owner's words> --digest=<shown digest> --recorded-by=<session>
 ```
 
 ## What blocks

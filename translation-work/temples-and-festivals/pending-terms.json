@@ -1,0 +1,591 @@
+{
+  "note": "Proposed terms awaiting owner approval. Not binding until approved into docs/translation-glossaries/.",
+  "terms": [
+    {
+      "en": "Ammavaru",
+      "forms": {
+        "hi": "अम्मवारु",
+        "ta": "அம்மவாரு",
+        "kn": "ಅಮ್ಮವಾರು",
+        "te": "అమ్మవారు"
+      },
+      "batch": 1,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Śrī Padmavathi",
+      "forms": {
+        "hi": "श्री पद्मावती",
+        "ta": "ஸ்ரீ பத்மாவதி",
+        "kn": "ಶ್ರೀ ಪದ್ಮಾವತಿ",
+        "te": "శ్రీ పద్మావతి"
+      },
+      "batch": 1,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Tiruchanur",
+      "forms": {
+        "hi": "तिरुचानूर",
+        "ta": "திருச்சானூர்",
+        "kn": "ತಿರುಚಾನೂರು",
+        "te": "తిరుచానూరు"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Pañcamī Tīrtham",
+      "forms": {
+        "hi": "पंचमी तीर्थम्",
+        "ta": "பஞ்சமி தீர்த்தம்",
+        "kn": "ಪಂಚಮೀ ತೀರ್ಥ",
+        "te": "పంచమీ తీర్థం"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Padma Sarovaram",
+      "forms": {
+        "hi": "पद्म सरोवरम्",
+        "ta": "பத்ம சரோவரம்",
+        "kn": "ಪದ್ಮ ಸರೋವರ",
+        "te": "పద్మ సరోవరం"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "sthala purāṇam",
+      "forms": {
+        "hi": "स्थल पुराणम्",
+        "ta": "ஸ்தல புராணம்",
+        "kn": "ಸ್ಥಲ ಪುರಾಣ",
+        "te": "స్థల పురాణం"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Śrī Stuti",
+      "forms": {
+        "hi": "श्री स्तुति",
+        "ta": "ஸ்ரீ ஸ்துதி",
+        "kn": "ಶ್ರೀ ಸ್ತುತಿ",
+        "te": "శ్రీ స్తుతి"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Swami Vedanta Desika",
+      "forms": {
+        "hi": "स्वामी वेदांत देशिक",
+        "ta": "ஸ்வாமி வேதாந்த தேசிகன்",
+        "kn": "ಸ್ವಾಮಿ ವೇದಾಂತ ದೇಶಿಕನ್",
+        "te": "స్వామి వేదాంత దేశికులు"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "ownerDecision": "2026-12-09: owner chose దేశికులు as the respectful Telugu form (as in te.md). Still pending approve-terms.",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Śrī Pāñcarātra Āgama",
+      "forms": {
+        "hi": "श्री पांचरात्र आगम",
+        "ta": "ஸ்ரீ பாஞ்சராத்ர ஆகமம்",
+        "kn": "ಶ್ರೀ ಪಾಂಚರಾತ್ರ ಆಗಮ",
+        "te": "శ్రీ పాంచరాత్ర ఆగమం"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Māḍa streets",
+      "forms": {
+        "hi": "माड वीथियाँ",
+        "ta": "மாட வீதிகள்",
+        "kn": "ಮಾಡ ಬೀದಿಗಳು",
+        "te": "మాడ వీధులు"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Kārtika Śukla Pañcamī",
+      "forms": {
+        "hi": "कार्तिक शुक्ल पंचमी",
+        "ta": "கார்த்திகை சுக்ல பஞ்சமி",
+        "kn": "ಕಾರ್ತಿಕ ಶುಕ್ಲ ಪಂಚಮಿ",
+        "te": "కార్తీక శుక్ల పంచమి"
+      },
+      "batch": 2,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Koil Āzhwār Tirumañjanam",
+      "forms": {
+        "hi": "कोयिल आळ्वार् तिरुमंजनम्",
+        "ta": "கோயில் ஆழ்வார் திருமஞ்சனம்",
+        "kn": "ಕೋಯಿಲ್ ಆಳ್ವಾರ್ ತಿರುಮಂಜನಂ",
+        "te": "కోయిల్ ఆళ్వార్ తిరుమంజనం"
+      },
+      "batch": 3,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Lakṣa Kumkumārchana",
+      "forms": {
+        "hi": "लक्ष कुंकुमार्चना",
+        "ta": "லக்ஷ குங்குமார்ச்சனை",
+        "kn": "ಲಕ್ಷ ಕುಂಕುಮಾರ್ಚನೆ",
+        "te": "లక్ష కుంకుమార్చన"
+      },
+      "batch": 3,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Gaja Patākam",
+      "forms": {
+        "hi": "गज पताकम्",
+        "ta": "கஜ பதாகம்",
+        "kn": "ಗಜ ಪತಾಕ",
+        "te": "గజ పతాకం"
+      },
+      "batch": 3,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Kāliya",
+      "forms": {
+        "hi": "कालिय",
+        "ta": "காளியன்",
+        "kn": "ಕಾಳಿಯ",
+        "te": "కాళీయుడు"
+      },
+      "batch": 3,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "TTD",
+      "forms": {
+        "hi": "टीटीडी",
+        "ta": "டிடிடி",
+        "kn": "ಟಿಟಿಡಿ",
+        "te": "టీటీడీ"
+      },
+      "batch": 3,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Chinna Śeṣa Vāhanam",
+      "forms": {
+        "hi": "चिन्न शेष वाहनम्",
+        "kn": "ಚಿನ್ನ ಶೇಷ ವಾಹನ",
+        "te": "చిన్న శేష వాహనం"
+      },
+      "batch": 4,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Gopāla Krishna",
+      "forms": {
+        "hi": "गोपाल कृष्ण",
+        "ta": "கோபால கிருஷ்ணர்",
+        "kn": "ಗೋಪಾಲ ಕೃಷ್ಣ",
+        "te": "గోపాల కృష్ణుడు"
+      },
+      "batch": 4,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Pedda Śeṣa Vāhanam",
+      "forms": {
+        "hi": "पेद्द शेष वाहनम्",
+        "kn": "ಪೆದ್ದ ಶೇಷ ವಾಹನ",
+        "te": "పెద్ద శేష వాహనం"
+      },
+      "batch": 5,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Ādiśeṣa",
+      "forms": {
+        "hi": "आदिशेष",
+        "kn": "ಆದಿಶೇಷ",
+        "te": "ఆదిశేషుడు"
+      },
+      "batch": 5,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Paramapadanātha Alankāram",
+      "forms": {
+        "hi": "परमपदनाथ अलंकारम्",
+        "ta": "பரமபதநாதர் அலங்காரம்",
+        "kn": "ಪರಮಪದನಾಥ ಅಲಂಕಾರ",
+        "te": "పరమపదనాథ అలంకారం"
+      },
+      "batch": 5,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Sarasvatī",
+      "forms": {
+        "hi": "सरस्वती",
+        "ta": "சரஸ்வதி",
+        "kn": "ಸರಸ್ವತಿ",
+        "te": "సరస్వతి"
+      },
+      "batch": 5,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "ārati",
+      "forms": {
+        "hi": "आरती",
+        "ta": "ஆரத்தி",
+        "kn": "ಆರತಿ",
+        "te": "హారతి"
+      },
+      "batch": 5,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Mutyapu Pandiri Vāhanam",
+      "forms": {
+        "hi": "मुत्यपु पंदिरि वाहनम्",
+        "ta": "முத்யபு பந்திரி வாகனம்",
+        "kn": "ಮುತ್ಯಪು ಪಂದಿರಿ ವಾಹನ",
+        "te": "ముత్యపు పందిరి వాహనం"
+      },
+      "batch": 6,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "ownerDecision": "2026-12-09: owner chose the spelling Mutyapu (short a), matching the Telugu ముత్యపు; hi/ta/kn forms follow. Still pending approve-terms.",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Kāliya Mardana Alankāram",
+      "forms": {
+        "hi": "कालिय मर्दन अलंकारम्",
+        "ta": "காளிய மர்த்தன அலங்காரம்",
+        "kn": "ಕಾಳಿಯ ಮರ್ದನ ಅಲಂಕಾರ",
+        "te": "కాళీయ మర్దన అలంకారం"
+      },
+      "batch": 6,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Yoga Narasiṃha",
+      "forms": {
+        "hi": "योग नरसिंह",
+        "ta": "யோக நரசிம்மர்",
+        "kn": "ಯೋಗ ನರಸಿಂಹ",
+        "te": "యోగ నరసింహుడు"
+      },
+      "batch": 6,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Yamunā",
+      "forms": {
+        "hi": "यमुना",
+        "ta": "யமுனை",
+        "kn": "ಯಮುನೆ",
+        "te": "యమున"
+      },
+      "batch": 6,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Kalpavṛkṣa",
+      "forms": {
+        "hi": "कल्पवृक्ष",
+        "ta": "கல்பவிருக்ஷம்",
+        "kn": "ಕಲ್ಪವೃಕ್ಷ",
+        "te": "కల్పవృక్షం"
+      },
+      "batch": 7,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Śrī Rājamannār Alankāram",
+      "forms": {
+        "hi": "श्री राजमन्नार् अलंकारम्",
+        "ta": "ஸ்ரீ ராஜமன்னார் அலங்காரம்",
+        "kn": "ಶ್ರೀ ರಾಜಮನ್ನಾರ್ ಅಲಂಕಾರ",
+        "te": "శ్రీ రాజమన్నార్ అలంకారం"
+      },
+      "batch": 7,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Paṭṭābhirāma",
+      "forms": {
+        "hi": "पट्टाभिराम",
+        "ta": "பட்டாபிராமர்",
+        "kn": "ಪಟ್ಟಾಭಿರಾಮ",
+        "te": "పట్టాభిరాముడు"
+      },
+      "batch": 7,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Hanumanta Vāhanam",
+      "forms": {
+        "hi": "हनुमंत वाहनम्",
+        "kn": "ಹನುಮಂತ ವಾಹನ"
+      },
+      "batch": 7,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Lakṣmī Kāsula Hāram",
+      "forms": {
+        "hi": "लक्ष्मी कासुल हारम्",
+        "ta": "லக்ஷ்மி காசுல ஹாரம்",
+        "kn": "ಲಕ್ಷ್ಮೀ ಕಾಸುಲ ಹಾರ",
+        "te": "లక్ష్మీ కాసుల హారం"
+      },
+      "batch": 8,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Pasupu Maṇḍapam",
+      "forms": {
+        "hi": "पसुपु मंडपम्",
+        "ta": "பசுபு மண்டபம்",
+        "kn": "ಪಸುಪು ಮಂಟಪ",
+        "te": "పసుపు మండపం"
+      },
+      "batch": 8,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Śrī Venkateswara",
+      "forms": {
+        "hi": "श्री वेंकटेश्वर",
+        "ta": "ஸ்ரீ வேங்கடேஸ்வரர்",
+        "kn": "ಶ್ರೀ ವೇಂಕಟೇಶ್ವರ",
+        "te": "శ్రీ వేంకటేశ్వర స్వామి"
+      },
+      "batch": 8,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Mahālakṣmī",
+      "forms": {
+        "hi": "महालक्ष्मी",
+        "kn": "ಮಹಾಲಕ್ಷ್ಮಿ",
+        "te": "మహాలక్ష్మి"
+      },
+      "batch": 8,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Sarvabhūpāla Vāhanam",
+      "forms": {
+        "hi": "सर्वभूपाल वाहनम्",
+        "ta": "சர்வபூபால வாகனம்",
+        "kn": "ಸರ್ವಭೂಪಾಲ ವಾಹನ",
+        "te": "సర్వభూపాల వాహనం"
+      },
+      "batch": 9,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Svarṇa Ratham",
+      "forms": {
+        "hi": "स्वर्ण रथम्",
+        "ta": "ஸ்வர்ண ரதம்",
+        "kn": "ಸ್ವರ್ಣ ರಥ",
+        "te": "స్వర్ణ రథం"
+      },
+      "batch": 9,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "sevā",
+      "forms": {
+        "hi": "सेवा",
+        "ta": "சேவை",
+        "kn": "ಸೇವೆ",
+        "te": "సేవ"
+      },
+      "batch": 9,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Sūryaprabha Vāhanam",
+      "forms": {
+        "hi": "सूर्यप्रभा वाहनम्",
+        "kn": "ಸೂರ್ಯಪ್ರಭಾ ವಾಹನ",
+        "te": "సూర్య ప్రభ వాహనం"
+      },
+      "batch": 10,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Chandraprabha Vāhanam",
+      "forms": {
+        "hi": "चंद्रप्रभा वाहनम्",
+        "kn": "ಚಂದ್ರಪ್ರಭಾ ವಾಹನ",
+        "te": "చంద్ర ప్రభ వాహనం"
+      },
+      "batch": 10,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Aśva Vāhanam",
+      "forms": {
+        "hi": "अश्व वाहनम्",
+        "kn": "ಅಶ್ವ ವಾಹನ",
+        "te": "అశ్వ వాహనం"
+      },
+      "batch": 11,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Śrīvāri Paḍi Sāre",
+      "forms": {
+        "hi": "श्रीवारि पडि सारे",
+        "ta": "ஸ்ரீவாரி படி சாரே",
+        "kn": "ಶ್ರೀವಾರಿ ಪಡಿ ಸಾರೆ",
+        "te": "శ్రీవారి పడి సారె"
+      },
+      "batch": 12,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Pañcamī Tīrtha Maṇḍapam",
+      "forms": {
+        "hi": "पंचमी तीर्थ मंडपम्",
+        "ta": "பஞ்சமி தீர்த்த மண்டபம்",
+        "kn": "ಪಂಚಮೀ ತೀರ್ಥ ಮಂಟಪ",
+        "te": "పంచమీ తీర్థ మండపం"
+      },
+      "batch": 12,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Puṣpayāgam",
+      "forms": {
+        "hi": "पुष्पयागम्",
+        "ta": "புஷ்பயாகம்",
+        "kn": "ಪುಷ್ಪಯಾಗ",
+        "te": "పుష్పయాగం"
+      },
+      "batch": 13,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Kārtika",
+      "forms": {
+        "ta": "கார்த்திகை"
+      },
+      "batch": 14,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    },
+    {
+      "en": "Haṃsa",
+      "forms": {
+        "ta": "ஹம்ஸம்"
+      },
+      "batch": 67,
+      "proposedAt": "2026-12-09",
+      "status": "approved",
+      "ownerDecision": "2026-12-09: owner asked for Haṃsa = ஹம்ஸம் in the Tamil glossary. Entered here by hand because merge skips glossary needles (hamsa exists in hi/kn/te). Approve with approve-terms to write it to ta.md.",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
+    }
+  ]
+}

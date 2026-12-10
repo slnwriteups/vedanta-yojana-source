@@ -89,6 +89,38 @@
           "title": "రథయాత్ర"
         }
       }
+    },
+    {
+      "title": "Śrī Padmavathi Ammavaru Kārtika Brahmotsavam",
+      "order": 4,
+      "chapters": [
+        "where-sri-padmavathi-appeared",
+        "padmavathi-brahmotsavam-rituals",
+        "padmavathi-first-day",
+        "padmavathi-second-day",
+        "padmavathi-third-day",
+        "padmavathi-fourth-day",
+        "padmavathi-fifth-day",
+        "padmavathi-sixth-day",
+        "padmavathi-seventh-day",
+        "padmavathi-eighth-day-rathotsavam",
+        "padmavathi-ninth-day-panchami-tirtham",
+        "padmavathi-pushpayagam"
+      ],
+      "translations": {
+        "ta": {
+          "title": "ஸ்ரீ பத்மாவதி அம்மவாரு கார்த்திகை பிரம்மோற்சவம்"
+        },
+        "kn": {
+          "title": "ಶ್ರೀ ಪದ್ಮಾವತಿ ಅಮ್ಮವಾರು ಕಾರ್ತಿಕ ಬ್ರಹ್ಮೋತ್ಸವ"
+        },
+        "hi": {
+          "title": "श्री पद्मावती अम्मवारु कार्तिक ब्रह्मोत्सवम्"
+        },
+        "te": {
+          "title": "శ్రీ పద్మావతి అమ్మవారి కార్తీక బ్రహ్మోత్సవం"
+        }
+      }
     }
   ],
   "groups": [
@@ -199,6 +231,38 @@
           "title": "శ్రీరంగం"
         }
       }
+    },
+    {
+      "title": "Tiruchanur",
+      "order": 5,
+      "chapters": [
+        "where-sri-padmavathi-appeared",
+        "padmavathi-brahmotsavam-rituals",
+        "padmavathi-first-day",
+        "padmavathi-second-day",
+        "padmavathi-third-day",
+        "padmavathi-fourth-day",
+        "padmavathi-fifth-day",
+        "padmavathi-sixth-day",
+        "padmavathi-seventh-day",
+        "padmavathi-eighth-day-rathotsavam",
+        "padmavathi-ninth-day-panchami-tirtham",
+        "padmavathi-pushpayagam"
+      ],
+      "translations": {
+        "ta": {
+          "title": "திருச்சானூர்"
+        },
+        "kn": {
+          "title": "ತಿರುಚಾನೂರು"
+        },
+        "hi": {
+          "title": "तिरुचानूर"
+        },
+        "te": {
+          "title": "తిరుచానూరు"
+        }
+      }
     }
   ],
   "chapterOrder": [
@@ -229,7 +293,19 @@
     "pagal-pathu",
     "vaikuntha-ekadasi-and-the-paramapada-vasal",
     "raapathu-and-the-vedupari",
-    "nammazhwar-moksham-and-iyarpa"
+    "nammazhwar-moksham-and-iyarpa",
+    "where-sri-padmavathi-appeared",
+    "padmavathi-brahmotsavam-rituals",
+    "padmavathi-first-day",
+    "padmavathi-second-day",
+    "padmavathi-third-day",
+    "padmavathi-fourth-day",
+    "padmavathi-fifth-day",
+    "padmavathi-sixth-day",
+    "padmavathi-seventh-day",
+    "padmavathi-eighth-day-rathotsavam",
+    "padmavathi-ninth-day-panchami-tirtham",
+    "padmavathi-pushpayagam"
   ],
   "resources": [],
   "translations": {

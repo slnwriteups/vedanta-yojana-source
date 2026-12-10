@@ -7,6 +7,7 @@ import { args, parseLangs, readJson, ROOT, workDir, writeJson } from "../../scri
 import { applyBaseline, BASELINE_FILE, baselineFrom, loadBaseline, markdownCell, saveBaseline } from "./baseline.ts";
 import { glossaryAudit } from "./glossary.ts";
 import { loadPending, savePending, writeApproved } from "./pending-terms.ts";
+import { applyApprovalSet, confirmationPhrase, describePlan, loadApprovalSet, planApprovalSet } from "./approval-set.ts";
 import { chapterHash, loadLedger, ownerGuard, owners, readiness, recordReview, reviewPacket, saveLedger, translatorsOf, type ReviewReply } from "./review.ts";
 import { blocking, checkRecord, formatIssue, type Issue } from "./validate.ts";
 import { repairVerses } from "./verses.ts";
@@ -28,6 +29,10 @@ import { repairVerses } from "./verses.ts";
  *   review-packet   --book= --chapter= --lang= [--experiment=] [--file=<candidate>]
  *   record-review   --book= --reply=<reply.json> [--experiment=] [--file=<candidate>]
  *   approve-theology --book= --chapter= --lang=  (owner, interactive)
+ *   approve-set     --book= --set= [--show]  (owner, interactive) one confirmation approves a
+ *                   whole series: theology for every reviewed pair and the pending terms
+ *                   --chat-approval=<file> --digest= --recorded-by=  records an approval the
+ *                   owner gave in chat (their verbatim words in <file>); labelled as such
  *   status          --book= [--chapter=] [--langs=]  READY or the reasons not
  */
 
@@ -150,6 +155,9 @@ const FIX: Record<string, string> = {
   "source-needs-review": "owner: complete the editorial review of the English",
 };
 
+// A thrown Error is a usage or input problem: report it in one line (exit 2)
+// instead of crashing with a stack trace. VY_DEBUG=1 shows the stack.
+try {
 switch (command) {
   case "check": {
     const ts = targets();
@@ -362,6 +370,67 @@ switch (command) {
     break;
   }
 
+  case "approve-set": {
+    if (!a.book || !a.set) throw new Error("Give --book=<slug> and --set=<name> (translation-work/<book>/approval-sets/<name>.json)");
+    const book = a.book;
+    const name = a.set;
+    const planFromDisk = () => {
+      const set = loadApprovalSet(book, name);
+      const records = Object.fromEntries(set.chapters.filter((c) => fs.existsSync(chapterFile(book, c))).map((c) => [c, readJson(chapterFile(book, c))]));
+      return planApprovalSet(set, records, loadLedger(book), loadPending(book));
+    };
+    const shown = planFromDisk();
+    console.log(describePlan(name, shown));
+    if (shown.problems.length) {
+      console.error(`Nothing can be recorded: ${shown.problems.length} problem(s) above.`);
+      process.exit(1);
+    }
+    if (a.show) {
+      console.log(`Shown only (--show). At your own terminal, run without --show and type: ${confirmationPhrase(name, shown)}`);
+      break;
+    }
+    if (a["chat-approval"]) {
+      // The owner approved in a chat; an agent session records it. Labelled as a chat approval, never as terminal entry.
+      if (process.env.CI || process.env.GITHUB_ACTIONS) throw new Error("A chat approval is not recorded from CI.");
+      if (!a.digest || !a["recorded-by"]) throw new Error("Give --digest=<the digest the owner was shown> and --recorded-by=<session>");
+      if (a.digest !== shown.digest) {
+        console.error(`Not recorded: the owner was shown ${a.digest}, but the set is now ${shown.digest}. Show the owner the current set again.`);
+        process.exit(1);
+      }
+      const statement = fs.readFileSync(a["chat-approval"], "utf8").trim();
+      const list = owners();
+      const owner = a.owner ? list.find((o) => o.name === a.owner) : list.length === 1 ? list[0] : undefined;
+      if (!owner) throw new Error("Give --owner=<name> as listed in tools/translation-engine/reviewers.json");
+      const ledger = loadLedger(book);
+      const all = loadPending(book);
+      const chat = { recordedBy: a["recorded-by"], statement };
+      const approved = applyApprovalSet(shown, planFromDisk(), ledger, all, owner.name, new Date().toISOString(), name, chat);
+      saveLedger(book, ledger);
+      savePending(book, all);
+      const glossaries = approved.length ? writeApproved(book, approved, "in chat") : [];
+      console.log(`Recorded a CHAT approval by ${owner.name} (recorded by ${chat.recordedBy}) for ${shown.pairs.length} pairs; ${approved.length} terms approved${glossaries.length ? ` (glossaries: ${glossaries.join(", ")})` : ""}. Linguistic reviews unchanged.`);
+      break;
+    }
+    guardOrExit();
+    const phrase = confirmationPhrase(name, shown);
+    const typed = await ask(`To approve all of the above, type exactly:\n  ${phrase}\nAnything else cancels. > `);
+    if (typed !== phrase) {
+      console.log("Cancelled. Nothing recorded.");
+      break;
+    }
+    const email = execFileSync("git", ["config", "user.email"], { cwd: ROOT, encoding: "utf8" }).trim();
+    const owner = owners().find((o) => o.email.toLowerCase() === email.toLowerCase())!;
+    const ledger = loadLedger(book);
+    const all = loadPending(book);
+    const approved = applyApprovalSet(shown, planFromDisk(), ledger, all, owner.name, new Date().toISOString(), name);
+    saveLedger(book, ledger);
+    savePending(book, all);
+    const glossaries = approved.length ? writeApproved(book, approved) : [];
+    console.log(`Recorded: theological approval by ${owner.name} for ${shown.pairs.length} pairs; ${approved.length} terms approved${glossaries.length ? ` (glossaries: ${glossaries.join(", ")})` : ""}. Linguistic reviews unchanged.`);
+    console.log(`Next: node tools/translation-engine/cli.ts status --book=${book}`);
+    break;
+  }
+
   case "status": {
     if (!a.book) throw new Error("Give --book=<slug>");
     const bookRecord = bookOf(a.book);
@@ -383,6 +452,11 @@ switch (command) {
   }
 
   default:
-    console.error("Commands: check, baseline, remediation, glossary, terms, approve-terms, repair-verses, certify, review-packet, record-review, approve-theology, status (see the header of tools/translation-engine/cli.ts)");
+    console.error("Commands: check, baseline, remediation, glossary, terms, approve-terms, repair-verses, certify, review-packet, record-review, approve-theology, approve-set, status (see the header of tools/translation-engine/cli.ts)");
     process.exit(2);
+}
+} catch (e) {
+  if (process.env.VY_DEBUG) throw e;
+  console.error(`${command}: ${e instanceof Error ? e.message : String(e)}`);
+  process.exit(2);
 }

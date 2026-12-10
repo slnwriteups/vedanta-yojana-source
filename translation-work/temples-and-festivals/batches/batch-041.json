@@ -1,0 +1,39 @@
+{
+  "book": "temples-and-festivals",
+  "batch": 41,
+  "langs": [
+    "te"
+  ],
+  "items": [
+    {
+      "id": "where-sri-padmavathi-appeared.title",
+      "en": "c5fb1e50a9"
+    },
+    {
+      "id": "where-sri-padmavathi-appeared.0",
+      "en": "1db5a4c841"
+    },
+    {
+      "id": "where-sri-padmavathi-appeared.1",
+      "en": "a3273d1ad2"
+    },
+    {
+      "id": "where-sri-padmavathi-appeared.2",
+      "en": "33d85f25a9"
+    },
+    {
+      "id": "where-sri-padmavathi-appeared.3",
+      "en": "b59fe877ef"
+    },
+    {
+      "id": "where-sri-padmavathi-appeared.4",
+      "en": "06a61f997a"
+    },
+    {
+      "id": "where-sri-padmavathi-appeared.5",
+      "en": "cb3a0e0acf"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-09"
+}

@@ -1,0 +1,27 @@
+{
+  "book": "temples-and-festivals",
+  "batch": 9,
+  "langs": [
+    "hi"
+  ],
+  "items": [
+    {
+      "id": "padmavathi-sixth-day.title",
+      "en": "b5ea71c961"
+    },
+    {
+      "id": "padmavathi-sixth-day.0",
+      "en": "36fe2943c6"
+    },
+    {
+      "id": "padmavathi-sixth-day.1",
+      "en": "152f6ea93e"
+    },
+    {
+      "id": "padmavathi-sixth-day.2",
+      "en": "237a9c3020"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-09"
+}

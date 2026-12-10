@@ -18,6 +18,8 @@ export interface PendingTerm {
   batch: number;
   proposedAt: string;
   status: "pending" | "approved" | "rejected";
+  /** For a chat approval: who gave it, in what channel, recorded by which session. */
+  approval?: string;
 }
 
 export const pendingPath = (book: string, experiment?: string) => path.join(workDir(book, experiment), "pending-terms.json");
@@ -34,32 +36,42 @@ export function savePending(book: string, terms: PendingTerm[], experiment?: str
 const SCRIPT_OK: Record<LanguageCode, RegExp> = { ta: /^[஀-௿\s]+$/, kn: /^[ಀ-೿\s‌‍]+$/, hi: /^[ऀ-ॿ\s]+$/, te: /^[ఀ-౿\s‌‍]+$/ };
 
 /**
- * Adds a reply's "terms" to the pending list: only terms not already in a
- * glossary or pending, and only forms written wholly in their own script.
- * Returns the terms added.
+ * Adds a reply's "terms" to the pending list, keeping only forms written
+ * wholly in their own script. A term already in a glossary is skipped. A term
+ * already pending gains the forms of languages it lacks (batches run one
+ * language at a time), but an existing form, its status and an approved or
+ * rejected term are never changed. Returns the terms added or extended.
  */
 export function proposeTerms(book: string, raw: unknown, batch: number, experiment?: string): PendingTerm[] {
   const list = Array.isArray(raw) ? (raw as Array<Record<string, string>>) : [];
   const pending = loadPending(book, experiment);
-  const known = new Set([...LANGS.flatMap((l) => loadGlossaryRules(l).map((e) => e.needle)), ...pending.map((p) => fold(p.en).trim())]);
-  const added: PendingTerm[] = [];
+  const glossary = new Set(LANGS.flatMap((l) => loadGlossaryRules(l).map((e) => e.needle)));
+  const byKey = new Map(pending.map((p) => [fold(p.en).trim(), p]));
+  const touched = new Set<PendingTerm>();
   for (const t of list) {
     const en = String(t?.en ?? "").trim();
-    if (!en || known.has(fold(en).trim())) continue;
+    const key = fold(en).trim();
+    if (!en || glossary.has(key)) continue;
     const forms: PendingTerm["forms"] = {};
     for (const l of LANGS) if (typeof t[l] === "string" && SCRIPT_OK[l].test(t[l].trim())) forms[l] = t[l].trim();
     if (!Object.keys(forms).length) continue;
+    const existing = byKey.get(key);
+    if (existing) {
+      if (existing.status !== "pending") continue;
+      for (const l of LANGS) if (forms[l] && !existing.forms[l]) { existing.forms[l] = forms[l]; touched.add(existing); }
+      continue;
+    }
     const term: PendingTerm = { en, forms, batch, proposedAt: new Date().toISOString().slice(0, 10), status: "pending" };
     pending.push(term);
-    added.push(term);
-    known.add(fold(en).trim());
+    byKey.set(key, term);
+    touched.add(term);
   }
-  if (added.length) savePending(book, pending, experiment);
-  return added;
+  if (touched.size) savePending(book, pending, experiment);
+  return [...touched];
 }
 
 /** Writes approved terms into each glossary under a `# --- <book> (owner-approved <date>)` header. */
-export function writeApproved(book: string, terms: PendingTerm[]): string[] {
+export function writeApproved(book: string, terms: PendingTerm[], via = ""): string[] {
   const date = new Date().toISOString().slice(0, 10);
   const changed: string[] = [];
   for (const lang of LANGS) {
@@ -67,7 +79,7 @@ export function writeApproved(book: string, terms: PendingTerm[]): string[] {
     if (!lines.length) continue;
     const file = path.join(ROOT, "docs/translation-glossaries", `${lang}.md`);
     const text = fs.readFileSync(file, "utf8");
-    fs.writeFileSync(file, `${text.replace(/\n*$/, "\n")}# --- ${book} (owner-approved ${date})\n${lines.join("\n")}\n`);
+    fs.writeFileSync(file, `${text.replace(/\n*$/, "\n")}# --- ${book} (owner-approved${via ? ` ${via}` : ""} ${date})\n${lines.join("\n")}\n`);
     changed.push(`${lang} +${lines.length}`);
   }
   return changed;
