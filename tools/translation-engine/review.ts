@@ -50,6 +50,12 @@ export interface Approval {
   note?: string;
   file?: string;
   independence?: "verified" | "unverified";
+  /** Owner approvals only: "chat" when the owner approved in a chat and an agent session recorded it (see approve-set --chat-approval). Absent means the owner's own terminal. */
+  channel?: "terminal" | "chat";
+  /** The session that recorded a chat approval. */
+  recordedBy?: string;
+  /** The owner's words, verbatim, for a chat approval. */
+  ownerStatement?: string;
 }
 
 export interface LedgerEntry {

@@ -18,6 +18,12 @@ import { chapterHash, type Ledger } from "./review.ts";
  * chapters, the languages, and the theological statements to display, as
  * paragraph references. The English is always printed from the live chapter,
  * never copied into the set file.
+ *
+ * Chat approval (exception the owner authorised on 10 December 2026): when
+ * the owner approves a set in a chat with an agent session, the session may
+ * record it with --chat-approval, naming the digest the owner saw and quoting
+ * the owner's words. The same exact-text and digest checks apply, and every
+ * record says it was given in chat and which session recorded it.
  */
 
 export interface StatementRef { chapter: string; paragraph: number }
@@ -85,7 +91,10 @@ export const confirmationPhrase = (name: string, plan: ApprovalPlan) => `approve
  * theological entry of each pair and the status of the shown terms change;
  * linguistic reviews are left as they are. Returns the approved terms.
  */
-export function applyApprovalSet(shown: ApprovalPlan, fresh: ApprovalPlan, ledger: Ledger, pending: PendingTerm[], owner: string, at: string, name: string): PendingTerm[] {
+export interface ChatApproval { recordedBy: string; statement: string }
+
+export function applyApprovalSet(shown: ApprovalPlan, fresh: ApprovalPlan, ledger: Ledger, pending: PendingTerm[], owner: string, at: string, name: string, chat?: ChatApproval): PendingTerm[] {
+  if (chat && (!chat.recordedBy.trim() || !/\bapprove/i.test(chat.statement))) throw new Error("Not recorded: a chat approval needs the recording session and the owner's own words of approval.");
   if (shown.problems.length || fresh.problems.length) throw new Error(`Not recorded: ${[...shown.problems, ...fresh.problems].join("; ")}`);
   if (fresh.digest !== shown.digest) throw new Error("Not recorded: the text, the reviews or the pending terms changed after they were shown. Run the command again.");
   const want = new Set(shown.terms.map((t) => t.en));
@@ -93,9 +102,14 @@ export function applyApprovalSet(shown: ApprovalPlan, fresh: ApprovalPlan, ledge
   if (approved.length !== shown.terms.length) throw new Error("Not recorded: the pending terms changed after they were shown.");
   for (const p of shown.pairs) {
     const entry = (ledger[`${p.chapter}.${p.lang}`] ??= {});
-    entry.theological = { status: "approved", by: owner, kind: "owner", at, textHash: p.textHash, note: `batch approval: ${name} @ ${shown.digest}` };
+    entry.theological = chat
+      ? { status: "approved", by: owner, kind: "owner", at, textHash: p.textHash, channel: "chat", recordedBy: chat.recordedBy, ownerStatement: chat.statement, note: `batch approval: ${name} @ ${shown.digest}; given by ${owner} in chat, recorded by ${chat.recordedBy}, not at the owner's terminal` }
+      : { status: "approved", by: owner, kind: "owner", at, textHash: p.textHash, note: `batch approval: ${name} @ ${shown.digest}` };
   }
-  for (const t of approved) t.status = "approved";
+  for (const t of approved) {
+    t.status = "approved";
+    if (chat) t.approval = `approved by ${owner} in chat ${at.slice(0, 10)} (${name} @ ${shown.digest}), recorded by ${chat.recordedBy}`;
+  }
   return approved;
 }
 

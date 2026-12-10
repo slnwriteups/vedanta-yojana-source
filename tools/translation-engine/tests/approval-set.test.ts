@@ -101,3 +101,38 @@ test("approve-set refuses to record in an agent session, and --show only reads",
   assert.match(shown.stdout, /Shown only \(--show\)/);
   assert.deepEqual([fs.readFileSync(ledgerFile, "utf8"), fs.readFileSync(pendingFile, "utf8")], before);
 });
+
+test("a chat approval keeps the exact-text checks and says it was given in chat, by whom and recorded by which session", () => {
+  const records = { c1: rec("Second."), c2: rec("Other.") };
+  const ledger = reviewed(records);
+  const linguistic = clone(Object.fromEntries(Object.entries(ledger).map(([k, v]) => [k, v.linguistic])));
+  const pending = terms();
+  const plan = planApprovalSet(SET, records, ledger, pending);
+  const chat = { recordedBy: "session-x", statement: "I approve the statements and terms." };
+  assert.throws(() => applyApprovalSet(plan, plan, clone(ledger), terms(), "Owner Name", "now", "demo", { recordedBy: "session-x", statement: "looks fine" }), /owner's own words of approval/);
+  const edited = { ...records, c1: rec("Changed.") };
+  assert.throws(() => applyApprovalSet(plan, planApprovalSet(SET, edited, ledger, pending), ledger, pending, "Owner Name", "now", "demo", chat), /Not recorded/);
+  applyApprovalSet(plan, planApprovalSet(SET, records, ledger, pending), ledger, pending, "Owner Name", "2026-12-10T01:00:00Z", "demo", chat);
+  for (const [k, v] of Object.entries(ledger)) {
+    assert.deepEqual(v.linguistic, linguistic[k]);
+    assert.equal(v.theological!.kind, "owner");
+    assert.equal(v.theological!.channel, "chat");
+    assert.equal(v.theological!.recordedBy, "session-x");
+    assert.equal(v.theological!.ownerStatement, chat.statement);
+    assert.match(v.theological!.note!, /given by Owner Name in chat, recorded by session-x, not at the owner's terminal/);
+  }
+  assert.match(pending[0].approval!, /approved by Owner Name in chat 2026-12-10 \(demo @ \w+\), recorded by session-x/);
+});
+
+test("approve-set --chat-approval refuses a digest the owner was not shown, and writes nothing", () => {
+  const cli = path.join(ROOT, "tools/translation-engine/cli.ts");
+  const files = ["certification.json", "pending-terms.json"].map((f) => path.join(ROOT, "translation-work/temples-and-festivals", f));
+  const before = files.map((f) => fs.readFileSync(f, "utf8"));
+  const stmt = path.join(fs.mkdtempSync(path.join(ROOT, "node_modules/.cache-approval-")), "s.txt");
+  fs.writeFileSync(stmt, "I approve.");
+  const r = spawnSync(process.execPath, [cli, "approve-set", "--book=temples-and-festivals", "--set=padmavathi-brahmotsavam", `--chat-approval=${stmt}`, "--digest=0000000000", "--recorded-by=test"], { cwd: ROOT, encoding: "utf8", env: { ...process.env, CI: "", GITHUB_ACTIONS: "" } });
+  assert.equal(r.status, 1, r.stderr);
+  assert.match(r.stderr, /owner was shown 0000000000/);
+  assert.deepEqual(files.map((f) => fs.readFileSync(f, "utf8")), before);
+  fs.rmSync(path.dirname(stmt), { recursive: true });
+});

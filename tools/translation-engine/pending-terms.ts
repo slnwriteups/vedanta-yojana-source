@@ -18,6 +18,8 @@ export interface PendingTerm {
   batch: number;
   proposedAt: string;
   status: "pending" | "approved" | "rejected";
+  /** For a chat approval: who gave it, in what channel, recorded by which session. */
+  approval?: string;
 }
 
 export const pendingPath = (book: string, experiment?: string) => path.join(workDir(book, experiment), "pending-terms.json");
@@ -69,7 +71,7 @@ export function proposeTerms(book: string, raw: unknown, batch: number, experime
 }
 
 /** Writes approved terms into each glossary under a `# --- <book> (owner-approved <date>)` header. */
-export function writeApproved(book: string, terms: PendingTerm[]): string[] {
+export function writeApproved(book: string, terms: PendingTerm[], via = ""): string[] {
   const date = new Date().toISOString().slice(0, 10);
   const changed: string[] = [];
   for (const lang of LANGS) {
@@ -77,7 +79,7 @@ export function writeApproved(book: string, terms: PendingTerm[]): string[] {
     if (!lines.length) continue;
     const file = path.join(ROOT, "docs/translation-glossaries", `${lang}.md`);
     const text = fs.readFileSync(file, "utf8");
-    fs.writeFileSync(file, `${text.replace(/\n*$/, "\n")}# --- ${book} (owner-approved ${date})\n${lines.join("\n")}\n`);
+    fs.writeFileSync(file, `${text.replace(/\n*$/, "\n")}# --- ${book} (owner-approved${via ? ` ${via}` : ""} ${date})\n${lines.join("\n")}\n`);
     changed.push(`${lang} +${lines.length}`);
   }
   return changed;

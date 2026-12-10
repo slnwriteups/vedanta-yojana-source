@@ -31,6 +31,8 @@ import { repairVerses } from "./verses.ts";
  *   approve-theology --book= --chapter= --lang=  (owner, interactive)
  *   approve-set     --book= --set= [--show]  (owner, interactive) one confirmation approves a
  *                   whole series: theology for every reviewed pair and the pending terms
+ *                   --chat-approval=<file> --digest= --recorded-by=  records an approval the
+ *                   owner gave in chat (their verbatim words in <file>); labelled as such
  *   status          --book= [--chapter=] [--langs=]  READY or the reasons not
  */
 
@@ -382,6 +384,28 @@ switch (command) {
     }
     if (a.show) {
       console.log(`Shown only (--show). At your own terminal, run without --show and type: ${confirmationPhrase(name, shown)}`);
+      break;
+    }
+    if (a["chat-approval"]) {
+      // The owner approved in a chat; an agent session records it. Labelled as a chat approval, never as terminal entry.
+      if (process.env.CI || process.env.GITHUB_ACTIONS) throw new Error("A chat approval is not recorded from CI.");
+      if (!a.digest || !a["recorded-by"]) throw new Error("Give --digest=<the digest the owner was shown> and --recorded-by=<session>");
+      if (a.digest !== shown.digest) {
+        console.error(`Not recorded: the owner was shown ${a.digest}, but the set is now ${shown.digest}. Show the owner the current set again.`);
+        process.exit(1);
+      }
+      const statement = fs.readFileSync(a["chat-approval"], "utf8").trim();
+      const list = owners();
+      const owner = a.owner ? list.find((o) => o.name === a.owner) : list.length === 1 ? list[0] : undefined;
+      if (!owner) throw new Error("Give --owner=<name> as listed in tools/translation-engine/reviewers.json");
+      const ledger = loadLedger(book);
+      const all = loadPending(book);
+      const chat = { recordedBy: a["recorded-by"], statement };
+      const approved = applyApprovalSet(shown, planFromDisk(), ledger, all, owner.name, new Date().toISOString(), name, chat);
+      saveLedger(book, ledger);
+      savePending(book, all);
+      const glossaries = approved.length ? writeApproved(book, approved, "in chat") : [];
+      console.log(`Recorded a CHAT approval by ${owner.name} (recorded by ${chat.recordedBy}) for ${shown.pairs.length} pairs; ${approved.length} terms approved${glossaries.length ? ` (glossaries: ${glossaries.join(", ")})` : ""}. Linguistic reviews unchanged.`);
       break;
     }
     guardOrExit();
