@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
@@ -128,7 +129,7 @@ test("approve-set --chat-approval refuses a digest the owner was not shown, and 
   const cli = path.join(ROOT, "tools/translation-engine/cli.ts");
   const files = ["certification.json", "pending-terms.json"].map((f) => path.join(ROOT, "translation-work/temples-and-festivals", f));
   const before = files.map((f) => fs.readFileSync(f, "utf8"));
-  const stmt = path.join(fs.mkdtempSync(path.join(ROOT, "node_modules/.cache-approval-")), "s.txt");
+  const stmt = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "vy-approval-")), "s.txt");
   fs.writeFileSync(stmt, "I approve.");
   const r = spawnSync(process.execPath, [cli, "approve-set", "--book=temples-and-festivals", "--set=padmavathi-brahmotsavam", `--chat-approval=${stmt}`, "--digest=0000000000", "--recorded-by=test"], { cwd: ROOT, encoding: "utf8", env: { ...process.env, CI: "", GITHUB_ACTIONS: "" } });
   assert.equal(r.status, 1, r.stderr);
