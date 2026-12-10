@@ -11,7 +11,8 @@
       },
       "batch": 1,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Śrī Padmavathi",
@@ -23,7 +24,8 @@
       },
       "batch": 1,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Tiruchanur",
@@ -35,7 +37,8 @@
       },
       "batch": 2,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Pañcamī Tīrtham",
@@ -47,7 +50,8 @@
       },
       "batch": 2,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Padma Sarovaram",
@@ -59,7 +63,8 @@
       },
       "batch": 2,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "sthala purāṇam",
@@ -71,7 +76,8 @@
       },
       "batch": 2,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Śrī Stuti",
@@ -83,7 +89,8 @@
       },
       "batch": 2,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Swami Vedanta Desika",
@@ -95,8 +102,9 @@
       },
       "batch": 2,
       "proposedAt": "2026-12-09",
-      "status": "pending",
-      "ownerDecision": "2026-12-09: owner chose దేశికులు as the respectful Telugu form (as in te.md). Still pending approve-terms."
+      "status": "approved",
+      "ownerDecision": "2026-12-09: owner chose దేశికులు as the respectful Telugu form (as in te.md). Still pending approve-terms.",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Śrī Pāñcarātra Āgama",
@@ -108,7 +116,8 @@
       },
       "batch": 2,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Māḍa streets",
@@ -120,7 +129,8 @@
       },
       "batch": 2,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Kārtika Śukla Pañcamī",
@@ -132,7 +142,8 @@
       },
       "batch": 2,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Koil Āzhwār Tirumañjanam",
@@ -144,7 +155,8 @@
       },
       "batch": 3,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Lakṣa Kumkumārchana",
@@ -156,7 +168,8 @@
       },
       "batch": 3,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Gaja Patākam",
@@ -168,7 +181,8 @@
       },
       "batch": 3,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Kāliya",
@@ -180,7 +194,8 @@
       },
       "batch": 3,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "TTD",
@@ -192,7 +207,8 @@
       },
       "batch": 3,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Chinna Śeṣa Vāhanam",
@@ -203,7 +219,8 @@
       },
       "batch": 4,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Gopāla Krishna",
@@ -215,7 +232,8 @@
       },
       "batch": 4,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Pedda Śeṣa Vāhanam",
@@ -226,7 +244,8 @@
       },
       "batch": 5,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Ādiśeṣa",
@@ -237,7 +256,8 @@
       },
       "batch": 5,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Paramapadanātha Alankāram",
@@ -249,7 +269,8 @@
       },
       "batch": 5,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Sarasvatī",
@@ -261,7 +282,8 @@
       },
       "batch": 5,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "ārati",
@@ -273,7 +295,8 @@
       },
       "batch": 5,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Mutyapu Pandiri Vāhanam",
@@ -285,8 +308,9 @@
       },
       "batch": 6,
       "proposedAt": "2026-12-09",
-      "status": "pending",
-      "ownerDecision": "2026-12-09: owner chose the spelling Mutyapu (short a), matching the Telugu ముత్యపు; hi/ta/kn forms follow. Still pending approve-terms."
+      "status": "approved",
+      "ownerDecision": "2026-12-09: owner chose the spelling Mutyapu (short a), matching the Telugu ముత్యపు; hi/ta/kn forms follow. Still pending approve-terms.",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Kāliya Mardana Alankāram",
@@ -298,7 +322,8 @@
       },
       "batch": 6,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Yoga Narasiṃha",
@@ -310,7 +335,8 @@
       },
       "batch": 6,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Yamunā",
@@ -322,7 +348,8 @@
       },
       "batch": 6,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Kalpavṛkṣa",
@@ -334,7 +361,8 @@
       },
       "batch": 7,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Śrī Rājamannār Alankāram",
@@ -346,7 +374,8 @@
       },
       "batch": 7,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Paṭṭābhirāma",
@@ -358,7 +387,8 @@
       },
       "batch": 7,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Hanumanta Vāhanam",
@@ -368,7 +398,8 @@
       },
       "batch": 7,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Lakṣmī Kāsula Hāram",
@@ -380,7 +411,8 @@
       },
       "batch": 8,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Pasupu Maṇḍapam",
@@ -392,7 +424,8 @@
       },
       "batch": 8,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Śrī Venkateswara",
@@ -404,7 +437,8 @@
       },
       "batch": 8,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Mahālakṣmī",
@@ -415,7 +449,8 @@
       },
       "batch": 8,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Sarvabhūpāla Vāhanam",
@@ -427,7 +462,8 @@
       },
       "batch": 9,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Svarṇa Ratham",
@@ -439,7 +475,8 @@
       },
       "batch": 9,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "sevā",
@@ -451,7 +488,8 @@
       },
       "batch": 9,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Sūryaprabha Vāhanam",
@@ -462,7 +500,8 @@
       },
       "batch": 10,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Chandraprabha Vāhanam",
@@ -473,7 +512,8 @@
       },
       "batch": 10,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Aśva Vāhanam",
@@ -484,7 +524,8 @@
       },
       "batch": 11,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Śrīvāri Paḍi Sāre",
@@ -496,7 +537,8 @@
       },
       "batch": 12,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Pañcamī Tīrtha Maṇḍapam",
@@ -508,7 +550,8 @@
       },
       "batch": 12,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Puṣpayāgam",
@@ -520,7 +563,8 @@
       },
       "batch": 13,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Kārtika",
@@ -529,7 +573,8 @@
       },
       "batch": 14,
       "proposedAt": "2026-12-09",
-      "status": "pending"
+      "status": "approved",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     },
     {
       "en": "Haṃsa",
@@ -538,8 +583,9 @@
       },
       "batch": 67,
       "proposedAt": "2026-12-09",
-      "status": "pending",
-      "ownerDecision": "2026-12-09: owner asked for Haṃsa = ஹம்ஸம் in the Tamil glossary. Entered here by hand because merge skips glossary needles (hamsa exists in hi/kn/te). Approve with approve-terms to write it to ta.md."
+      "status": "approved",
+      "ownerDecision": "2026-12-09: owner asked for Haṃsa = ஹம்ஸம் in the Tamil glossary. Entered here by hand because merge skips glossary needles (hamsa exists in hi/kn/te). Approve with approve-terms to write it to ta.md.",
+      "approval": "approved by Vishnu Sreenivas in chat 2026-12-10 (padmavathi-brahmotsavam @ 412d7d3f05), recorded by claude-code-session_01WaFasaXDmBZqU4aYvNswsJ"
     }
   ]
 }
