@@ -265,11 +265,19 @@ export function announcementLocalDate(today: Date = new Date()): string {
   return `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
 }
 
-/** Presentation order only; parsing/caching/read tracking still use publication dates. */
+/**
+ * Presentation order only; parsing/caching/read tracking still use publication dates.
+ * The newest announcement always comes first, pinned or not. Active pins come
+ * next, so a new announcement moves a pin down by one. Everything else follows,
+ * newest first. Same-date entries keep their file order.
+ */
 export function sortAnnouncements(announcements: readonly Announcement[], today: string = announcementLocalDate()): Announcement[] {
   const pinned = (a: Announcement) => a.pinnedUntil !== undefined && today <= a.pinnedUntil;
-  return announcements.map((announcement, index) => ({ announcement, index }))
-    .sort((a, b) => Number(pinned(b.announcement)) - Number(pinned(a.announcement)) ||
-      b.announcement.date.localeCompare(a.announcement.date) || a.index - b.index)
-    .map(({ announcement }) => announcement);
+  const byDate = announcements.map((announcement, index) => ({ announcement, index }))
+    .sort((a, b) => b.announcement.date.localeCompare(a.announcement.date) || a.index - b.index);
+  const [newest, ...rest] = byDate;
+  if (!newest) return [];
+  // Array.prototype.sort is stable, so rest keeps date order within each group.
+  rest.sort((a, b) => Number(pinned(b.announcement)) - Number(pinned(a.announcement)));
+  return [newest, ...rest].map(({ announcement }) => announcement);
 }
