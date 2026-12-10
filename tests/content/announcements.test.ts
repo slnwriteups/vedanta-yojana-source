@@ -169,17 +169,32 @@ test("preferredAnnouncements: live wins, but never an older list than the bundle
 });
 
 
-test("festival pin survives newer notices, includes the last day and expires afterwards", () => {
+test("the newest announcement leads; an active pin comes next, includes its last day and expires afterwards", () => {
   const parsed = parseAnnouncements({ announcements: [
+    entry({ id: "newest", date: "2026-11-07" }),
     entry({ id: "newer", date: "2026-11-05" }),
     entry({ id: "festival", date: "2026-10-31", pinnedUntil: "2026-11-09" }),
+    entry({ id: "older", date: "2026-10-20" }),
   ] })!;
-  assert.equal(parsed[0].id, "newer", "cache order remains chronological");
-  assert.equal(parsed[1].pinnedUntil, "2026-11-09");
-  assert.deepEqual(sortAnnouncements(parsed, "2026-11-09").map(a => a.id), ["festival", "newer"]);
-  assert.deepEqual(sortAnnouncements(parsed, "2026-11-10").map(a => a.id), ["newer", "festival"]);
-  assert.equal(parsed[0].id, "newer", "presentation sorting does not mutate cache order");
-  assert.equal(preferredAnnouncements(parsed)[0].id, "newer");
+  assert.equal(parsed[0].id, "newest", "cache order remains chronological");
+  assert.equal(parsed[2].pinnedUntil, "2026-11-09");
+  // A new announcement always goes to the top; the pin moves down by one, above everything else.
+  assert.deepEqual(sortAnnouncements(parsed, "2026-11-09").map(a => a.id), ["newest", "festival", "newer", "older"]);
+  assert.deepEqual(sortAnnouncements(parsed, "2026-11-10").map(a => a.id), ["newest", "newer", "festival", "older"]);
+  assert.equal(parsed[0].id, "newest", "presentation sorting does not mutate cache order");
+  assert.equal(preferredAnnouncements(parsed)[0].id, "newest");
+});
+
+test("with no newer announcement the pinned one leads, and several pins keep date order after the newest", () => {
+  const parsed = parseAnnouncements({ announcements: [
+    entry({ id: "pin-new", date: "2026-12-08", pinnedUntil: "2026-12-31" }),
+    entry({ id: "plain", date: "2026-12-05" }),
+    entry({ id: "pin-old", date: "2026-12-01", pinnedUntil: "2026-12-31" }),
+  ] })!;
+  assert.deepEqual(sortAnnouncements(parsed, "2026-12-09").map(a => a.id), ["pin-new", "pin-old", "plain"]);
+  const withNew = parseAnnouncements({ announcements: [entry({ id: "today", date: "2026-12-10" }), ...parsed] })!;
+  assert.deepEqual(sortAnnouncements(withNew, "2026-12-10").map(a => a.id), ["today", "pin-new", "pin-old", "plain"]);
+  assert.deepEqual(sortAnnouncements([], "2026-12-10"), []);
 });
 
 test("pin dates reject malformed and nonexistent days", () => {
