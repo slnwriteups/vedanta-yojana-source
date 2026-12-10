@@ -233,11 +233,15 @@ export default function TabsLayout() {
           tabBarIcon: ({ focused }) => <TabIcon source={NAV_ICONS.settings} focused={focused} tourId="tab-settings" />,
         }}
       />
-      {/* What's New: opened from Home's card, never a tab of its own. */}
+      {/* What's New: opened from Home's card, never a tab of its own. Only its
+          tab-bar button is hidden: `href: null` would make expo-router treat it
+          as a hidden tab and bounce every visit straight back to Home
+          (tests/hidden-tabs.test.ts). */}
       <Tabs.Screen
         name="whats-new"
         options={{
-          href: null,
+          tabBarButton: () => null,
+          tabBarItemStyle: { display: "none" },
           title: t("whatsNewLabel"),
           headerShown: true,
           headerLeft: () => (
