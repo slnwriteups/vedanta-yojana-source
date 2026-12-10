@@ -7,6 +7,7 @@ import { args, parseLangs, readJson, ROOT, workDir, writeJson } from "../../scri
 import { applyBaseline, BASELINE_FILE, baselineFrom, loadBaseline, markdownCell, saveBaseline } from "./baseline.ts";
 import { glossaryAudit } from "./glossary.ts";
 import { loadPending, savePending, writeApproved } from "./pending-terms.ts";
+import { applyApprovalSet, confirmationPhrase, describePlan, loadApprovalSet, planApprovalSet } from "./approval-set.ts";
 import { chapterHash, loadLedger, ownerGuard, owners, readiness, recordReview, reviewPacket, saveLedger, translatorsOf, type ReviewReply } from "./review.ts";
 import { blocking, checkRecord, formatIssue, type Issue } from "./validate.ts";
 import { repairVerses } from "./verses.ts";
@@ -28,6 +29,8 @@ import { repairVerses } from "./verses.ts";
  *   review-packet   --book= --chapter= --lang= [--experiment=] [--file=<candidate>]
  *   record-review   --book= --reply=<reply.json> [--experiment=] [--file=<candidate>]
  *   approve-theology --book= --chapter= --lang=  (owner, interactive)
+ *   approve-set     --book= --set= [--show]  (owner, interactive) one confirmation approves a
+ *                   whole series: theology for every reviewed pair and the pending terms
  *   status          --book= [--chapter=] [--langs=]  READY or the reasons not
  */
 
@@ -362,6 +365,45 @@ switch (command) {
     break;
   }
 
+  case "approve-set": {
+    if (!a.book || !a.set) throw new Error("Give --book=<slug> and --set=<name> (translation-work/<book>/approval-sets/<name>.json)");
+    const book = a.book;
+    const name = a.set;
+    const planFromDisk = () => {
+      const set = loadApprovalSet(book, name);
+      const records = Object.fromEntries(set.chapters.filter((c) => fs.existsSync(chapterFile(book, c))).map((c) => [c, readJson(chapterFile(book, c))]));
+      return planApprovalSet(set, records, loadLedger(book), loadPending(book));
+    };
+    const shown = planFromDisk();
+    console.log(describePlan(name, shown));
+    if (shown.problems.length) {
+      console.error(`Nothing can be recorded: ${shown.problems.length} problem(s) above.`);
+      process.exit(1);
+    }
+    if (a.show) {
+      console.log(`Shown only (--show). At your own terminal, run without --show and type: ${confirmationPhrase(name, shown)}`);
+      break;
+    }
+    guardOrExit();
+    const phrase = confirmationPhrase(name, shown);
+    const typed = await ask(`To approve all of the above, type exactly:\n  ${phrase}\nAnything else cancels. > `);
+    if (typed !== phrase) {
+      console.log("Cancelled. Nothing recorded.");
+      break;
+    }
+    const email = execFileSync("git", ["config", "user.email"], { cwd: ROOT, encoding: "utf8" }).trim();
+    const owner = owners().find((o) => o.email.toLowerCase() === email.toLowerCase())!;
+    const ledger = loadLedger(book);
+    const all = loadPending(book);
+    const approved = applyApprovalSet(shown, planFromDisk(), ledger, all, owner.name, new Date().toISOString(), name);
+    saveLedger(book, ledger);
+    savePending(book, all);
+    const glossaries = approved.length ? writeApproved(book, approved) : [];
+    console.log(`Recorded: theological approval by ${owner.name} for ${shown.pairs.length} pairs; ${approved.length} terms approved${glossaries.length ? ` (glossaries: ${glossaries.join(", ")})` : ""}. Linguistic reviews unchanged.`);
+    console.log(`Next: node tools/translation-engine/cli.ts status --book=${book}`);
+    break;
+  }
+
   case "status": {
     if (!a.book) throw new Error("Give --book=<slug>");
     const bookRecord = bookOf(a.book);
@@ -383,6 +425,6 @@ switch (command) {
   }
 
   default:
-    console.error("Commands: check, baseline, remediation, glossary, terms, approve-terms, repair-verses, certify, review-packet, record-review, approve-theology, status (see the header of tools/translation-engine/cli.ts)");
+    console.error("Commands: check, baseline, remediation, glossary, terms, approve-terms, repair-verses, certify, review-packet, record-review, approve-theology, approve-set, status (see the header of tools/translation-engine/cli.ts)");
     process.exit(2);
 }

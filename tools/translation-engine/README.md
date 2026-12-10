@@ -44,6 +44,9 @@ npm run test:translation-engine
 # Owner only, at their own terminal (refused in agent sessions, CI and non-interactive shells):
 node tools/translation-engine/cli.ts approve-theology --book=<slug> --chapter=<slug> --lang=te
 node tools/translation-engine/cli.ts approve-terms --book=<slug>
+# or, for a whole reviewed series in one confirmation (theology for every pair + all pending terms):
+node tools/translation-engine/cli.ts approve-set --book=<slug> --set=<name> --show   # read-only preview
+node tools/translation-engine/cli.ts approve-set --book=<slug> --set=<name>          # owner terminal only
 ```
 
 ## What blocks

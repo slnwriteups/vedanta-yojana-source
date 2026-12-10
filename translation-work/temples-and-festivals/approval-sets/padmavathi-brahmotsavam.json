@@ -1,0 +1,86 @@
+{
+  "book": "temples-and-festivals",
+  "title": "Śrī Padmavathi Ammavaru Kārtika Brahmotsavam (12 sections)",
+  "chapters": [
+    "where-sri-padmavathi-appeared",
+    "padmavathi-brahmotsavam-rituals",
+    "padmavathi-first-day",
+    "padmavathi-second-day",
+    "padmavathi-third-day",
+    "padmavathi-fourth-day",
+    "padmavathi-fifth-day",
+    "padmavathi-sixth-day",
+    "padmavathi-seventh-day",
+    "padmavathi-eighth-day-rathotsavam",
+    "padmavathi-ninth-day-panchami-tirtham",
+    "padmavathi-pushpayagam"
+  ],
+  "langs": ["hi", "ta", "kn", "te"],
+  "statements": [
+    {
+      "id": "A",
+      "title": "Origin of Ammavaru (temple tradition)",
+      "refs": [
+        { "chapter": "where-sri-padmavathi-appeared", "paragraph": 5 },
+        { "chapter": "padmavathi-ninth-day-panchami-tirtham", "paragraph": 2 },
+        { "chapter": "padmavathi-ninth-day-panchami-tirtham", "paragraph": 4 }
+      ],
+      "concerns": "Tamil ¶5 corrected to மஹாவிஷ்ணு (glossary). No reviewer concern."
+    },
+    {
+      "id": "B",
+      "title": "Verse and attribution",
+      "refs": [
+        { "chapter": "where-sri-padmavathi-appeared", "paragraph": 2 },
+        { "chapter": "where-sri-padmavathi-appeared", "paragraph": 3 },
+        { "chapter": "where-sri-padmavathi-appeared", "paragraph": 4 }
+      ],
+      "concerns": "Telugu attribution corrected to దేశికులు (glossary). No reviewer concern."
+    },
+    {
+      "id": "C",
+      "title": "Āgama",
+      "refs": [{ "chapter": "where-sri-padmavathi-appeared", "paragraph": 6 }]
+    },
+    {
+      "id": "D",
+      "title": "Ammavaru adorned in forms of the Lord (vāhanam = mount, alankāram = adornment, kept distinct)",
+      "refs": [
+        { "chapter": "padmavathi-first-day", "paragraph": 3 },
+        { "chapter": "padmavathi-second-day", "paragraph": 2 },
+        { "chapter": "padmavathi-second-day", "paragraph": 3 },
+        { "chapter": "padmavathi-third-day", "paragraph": 2 },
+        { "chapter": "padmavathi-third-day", "paragraph": 3 },
+        { "chapter": "padmavathi-fourth-day", "paragraph": 2 },
+        { "chapter": "padmavathi-fourth-day", "paragraph": 3 }
+      ],
+      "concerns": "Day 2 ¶2 'rests upon': Tamil changed from பள்ளிகொண்டிருக்கும் (reclines) to எழுந்தருளியிருக்கும், as the English names no posture; Hindi विराजते, Kannada ವಿರಮಿಸುವ, Telugu విశ్రమించే kept as faithful. Day 4 ¶3 Telugu హనుమంతుడు matches the glossary."
+    },
+    {
+      "id": "E",
+      "title": "Statements attributed to TTD",
+      "refs": [
+        { "chapter": "padmavathi-brahmotsavam-rituals", "paragraph": 2 },
+        { "chapter": "padmavathi-fifth-day", "paragraph": 2 }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Garuḍa",
+      "refs": [{ "chapter": "padmavathi-sixth-day", "paragraph": 3 }]
+    },
+    {
+      "id": "G",
+      "title": "Kainkaryam",
+      "refs": [{ "chapter": "padmavathi-eighth-day-rathotsavam", "paragraph": 2 }]
+    },
+    {
+      "id": "H",
+      "title": "Sacred observances",
+      "refs": [
+        { "chapter": "padmavathi-ninth-day-panchami-tirtham", "paragraph": 3 },
+        { "chapter": "padmavathi-pushpayagam", "paragraph": 2 }
+      ]
+    }
+  ]
+}
