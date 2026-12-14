@@ -1,0 +1,379 @@
+{
+  "book": "a-brief-insight-to-visishtadvaita-philosophy",
+  "batch": 4,
+  "langs": [
+    "ta"
+  ],
+  "items": [
+    {
+      "id": "@part.2.title",
+      "en": "a4eac118ee"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.title",
+      "en": "abc0e472fd"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.0",
+      "en": "abc0e472fd"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.1",
+      "en": "e94f498052"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.2",
+      "en": "ac3aeb063d"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.3",
+      "en": "06e6433546"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.4",
+      "en": "8fe09ed8c5"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.5",
+      "en": "33a818f4f7"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.6",
+      "en": "6ab94aa3da"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.7",
+      "en": "0ef95ea1a9"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.8",
+      "en": "0448693cba"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.9",
+      "en": "8c7b00f266"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.10",
+      "en": "58d28eceff"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.11",
+      "en": "43f9f51a71"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.12",
+      "en": "5cde6fb623"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.13",
+      "en": "f6bd4d22da"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.14",
+      "en": "b3f75fe646"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.15",
+      "en": "484af0704d"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.16",
+      "en": "41d738942c"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.17",
+      "en": "6e06b58eaf"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.18",
+      "en": "afc003ba45"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.19",
+      "en": "2a58622c65"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.20",
+      "en": "0c538677b3"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.21",
+      "en": "122a31dff5"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.22",
+      "en": "2c827323df"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.23",
+      "en": "f78327c91a"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.24",
+      "en": "2541769bb8"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.25",
+      "en": "0484987541"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.26",
+      "en": "4db226a1fb"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.27",
+      "en": "3e0a722478"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.28",
+      "en": "321d21434c"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.29",
+      "en": "8298f34347"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.30",
+      "en": "588879014b"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.31",
+      "en": "81cd07ce82"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.32",
+      "en": "985c43b39b"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.33",
+      "en": "6308ed3519"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.34",
+      "en": "9e6d4b325f"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.35",
+      "en": "104f1b2804"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.36",
+      "en": "0f34e16348"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.37",
+      "en": "25063b79b8"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.38",
+      "en": "649dbe460b"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.39",
+      "en": "9fc893453a"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.40",
+      "en": "373f7467ce"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.41",
+      "en": "bfe000cc93"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.42",
+      "en": "4a8c08cba2"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.43",
+      "en": "7ca3837f07"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.44",
+      "en": "c5d7ead1bb"
+    },
+    {
+      "id": "lineage-of-srirangam-srimad-andavan-ashramam.45",
+      "en": "311144fdc2"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.title",
+      "en": "bd3ac66570"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.0",
+      "en": "bd3ac66570"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.1",
+      "en": "e8d9fe32fe"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.2",
+      "en": "98fc1d21e5"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.3",
+      "en": "34f07c5589"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.4",
+      "en": "b4bb595eb2"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.5",
+      "en": "27ba92e645"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.6",
+      "en": "0fad9ebf2c"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.7",
+      "en": "5ea8a9c134"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.8",
+      "en": "841f0089d0"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.9",
+      "en": "c758af864f"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.10",
+      "en": "84ffdda93b"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.11",
+      "en": "3e09013b05"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.12",
+      "en": "7833cc5a66"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.13",
+      "en": "77125b499e"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.14",
+      "en": "e16948fc51"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.15",
+      "en": "1cae2097b1"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.16",
+      "en": "0bbfb227ad"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.17",
+      "en": "49b710fa66"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.18",
+      "en": "c4ea97c714"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.19",
+      "en": "64f591abf7"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.20",
+      "en": "70390fca34"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.21",
+      "en": "95fb5a30dc"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.22",
+      "en": "c86d3c50ed"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.23",
+      "en": "34f65f8b4f"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.24",
+      "en": "5558f8a2a1"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.25",
+      "en": "f3be4c0407"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.26",
+      "en": "49e015f63c"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.27",
+      "en": "eea9c3fdec"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.28",
+      "en": "a1d19aca3f"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.29",
+      "en": "e9b841432a"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.30",
+      "en": "5efb24bfa1"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.31",
+      "en": "43eea47676"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.32",
+      "en": "4ac736b287"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.33",
+      "en": "bdacb18e8b"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.34",
+      "en": "871fe0ad09"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.35",
+      "en": "ed11a155a4"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.36",
+      "en": "f777d0dffc"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.37",
+      "en": "02e858e67d"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.38",
+      "en": "661b864d81"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.39",
+      "en": "1c816d7a74"
+    },
+    {
+      "id": "lineage-of-sri-parakala-matham.40",
+      "en": "2a48d3ab81"
+    },
+    {
+      "id": "lineage-of-sri-ahobila-matham.title",
+      "en": "32b5ea68ea"
+    },
+    {
+      "id": "lineage-of-sri-ahobila-matham.0",
+      "en": "32b5ea68ea"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-14"
+}

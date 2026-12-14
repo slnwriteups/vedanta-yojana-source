@@ -1,0 +1,51 @@
+{
+  "book": "a-brief-insight-to-visishtadvaita-philosophy",
+  "batch": 6,
+  "langs": [
+    "ta"
+  ],
+  "items": [
+    {
+      "id": "lineage-of-sri-poundarikapuram-andavan-ashramam.6",
+      "en": "6cf0da93e7"
+    },
+    {
+      "id": "lineage-of-sri-poundarikapuram-andavan-ashramam.7",
+      "en": "2ed4ee8ac1"
+    },
+    {
+      "id": "lineage-of-sri-vanamamalai-matham.title",
+      "en": "f95edc86bf"
+    },
+    {
+      "id": "lineage-of-sri-vanamamalai-matham.0",
+      "en": "f95edc86bf"
+    },
+    {
+      "id": "lineage-of-sri-vanamamalai-matham.1",
+      "en": "ade0317b5b"
+    },
+    {
+      "id": "lineage-of-sri-vanamamalai-matham.2",
+      "en": "54593d031b"
+    },
+    {
+      "id": "lineage-of-sri-vanamamalai-matham.3",
+      "en": "f6e32c894b"
+    },
+    {
+      "id": "lineage-of-sri-vanamamalai-matham.4",
+      "en": "3a4349f83c"
+    },
+    {
+      "id": "lineage-of-sri-vanamamalai-matham.5",
+      "en": "fb1670bbc0"
+    },
+    {
+      "id": "lineage-of-sri-vanamamalai-matham.6",
+      "en": "134a3760cc"
+    }
+  ],
+  "merged": true,
+  "translator": "claude-code-session-2026-12-14"
+}

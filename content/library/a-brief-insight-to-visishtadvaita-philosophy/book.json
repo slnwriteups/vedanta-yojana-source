@@ -70,7 +70,21 @@
         "lineage-of-sri-ahobila-matham",
         "lineage-of-sri-poundarikapuram-andavan-ashramam",
         "lineage-of-sri-vanamamalai-matham"
-      ]
+      ],
+      "translations": {
+        "ta": {
+          "title": "தற்கால ஸ்ரீவைஷ்ணவ மடங்களும் ஆஸ்ரமங்களும்"
+        },
+        "kn": {
+          "title": "ಇಂದಿನ ಶ್ರೀವೈಷ್ಣವ ಮಠಗಳು ಮತ್ತು ಆಶ್ರಮಗಳು"
+        },
+        "hi": {
+          "title": "वर्तमान श्रीवैष्णव मठ और आश्रम"
+        },
+        "te": {
+          "title": "నేటి శ్రీవైష్ణవ మఠాలు మరియు ఆశ్రమాలు"
+        }
+      }
     }
   ],
   "chapterOrder": [
