@@ -1,0 +1,28 @@
+{
+  "book": "a-brief-insight-to-visishtadvaita-philosophy",
+  "chapter": "present-day-sri-vaishnava-mutts-and-ashramams",
+  "lang": "ta",
+  "textHash": "c6a52f3346",
+  "reviewer": {
+    "name": "claude-review-session-2026-12-14",
+    "kind": "ai"
+  },
+  "checks": {
+    "faithfulness": "pass",
+    "completeness": "pass",
+    "grammar": "pass",
+    "naturalness": "pass",
+    "honorifics": "pass",
+    "terminology": "pass",
+    "doctrine": "pass",
+    "transliteration": "pass",
+    "structure": "pass",
+    "consistency": "pass",
+    "theology": "pass",
+    "readability": "pass"
+  },
+  "register": "pass",
+  "paragraphs": [],
+  "theologicalConcerns": [],
+  "overall": "approve"
+}
