@@ -1,0 +1,35 @@
+{
+  "book": "a-brief-insight-to-visishtadvaita-philosophy",
+  "title": "Present Day Sri Vaishṇava Mutts and Āshramams, with the five mutt-lineage sub-chapters (6 chapters)",
+  "chapters": [
+    "present-day-sri-vaishnava-mutts-and-ashramams",
+    "lineage-of-srirangam-srimad-andavan-ashramam",
+    "lineage-of-sri-parakala-matham",
+    "lineage-of-sri-ahobila-matham",
+    "lineage-of-sri-poundarikapuram-andavan-ashramam",
+    "lineage-of-sri-vanamamalai-matham"
+  ],
+  "langs": ["hi", "ta", "kn", "te"],
+  "statements": [
+    {
+      "id": "A",
+      "title": "The mutts, their roots in Swami Rāmānuja, and the āchārya's grace",
+      "refs": [{ "chapter": "present-day-sri-vaishnava-mutts-and-ashramams", "paragraph": 2 }],
+      "concerns": "Reviewer findings applied: Parakāla and Vānamāmalai spellings, the last sentence's comma splice and pronoun (ta, kn, te), a calque (hi) and number agreement (kn). No open concern."
+    },
+    {
+      "id": "B",
+      "title": "Founding of each mutt and its paramparā before the first pontiff",
+      "refs": [
+        { "chapter": "lineage-of-srirangam-srimad-andavan-ashramam", "paragraph": 2 },
+        { "chapter": "lineage-of-sri-parakala-matham", "paragraph": 2 },
+        { "chapter": "lineage-of-sri-parakala-matham", "paragraph": 3 },
+        { "chapter": "lineage-of-sri-ahobila-matham", "paragraph": 2 },
+        { "chapter": "lineage-of-sri-ahobila-matham", "paragraph": 3 },
+        { "chapter": "lineage-of-sri-poundarikapuram-andavan-ashramam", "paragraph": 2 },
+        { "chapter": "lineage-of-sri-vanamamalai-matham", "paragraph": 2 }
+      ],
+      "concerns": "Added emphatic particles removed (ta, kn, te). Open for the owner (English, not translation): Andavan ¶45 says twelfth pontiff; Ahobila spells Kesacvachariyar and both Thiruevullur and Thiruvallur."
+    }
+  ]
+}
