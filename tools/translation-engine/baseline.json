@@ -1013,30 +1013,6 @@
       "detail": "\"पेरुमाळ्\" for Perumāḷ; the glossary forbids it (use पेरुमाल; hi.md:8, hi.md:200)"
     },
     {
-      "file": "content/library/a-brief-insight-to-visishtadvaita-philosophy/chapters/present-day-sri-vaishnava-mutts-and-ashramams.json",
-      "lang": "ta",
-      "field": "body",
-      "rule": "paragraph-parity",
-      "fingerprint": "3a7a21cbc0",
-      "detail": "2 English paragraphs, 3 translated; never merge or split (Standard §1 rule 5)"
-    },
-    {
-      "file": "content/library/a-brief-insight-to-visishtadvaita-philosophy/chapters/present-day-sri-vaishnava-mutts-and-ashramams.json",
-      "lang": "kn",
-      "field": "body",
-      "rule": "paragraph-parity",
-      "fingerprint": "01cace42b6",
-      "detail": "2 English paragraphs, 3 translated; never merge or split (Standard §1 rule 5)"
-    },
-    {
-      "file": "content/library/a-brief-insight-to-visishtadvaita-philosophy/chapters/present-day-sri-vaishnava-mutts-and-ashramams.json",
-      "lang": "hi",
-      "field": "body",
-      "rule": "paragraph-parity",
-      "fingerprint": "1827465a4a",
-      "detail": "2 English paragraphs, 3 translated; never merge or split (Standard §1 rule 5)"
-    },
-    {
       "file": "content/library/a-brief-insight-to-visishtadvaita-philosophy/chapters/charama-shlokams.json",
       "lang": "ta",
       "field": "body",
