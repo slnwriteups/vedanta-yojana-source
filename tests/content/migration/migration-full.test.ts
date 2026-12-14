@@ -66,9 +66,9 @@ test("exactly 107 Divya Desam records exist in content/divya-desams/ (108 source
   assert.equal(ddOutputFiles.length, 107);
 });
 
-test("the original recovered book still exists, with exactly 61 chapters (51 migrated; Artha Panchakam and Swami Deshikan's Return to Sri Rangam since split into sub-chapters)", () => {
+test("the original recovered book still exists, with exactly 66 chapters (51 migrated; Artha Panchakam and Swami Deshikan's Return to Sri Rangam since split into sub-chapters; 5 mutt-lineage sub-chapters added under Present Day Sri Vaishnava Mutts and Ashramams)", () => {
   assert.ok(bookDir, `${ORIGINAL_BOOK_SLUG} directory missing from content/library/`);
-  assert.equal(chapterFiles.length, 61);
+  assert.equal(chapterFiles.length, 66);
 });
 
 test("exactly 1 Knowledge record exists", () => {
@@ -79,7 +79,7 @@ test("exactly 1 held-back unresolved record exists (Page150)", () => {
   assert.equal(unresolvedFiles.length, 1);
 });
 
-test("no unexpected content records: total /content file count matches exactly 107+61+1(book.json)+1+1+1(README)+15(_provenance/divya-desams, post image-fixes)+1(_provenance/library, Phase 6E)+1(_provenance/library, chapter needsReview corrections)+76(sri-rama-charithram: 1 book.json + 75 chapters)+34(srimad-bhagavata-kathasagaram: 1 book.json + 33 chapters)+71(jaya: 1 book.json + 70 chapters)+39(azhwar-vaibhavam blog: 1 book.json + 38 posts)+41(temples-and-festivals blog: 1 book.json + 40 posts)+12(nityasuri-vaibhavam blog: 1 book.json + 11 posts)+1(announcements.json)+89(sri-vishnu-sahasranaama-anubhavam: 1 book.json + 88 chapters)+28(sri-vishnu-sahasranaama-anubhavam birth-star appendix: 28 chapters) = 580", () => {
+test("no unexpected content records: total /content file count matches exactly 107+66+1(book.json)+1+1+1(README)+15(_provenance/divya-desams, post image-fixes)+1(_provenance/library, Phase 6E)+1(_provenance/library, chapter needsReview corrections)+76(sri-rama-charithram: 1 book.json + 75 chapters)+34(srimad-bhagavata-kathasagaram: 1 book.json + 33 chapters)+71(jaya: 1 book.json + 70 chapters)+39(azhwar-vaibhavam blog: 1 book.json + 38 posts)+41(temples-and-festivals blog: 1 book.json + 40 posts)+12(nityasuri-vaibhavam blog: 1 book.json + 11 posts)+1(announcements.json)+89(sri-vishnu-sahasranaama-anubhavam: 1 book.json + 88 chapters)+28(sri-vishnu-sahasranaama-anubhavam birth-star appendix: 28 chapters) = 585", () => {
   // Phase 6E added content/_provenance/ -- one small JSON file per Divya
   // Desam record that received a category-B text supplement and/or a
   // book-sourced image/shrine from "108 Divyadesam 2nd Edition.pdf" (101
@@ -157,7 +157,8 @@ test("no unexpected content records: total /content file count matches exactly 1
   // the 4 Āshāḍha Ekādashi chapters were then unpublished: 566 -> 562.
   // Six Temples and Festivals posts on the Sri Rangam Adhyayana Utsavam: 562 -> 568.
   // Twelve Temples and Festivals posts on the Tiruchanur Kārtika Brahmotsavam: 568 -> 580.
-  assert.equal(total, 580);
+  // Five mutt-lineage sub-chapters in A Brief Insight to Visishtadvaita Philosophy: 580 -> 585.
+  assert.equal(total, 585);
 });
 
 function countFilesRecursive(dir: string): number {
@@ -553,8 +554,8 @@ test("H: chapter order values are all unique within the one book", () => {
   assert.equal(new Set(orders).size, orders.length);
 });
 
-test("H: book.chapterOrder lists exactly the 61 chapter slugs, in ascending order value", () => {
-  assert.equal(bookRecord.chapterOrder.length, 61);
+test("H: book.chapterOrder lists exactly the 66 chapter slugs, in ascending order value", () => {
+  assert.equal(bookRecord.chapterOrder.length, 66);
   const sortedBySlugOrder = [...chapterRecords].sort((a, b) => a.order - b.order).map((c) => c.slug);
   assert.deepEqual(bookRecord.chapterOrder, sortedBySlugOrder);
 });

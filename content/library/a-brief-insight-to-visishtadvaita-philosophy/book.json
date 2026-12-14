@@ -59,6 +59,18 @@
           "title": "స్వామి దేశికన్ శ్రీరంగానికి తిరిగి రావడం"
         }
       }
+    },
+    {
+      "title": "Present Day Sri Vaishṇava Mutts and Āshramams",
+      "order": 3,
+      "chapters": [
+        "present-day-sri-vaishnava-mutts-and-ashramams",
+        "lineage-of-srirangam-srimad-andavan-ashramam",
+        "lineage-of-sri-parakala-matham",
+        "lineage-of-sri-ahobila-matham",
+        "lineage-of-sri-poundarikapuram-andavan-ashramam",
+        "lineage-of-sri-vanamamalai-matham"
+      ]
     }
   ],
   "chapterOrder": [
@@ -117,6 +129,11 @@
     "guru-parampara-from-ramanjacharya-to-swami-desikan-vadakalai-sampradayam",
     "guru-parampara-from-ramanujacharya-to-manavala-mamunigal-tenkalai-sampradayam",
     "present-day-sri-vaishnava-mutts-and-ashramams",
+    "lineage-of-srirangam-srimad-andavan-ashramam",
+    "lineage-of-sri-parakala-matham",
+    "lineage-of-sri-ahobila-matham",
+    "lineage-of-sri-poundarikapuram-andavan-ashramam",
+    "lineage-of-sri-vanamamalai-matham",
     "charama-shlokams",
     "varaha-charama-shlokam",
     "rama-charama-shlokam",

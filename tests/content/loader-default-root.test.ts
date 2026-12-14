@@ -87,7 +87,7 @@ test("B: loadBooks()/loadBook()/loadChapters() resolve the real recovered book",
   assert.equal(book?.title, "A Brief Insight to Visishtadvaita Philosophy");
 
   const chapters = loadChapters("a-brief-insight-to-visishtadvaita-philosophy");
-  assert.equal(chapters.length, 61);
+  assert.equal(chapters.length, 66);
 
   const ramaBook = loadBook("sri-rama-charithram");
   assert.ok(ramaBook);
