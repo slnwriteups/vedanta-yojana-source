@@ -80,10 +80,10 @@ test("Divya Desams: Sri Rangam still resolves for the detail screen", () => {
   assert.ok(loadDivyaDesam("sri-rangam"));
 });
 
-test("Library: the book still has all 61 chapters after the UI rewrite", () => {
+test("Library: the book still has all 66 chapters after the UI rewrite", () => {
   const book = loadBook(BOOK_SLUG);
   assert.ok(book);
-  assert.equal(loadChapters(BOOK_SLUG).length, 61);
+  assert.equal(loadChapters(BOOK_SLUG).length, 66);
 });
 
 test("Search: the offline corpus still surfaces a real record for a matching query", () => {
@@ -99,7 +99,7 @@ test("Images: Sri Rangam's sourceAssetUuid still matches a real file under publi
   assert.ok(withImage, "expected sri-rangam to have at least one image with a matching file on disk");
 });
 
-test("Images: public/images/ still has 272 real files for the manifest generator to enumerate", () => {
+test("Images: public/images/ still has 274 real files for the manifest generator to enumerate", () => {
   // 217 from the original migration + 174 added by Phase 6E from "108
   // Divyadesam 2nd Edition.pdf" (see content/_provenance/divya-desams/),
   // minus 149 removed as post-Phase-6E-C near-duplicates (same photo,
@@ -117,5 +117,7 @@ test("Images: public/images/ still has 272 real files for the manifest generator
   // The Wix festival posts then added 18 to Temples and Festivals (4 Jyeshthābhishekam,
   // 2 Snāna Yātrā, 6 Ratha Yātrā, 3 Sri Rangam Narasimha shrines, 3 Pandharpur): 275.
   // The Pandharpur post was then unpublished at the owner's request, with its 3: 272.
-  assert.equal(fs.readdirSync(IMAGES_ROOT).length, 272);
+  // The Sri Vaishnava Guruparamparai chart then added 2 to the Visishtadvaita
+  // book (pages 1-2 joined, and page 3): 274.
+  assert.equal(fs.readdirSync(IMAGES_ROOT).length, 274);
 });

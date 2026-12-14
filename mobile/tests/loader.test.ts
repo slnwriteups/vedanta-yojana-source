@@ -53,11 +53,11 @@ test("the recovered Book resolves with its real title and full chapter set", () 
   // Phase 6E confirmed "A Brief Insight to Visishtadvaita Philosophy.pdf"
   // as the source for 17 of this book's chapters and supplemented the
   // book's title/author accordingly. 4 misplaced Srimad Bhagavatham
-  // fragment chapters were later removed, leaving 51 (61 once two were split into sub-chapters).
+  // fragment chapters were later removed, leaving 51 (61 once two were split into sub-chapters, 66 with the five mutt-lineage sub-chapters).
   assert.equal(book?.title, "A Brief Insight to Visishtadvaita Philosophy");
 
   const chapters = loadChapters("a-brief-insight-to-visishtadvaita-philosophy");
-  assert.equal(chapters.length, 61);
+  assert.equal(chapters.length, 66);
 
   const ramaBook = loadBook("sri-rama-charithram");
   assert.ok(ramaBook, "sri-rama-charithram did not resolve");

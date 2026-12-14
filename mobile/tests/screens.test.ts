@@ -125,9 +125,9 @@ test("Library: the chapter screen resolves its book through the merged catalog, 
   assert.doesNotMatch(source, /\bloadBook\(/, "chapter screen must not use the bundled-only loadBook()");
 });
 
-test("Library: 61 chapters are available for the book screen, in ascending order", () => {
+test("Library: 66 chapters are available for the book screen, in ascending order", () => {
   const chapters = loadChapters(BOOK_SLUG);
-  assert.equal(chapters.length, 61);
+  assert.equal(chapters.length, 66);
   for (let i = 1; i < chapters.length; i++) {
     assert.ok(chapters[i].order > chapters[i - 1].order);
   }
