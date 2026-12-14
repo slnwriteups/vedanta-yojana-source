@@ -9,7 +9,15 @@
     "needsReview": false
   },
   "body": "Guru Paramparā from Ramanjacharya to Swami Deshikan (Vadakalai Sampradāyam)\n\nSwami Rāmānujar-> Tirukkuṟugai Pillan-> Sri Vishṇu Chittar-> Sri Satya Vada Guru-> Kidambi Appular-> Swami Deshikan.",
-  "images": [],
+  "images": [
+    {
+      "assetId": "guru-parampara-from-ramanjacharya-to-swami-desikan-vadakalai-sampradayam-external-1",
+      "sourceAssetUuid": "96e23c1b-72da-40bc-840b-dfec8b210cc8",
+      "sourceOriginalName": "Sri-Vaishnava-Guru-Paramparai-Chart-page-1.jpg (synthetic name -- page 1 of https://www.scribd.com/document/431026113/Sri-Vaishnava-Guru-Paramparai-Chart)",
+      "alt": null,
+      "altStatus": "needs-review"
+    }
+  ],
   "translations": {
     "ta": {
       "title": "ராமானுஜாசார்யரிலிருந்து ஸ்வாமி தேசிகன் வரையிலான குரு பரம்பரை (வடகலை சம்பிரதாயம்)",

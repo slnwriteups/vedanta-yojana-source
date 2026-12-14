@@ -382,13 +382,15 @@ test("F: every SAP-migrated image reference resolves to a real image-map.json as
   // that were never part of the original SAP export and therefore
   // correctly have no image-map.json entry. Excluded from this check,
   // which is specifically about the SAP migration's own image resolution.
+  // Images added later from other outside sources carry "-external-" in
+  // their assetId for the same reason.
   const imageMap = readJson(IMAGE_MAP_FILE);
   const knownUuids = new Set(imageMap.images.map((i: any) => i.assetUuid));
   const allRecords = [...ddOutputRecords, ...chapterRecords, ...knowledgeRecords];
   let checked = 0;
   for (const record of allRecords) {
     for (const image of record.images ?? []) {
-      if (image.assetId.includes("-book-")) continue;
+      if (image.assetId.includes("-book-") || image.assetId.includes("-external-")) continue;
       assert.ok(knownUuids.has(image.sourceAssetUuid), `unresolvable image UUID ${image.sourceAssetUuid} in ${record.slug}`);
       // Alt text is never invented: an image is either awaiting review, or
       // has alt text a person confirmed (Tirunarayanapuram's photos carry the
