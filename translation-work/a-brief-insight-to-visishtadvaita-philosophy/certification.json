@@ -2,9 +2,9 @@
   "lineage-of-srirangam-srimad-andavan-ashramam.ta": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:34.829Z",
+      "checkedAt": "2026-12-14T18:39:20.052Z",
       "warnings": 2,
-      "textHash": "d4dbf81a91"
+      "textHash": "47fdc95e01"
     },
     "advisory": [
       {
@@ -30,9 +30,9 @@
   "lineage-of-srirangam-srimad-andavan-ashramam.kn": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:34.830Z",
+      "checkedAt": "2026-12-14T18:39:20.053Z",
       "warnings": 1,
-      "textHash": "10550cf45c"
+      "textHash": "a95faecfb7"
     },
     "advisory": [
       {
@@ -58,9 +58,9 @@
   "lineage-of-srirangam-srimad-andavan-ashramam.hi": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:34.830Z",
+      "checkedAt": "2026-12-14T18:39:20.053Z",
       "warnings": 1,
-      "textHash": "dff726bb71"
+      "textHash": "18fe6ca009"
     },
     "advisory": [
       {
@@ -86,9 +86,9 @@
   "lineage-of-srirangam-srimad-andavan-ashramam.te": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:34.830Z",
+      "checkedAt": "2026-12-14T18:39:20.053Z",
       "warnings": 3,
-      "textHash": "ae1db4e8b8"
+      "textHash": "974bf9ae5f"
     },
     "advisory": [
       {
@@ -114,9 +114,9 @@
   "lineage-of-sri-parakala-matham.ta": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.118Z",
+      "checkedAt": "2026-12-14T18:39:20.478Z",
       "warnings": 0,
-      "textHash": "52eddb6e5c"
+      "textHash": "d0c79a414f"
     },
     "advisory": [
       {
@@ -142,7 +142,7 @@
   "lineage-of-sri-parakala-matham.kn": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.118Z",
+      "checkedAt": "2026-12-14T18:39:20.480Z",
       "warnings": 0,
       "textHash": "c262d5e59a"
     },
@@ -170,9 +170,9 @@
   "lineage-of-sri-parakala-matham.hi": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.118Z",
+      "checkedAt": "2026-12-14T18:39:20.480Z",
       "warnings": 0,
-      "textHash": "83471fd459"
+      "textHash": "ebdebeeb68"
     },
     "advisory": [
       {
@@ -198,7 +198,7 @@
   "lineage-of-sri-parakala-matham.te": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.118Z",
+      "checkedAt": "2026-12-14T18:39:20.480Z",
       "warnings": 0,
       "textHash": "2d94baaf50"
     },
@@ -226,7 +226,7 @@
   "lineage-of-sri-ahobila-matham.ta": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.510Z",
+      "checkedAt": "2026-12-14T18:39:20.949Z",
       "warnings": 0,
       "textHash": "86f1c78970"
     },
@@ -254,9 +254,9 @@
   "lineage-of-sri-ahobila-matham.kn": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.511Z",
+      "checkedAt": "2026-12-14T18:39:20.950Z",
       "warnings": 0,
-      "textHash": "5230a4612e"
+      "textHash": "4995ef7871"
     },
     "advisory": [
       {
@@ -282,9 +282,9 @@
   "lineage-of-sri-ahobila-matham.hi": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.511Z",
+      "checkedAt": "2026-12-14T18:39:20.950Z",
       "warnings": 0,
-      "textHash": "a974d74ade"
+      "textHash": "9b548f5433"
     },
     "advisory": [
       {
@@ -310,9 +310,9 @@
   "lineage-of-sri-ahobila-matham.te": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.511Z",
+      "checkedAt": "2026-12-14T18:39:20.950Z",
       "warnings": 0,
-      "textHash": "e4e923a23c"
+      "textHash": "88da47ac01"
     },
     "advisory": [
       {
@@ -338,9 +338,9 @@
   "lineage-of-sri-poundarikapuram-andavan-ashramam.ta": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.688Z",
+      "checkedAt": "2026-12-14T18:39:21.146Z",
       "warnings": 0,
-      "textHash": "d0797e7ba4"
+      "textHash": "f74c56df6e"
     },
     "advisory": [
       {
@@ -366,9 +366,9 @@
   "lineage-of-sri-poundarikapuram-andavan-ashramam.kn": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.689Z",
+      "checkedAt": "2026-12-14T18:39:21.147Z",
       "warnings": 0,
-      "textHash": "a2de6ff324"
+      "textHash": "4b51198033"
     },
     "advisory": [
       {
@@ -394,9 +394,9 @@
   "lineage-of-sri-poundarikapuram-andavan-ashramam.hi": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.689Z",
+      "checkedAt": "2026-12-14T18:39:21.147Z",
       "warnings": 0,
-      "textHash": "23ee0737e5"
+      "textHash": "77870556c2"
     },
     "advisory": [
       {
@@ -422,9 +422,9 @@
   "lineage-of-sri-poundarikapuram-andavan-ashramam.te": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.689Z",
+      "checkedAt": "2026-12-14T18:39:21.147Z",
       "warnings": 0,
-      "textHash": "d982e9d613"
+      "textHash": "4e9915f442"
     },
     "advisory": [
       {
@@ -450,9 +450,9 @@
   "lineage-of-sri-vanamamalai-matham.ta": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.865Z",
+      "checkedAt": "2026-12-14T18:39:21.413Z",
       "warnings": 0,
-      "textHash": "3304df2c15"
+      "textHash": "03cb15da5d"
     },
     "advisory": [
       {
@@ -478,9 +478,9 @@
   "lineage-of-sri-vanamamalai-matham.kn": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.866Z",
+      "checkedAt": "2026-12-14T18:39:21.414Z",
       "warnings": 0,
-      "textHash": "b28610fbf9"
+      "textHash": "576aad03fa"
     },
     "advisory": [
       {
@@ -506,7 +506,7 @@
   "lineage-of-sri-vanamamalai-matham.hi": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.866Z",
+      "checkedAt": "2026-12-14T18:39:21.414Z",
       "warnings": 0,
       "textHash": "bb28a403ad"
     },
@@ -534,9 +534,9 @@
   "lineage-of-sri-vanamamalai-matham.te": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:35.866Z",
+      "checkedAt": "2026-12-14T18:39:21.414Z",
       "warnings": 0,
-      "textHash": "c80c87cc07"
+      "textHash": "dc490c8047"
     },
     "advisory": [
       {
@@ -562,9 +562,9 @@
   "present-day-sri-vaishnava-mutts-and-ashramams.ta": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:36.036Z",
+      "checkedAt": "2026-12-14T18:39:19.729Z",
       "warnings": 0,
-      "textHash": "0e18e932ac"
+      "textHash": "c6a52f3346"
     },
     "advisory": [
       {
@@ -590,9 +590,9 @@
   "present-day-sri-vaishnava-mutts-and-ashramams.kn": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:36.037Z",
+      "checkedAt": "2026-12-14T18:39:19.729Z",
       "warnings": 0,
-      "textHash": "5e44219c0f"
+      "textHash": "ab00fcb68b"
     },
     "advisory": [
       {
@@ -618,9 +618,9 @@
   "present-day-sri-vaishnava-mutts-and-ashramams.hi": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:36.037Z",
+      "checkedAt": "2026-12-14T18:39:19.729Z",
       "warnings": 0,
-      "textHash": "a141b5ee78"
+      "textHash": "93b19ce0af"
     },
     "advisory": [
       {
@@ -646,9 +646,9 @@
   "present-day-sri-vaishnava-mutts-and-ashramams.te": {
     "mechanical": {
       "passed": true,
-      "checkedAt": "2026-12-14T18:25:36.037Z",
+      "checkedAt": "2026-12-14T18:39:19.729Z",
       "warnings": 0,
-      "textHash": "081e03e122"
+      "textHash": "4f13be0cc7"
     },
     "advisory": [
       {
