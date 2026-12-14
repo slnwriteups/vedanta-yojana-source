@@ -52,6 +52,15 @@ read `docs/TRANSLATION-GUIDE.md` and follow it, together with that
 language's glossary in `docs/translation-glossaries/`. To translate a whole
 book, use the scripted workflow in `docs/TRANSLATION-WORKFLOW.md`.
 
+## No source statements in reader-facing content
+
+Owner direction, 14 December 2026: leave source statements out of
+reader-facing content (book chapters, posts, Divya Desams and their
+translations) unless the owner asks for one. That means no closing
+"Source: …" paragraph, and no inline "as given on <site>" or "according to
+<mailing list>" attributions. Record where material came from in the commit
+message instead.
+
 ## Writing agent
 
 `docs/WRITING-AGENT.md` sets up the Vedanta Yojana Writing Agent Claude
