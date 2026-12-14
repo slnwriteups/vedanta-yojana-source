@@ -5,6 +5,26 @@
       "checkedAt": "2026-12-14T18:25:34.829Z",
       "warnings": 2,
       "textHash": "d4dbf81a91"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:34:09.550Z",
+        "textHash": "d4dbf81a91",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-srirangam-srimad-andavan-ashramam.ta.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:34:09.550Z",
+      "textHash": "d4dbf81a91",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-srirangam-srimad-andavan-ashramam.ta.json",
+      "independence": "verified"
     }
   },
   "lineage-of-srirangam-srimad-andavan-ashramam.kn": {
@@ -13,6 +33,26 @@
       "checkedAt": "2026-12-14T18:25:34.830Z",
       "warnings": 1,
       "textHash": "10550cf45c"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:35:02.087Z",
+        "textHash": "10550cf45c",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-srirangam-srimad-andavan-ashramam.kn.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:35:02.087Z",
+      "textHash": "10550cf45c",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-srirangam-srimad-andavan-ashramam.kn.json",
+      "independence": "verified"
     }
   },
   "lineage-of-srirangam-srimad-andavan-ashramam.hi": {
@@ -21,6 +61,26 @@
       "checkedAt": "2026-12-14T18:25:34.830Z",
       "warnings": 1,
       "textHash": "dff726bb71"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:33:04.626Z",
+        "textHash": "dff726bb71",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-srirangam-srimad-andavan-ashramam.hi.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:33:04.626Z",
+      "textHash": "dff726bb71",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-srirangam-srimad-andavan-ashramam.hi.json",
+      "independence": "verified"
     }
   },
   "lineage-of-srirangam-srimad-andavan-ashramam.te": {
@@ -29,6 +89,26 @@
       "checkedAt": "2026-12-14T18:25:34.830Z",
       "warnings": 3,
       "textHash": "ae1db4e8b8"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:36:07.388Z",
+        "textHash": "ae1db4e8b8",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-srirangam-srimad-andavan-ashramam.te.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:36:07.388Z",
+      "textHash": "ae1db4e8b8",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-srirangam-srimad-andavan-ashramam.te.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-parakala-matham.ta": {
@@ -37,6 +117,26 @@
       "checkedAt": "2026-12-14T18:25:35.118Z",
       "warnings": 0,
       "textHash": "52eddb6e5c"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:34:09.252Z",
+        "textHash": "52eddb6e5c",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-parakala-matham.ta.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:34:09.252Z",
+      "textHash": "52eddb6e5c",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-parakala-matham.ta.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-parakala-matham.kn": {
@@ -45,6 +145,26 @@
       "checkedAt": "2026-12-14T18:25:35.118Z",
       "warnings": 0,
       "textHash": "c262d5e59a"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:35:01.800Z",
+        "textHash": "c262d5e59a",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-parakala-matham.kn.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:35:01.800Z",
+      "textHash": "c262d5e59a",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-parakala-matham.kn.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-parakala-matham.hi": {
@@ -53,6 +173,26 @@
       "checkedAt": "2026-12-14T18:25:35.118Z",
       "warnings": 0,
       "textHash": "83471fd459"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:33:04.326Z",
+        "textHash": "83471fd459",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-parakala-matham.hi.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:33:04.326Z",
+      "textHash": "83471fd459",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-parakala-matham.hi.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-parakala-matham.te": {
@@ -61,6 +201,26 @@
       "checkedAt": "2026-12-14T18:25:35.118Z",
       "warnings": 0,
       "textHash": "2d94baaf50"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:36:07.099Z",
+        "textHash": "2d94baaf50",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-parakala-matham.te.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:36:07.099Z",
+      "textHash": "2d94baaf50",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-parakala-matham.te.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-ahobila-matham.ta": {
@@ -69,6 +229,26 @@
       "checkedAt": "2026-12-14T18:25:35.510Z",
       "warnings": 0,
       "textHash": "86f1c78970"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:34:09.155Z",
+        "textHash": "86f1c78970",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-ahobila-matham.ta.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:34:09.155Z",
+      "textHash": "86f1c78970",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-ahobila-matham.ta.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-ahobila-matham.kn": {
@@ -77,6 +257,26 @@
       "checkedAt": "2026-12-14T18:25:35.511Z",
       "warnings": 0,
       "textHash": "5230a4612e"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:35:01.710Z",
+        "textHash": "5230a4612e",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-ahobila-matham.kn.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:35:01.710Z",
+      "textHash": "5230a4612e",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-ahobila-matham.kn.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-ahobila-matham.hi": {
@@ -85,6 +285,26 @@
       "checkedAt": "2026-12-14T18:25:35.511Z",
       "warnings": 0,
       "textHash": "a974d74ade"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:33:04.204Z",
+        "textHash": "a974d74ade",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-ahobila-matham.hi.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:33:04.204Z",
+      "textHash": "a974d74ade",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-ahobila-matham.hi.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-ahobila-matham.te": {
@@ -93,6 +313,26 @@
       "checkedAt": "2026-12-14T18:25:35.511Z",
       "warnings": 0,
       "textHash": "e4e923a23c"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:36:07.000Z",
+        "textHash": "e4e923a23c",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-ahobila-matham.te.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:36:07.000Z",
+      "textHash": "e4e923a23c",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-ahobila-matham.te.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-poundarikapuram-andavan-ashramam.ta": {
@@ -101,6 +341,26 @@
       "checkedAt": "2026-12-14T18:25:35.688Z",
       "warnings": 0,
       "textHash": "d0797e7ba4"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:34:09.348Z",
+        "textHash": "d0797e7ba4",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-poundarikapuram-andavan-ashramam.ta.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:34:09.348Z",
+      "textHash": "d0797e7ba4",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-poundarikapuram-andavan-ashramam.ta.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-poundarikapuram-andavan-ashramam.kn": {
@@ -109,6 +369,26 @@
       "checkedAt": "2026-12-14T18:25:35.689Z",
       "warnings": 0,
       "textHash": "a2de6ff324"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:35:01.892Z",
+        "textHash": "a2de6ff324",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-poundarikapuram-andavan-ashramam.kn.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:35:01.892Z",
+      "textHash": "a2de6ff324",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-poundarikapuram-andavan-ashramam.kn.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-poundarikapuram-andavan-ashramam.hi": {
@@ -117,6 +397,26 @@
       "checkedAt": "2026-12-14T18:25:35.689Z",
       "warnings": 0,
       "textHash": "23ee0737e5"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:33:04.434Z",
+        "textHash": "23ee0737e5",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-poundarikapuram-andavan-ashramam.hi.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:33:04.434Z",
+      "textHash": "23ee0737e5",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-poundarikapuram-andavan-ashramam.hi.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-poundarikapuram-andavan-ashramam.te": {
@@ -125,6 +425,26 @@
       "checkedAt": "2026-12-14T18:25:35.689Z",
       "warnings": 0,
       "textHash": "d982e9d613"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:36:07.187Z",
+        "textHash": "d982e9d613",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-poundarikapuram-andavan-ashramam.te.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:36:07.187Z",
+      "textHash": "d982e9d613",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-poundarikapuram-andavan-ashramam.te.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-vanamamalai-matham.ta": {
@@ -133,6 +453,26 @@
       "checkedAt": "2026-12-14T18:25:35.865Z",
       "warnings": 0,
       "textHash": "3304df2c15"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:34:09.451Z",
+        "textHash": "3304df2c15",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-vanamamalai-matham.ta.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:34:09.451Z",
+      "textHash": "3304df2c15",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-vanamamalai-matham.ta.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-vanamamalai-matham.kn": {
@@ -141,6 +481,26 @@
       "checkedAt": "2026-12-14T18:25:35.866Z",
       "warnings": 0,
       "textHash": "b28610fbf9"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:35:01.985Z",
+        "textHash": "b28610fbf9",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-vanamamalai-matham.kn.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:35:01.985Z",
+      "textHash": "b28610fbf9",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-vanamamalai-matham.kn.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-vanamamalai-matham.hi": {
@@ -149,6 +509,26 @@
       "checkedAt": "2026-12-14T18:25:35.866Z",
       "warnings": 0,
       "textHash": "bb28a403ad"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:33:04.535Z",
+        "textHash": "bb28a403ad",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-vanamamalai-matham.hi.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:33:04.535Z",
+      "textHash": "bb28a403ad",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-vanamamalai-matham.hi.json",
+      "independence": "verified"
     }
   },
   "lineage-of-sri-vanamamalai-matham.te": {
@@ -157,6 +537,26 @@
       "checkedAt": "2026-12-14T18:25:35.866Z",
       "warnings": 0,
       "textHash": "c80c87cc07"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:36:07.286Z",
+        "textHash": "c80c87cc07",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-vanamamalai-matham.te.json",
+        "independence": "verified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:36:07.286Z",
+      "textHash": "c80c87cc07",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/lineage-of-sri-vanamamalai-matham.te.json",
+      "independence": "verified"
     }
   },
   "present-day-sri-vaishnava-mutts-and-ashramams.ta": {
@@ -165,6 +565,26 @@
       "checkedAt": "2026-12-14T18:25:36.036Z",
       "warnings": 0,
       "textHash": "0e18e932ac"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:34:09.657Z",
+        "textHash": "0e18e932ac",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/present-day-sri-vaishnava-mutts-and-ashramams.ta.json",
+        "independence": "unverified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:34:09.657Z",
+      "textHash": "0e18e932ac",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/present-day-sri-vaishnava-mutts-and-ashramams.ta.json",
+      "independence": "unverified"
     }
   },
   "present-day-sri-vaishnava-mutts-and-ashramams.kn": {
@@ -173,6 +593,26 @@
       "checkedAt": "2026-12-14T18:25:36.037Z",
       "warnings": 0,
       "textHash": "5e44219c0f"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:35:02.235Z",
+        "textHash": "5e44219c0f",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/present-day-sri-vaishnava-mutts-and-ashramams.kn.json",
+        "independence": "unverified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:35:02.235Z",
+      "textHash": "5e44219c0f",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/present-day-sri-vaishnava-mutts-and-ashramams.kn.json",
+      "independence": "unverified"
     }
   },
   "present-day-sri-vaishnava-mutts-and-ashramams.hi": {
@@ -181,6 +621,26 @@
       "checkedAt": "2026-12-14T18:25:36.037Z",
       "warnings": 0,
       "textHash": "a141b5ee78"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:33:04.709Z",
+        "textHash": "a141b5ee78",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/present-day-sri-vaishnava-mutts-and-ashramams.hi.json",
+        "independence": "unverified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:33:04.709Z",
+      "textHash": "a141b5ee78",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/present-day-sri-vaishnava-mutts-and-ashramams.hi.json",
+      "independence": "unverified"
     }
   },
   "present-day-sri-vaishnava-mutts-and-ashramams.te": {
@@ -189,6 +649,26 @@
       "checkedAt": "2026-12-14T18:25:36.037Z",
       "warnings": 0,
       "textHash": "081e03e122"
+    },
+    "advisory": [
+      {
+        "status": "approved",
+        "by": "claude-review-session-2026-12-14",
+        "kind": "ai",
+        "at": "2026-12-14T18:36:07.500Z",
+        "textHash": "081e03e122",
+        "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/present-day-sri-vaishnava-mutts-and-ashramams.te.json",
+        "independence": "unverified"
+      }
+    ],
+    "linguistic": {
+      "status": "approved",
+      "by": "claude-review-session-2026-12-14",
+      "kind": "ai",
+      "at": "2026-12-14T18:36:07.500Z",
+      "textHash": "081e03e122",
+      "file": "../../../tmp/claude-0/s/930525892686/scratchpad/replies/present-day-sri-vaishnava-mutts-and-ashramams.te.json",
+      "independence": "unverified"
     }
   }
 }
