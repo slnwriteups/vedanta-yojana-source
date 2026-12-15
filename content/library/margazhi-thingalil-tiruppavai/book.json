@@ -1,0 +1,34 @@
+{
+  "slug": "margazhi-thingalil-tiruppavai",
+  "title": "Mārgazhi Thingalil Tiruppāvai",
+  "author": "Vishnu Sreenivas",
+  "description": "Āṇḍāl's thirty Pāsurams of the Tiruppāvai, one for each morning of Mārgazhi, with their meaning and the explanations of the Āchāryas.",
+  "kind": "blog",
+  "status": "published",
+  "migration": {
+    "sourcePageId": "upload:margazhi-thingalil-tiruppavai",
+    "extractionConfidence": "high",
+    "needsReview": false
+  },
+  "chapterOrder": [
+    "day-1-margazhi-thingal"
+  ],
+  "translations": {
+    "ta": {
+      "title": "மார்கழித் திங்களில் திருப்பாவை",
+      "description": "மார்கழியின் ஒவ்வொரு காலைக்கும் ஒன்றாக, ஆண்டாளின் திருப்பாவை முப்பது பாசுரங்கள், அவற்றின் பொருளுடனும் ஆசாரியர்களின் விளக்கங்களுடனும்."
+    },
+    "kn": {
+      "title": "ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ",
+      "description": "ಮಾರ್ಗೞಿಯ ಪ್ರತಿ ಮುಂಜಾನೆಗೆ ಒಂದರಂತೆ, ಆಂಡಾಳಳ ತಿರುಪ್ಪಾವೈಯ ಮೂವತ್ತು ಪಾಸುರಗಳು, ಅವುಗಳ ಅರ್ಥ ಮತ್ತು ಆಚಾರ್ಯರ ವಿವರಣೆಗಳೊಂದಿಗೆ."
+    },
+    "hi": {
+      "title": "मार्गऴि तिंगळिल् तिरुप्पावै",
+      "description": "मार्गऴि की हर सुबह के लिए एक, आण्डाळ् के तिरुप्पावै के तीस पासुर, उनके अर्थ और आचार्यों की व्याख्याओं के साथ।"
+    },
+    "te": {
+      "title": "మార్గళి తింగళిల్ తిరుప్పావై",
+      "description": "మార్గళిలో ప్రతి ఉదయానికి ఒకటి చొప్పున, ఆండాళ్ తిరుప్పావైలోని ముప్పై పాశురాలు, వాటి అర్థంతో, ఆచార్యుల వివరణలతో."
+    }
+  }
+}

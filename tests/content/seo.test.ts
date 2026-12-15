@@ -5,7 +5,8 @@ import { buildRobots } from "../../lib/robots.ts";
 import { getSiteOrigin } from "../../lib/site.ts";
 import { pageMetadata, truncateForDescription } from "../../lib/metadata.ts";
 import { serializeJsonLd } from "../../lib/json-ld.ts";
-import { loadDivyaDesam } from "../../content-lib/loader/index.ts";
+import { loadChapters, loadDivyaDesam } from "../../content-lib/loader/index.ts";
+import { releasedOnly } from "../../content-lib/release.ts";
 
 /**
  * Phase 5N -- tests for the SEO data-layer pieces (sitemap, robots,
@@ -19,9 +20,11 @@ import { loadDivyaDesam } from "../../content-lib/loader/index.ts";
 // Sitemap
 // ---------------------------------------------------------------------------
 
-test("sitemap includes exactly the expected public-route counts: 6 static + 107 Divya Desams + 5 books and 3 blogs + 449 chapters and posts + 1 Knowledge", () => {
+test("sitemap includes exactly the expected public-route counts: 6 static + 107 Divya Desams + 5 books and 4 blogs + 449 chapters and posts (plus the Tiruppāvai posts already open) + 1 Knowledge", () => {
   const entries = buildSitemapEntries();
-  assert.equal(entries.length, 6 + 107 + (5 + 3) + (66 + 75 + 33 + 70 + (38 + 15 + 7 + 6 + 12 + 11) + 116) + 1);
+  // Mārgazhi Thingalil Tiruppāvai posts open one a day (publishAt); the sitemap lists only open ones.
+  const tiruppavaiOpen = releasedOnly(loadChapters("margazhi-thingalil-tiruppavai"), Date.now()).length;
+  assert.equal(entries.length, 6 + 107 + (5 + 4) + (66 + 75 + 33 + 70 + (38 + 15 + 7 + 6 + 12 + 11) + 116 + tiruppavaiOpen) + 1);
 });
 
 test("sitemap excludes Page150, known gaps, and arbitrary search-query URLs", () => {
