@@ -13,6 +13,7 @@ import {
   type Announcement,
 } from "../../content-lib/announcements.ts";
 import { radius, spacing, typography, useTheme } from "../theme";
+import { releasedOnly } from "../../content-lib/release.ts";
 import { useLanguage } from "../language-context.ts";
 import { useT } from "../ui-strings.ts";
 import { readJSON, writeJSON } from "../storage";
@@ -27,7 +28,7 @@ import { isAnnouncementReadLink } from "../content-lib/announcement-links.ts";
  * newest date as read so the "New" badges clear from the next visit on.
  */
 export function WhatsNewList({
-  announcements,
+  announcements: allAnnouncements,
   limit,
   markSeen = false,
   compact = false,
@@ -47,10 +48,16 @@ export function WhatsNewList({
   // undefined = not read yet (no badges); null = never opened the list.
   const [lastSeen, setLastSeen] = useState<string | null | undefined>(undefined);
   const [today, setToday] = useState(announcementLocalDate);
+  // An entry with a publishAt stays hidden until that instant.
+  const [now, setNow] = useState(Date.now);
   useEffect(() => {
-    const timer = setInterval(() => setToday(announcementLocalDate()), 60_000);
+    const timer = setInterval(() => {
+      setToday(announcementLocalDate());
+      setNow(Date.now());
+    }, 60_000);
     return () => clearInterval(timer);
   }, []);
+  const announcements = useMemo(() => releasedOnly(allAnnouncements, now), [allAnnouncements, now]);
 
   const [selectedAnnouncement, setSelectedAnnouncement] = useState<Announcement | null>(null);
   useEffect(() => {

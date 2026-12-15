@@ -1,6 +1,43 @@
 {
   "announcements": [
     {
+      "id": "2026-12-16-margazhi-thingalil-tiruppavai",
+      "date": "2026-12-16",
+      "publishAt": "2026-12-16T06:30:00+05:30",
+      "platforms": [
+        "app",
+        "website"
+      ],
+      "title": "Mārgazhi Thingalil Tiruppāvai",
+      "body": "A new post every morning of Mārgazhi: one Tiruppāvai pāsuram a day, with its meaning and the explanations of the Āchāryas, in all five languages.",
+      "link": {
+        "href": "/library/margazhi-thingalil-tiruppavai",
+        "label": "Read Day 1"
+      },
+      "translations": {
+        "ta": {
+          "title": "மார்கழித் திங்களில் திருப்பாவை",
+          "body": "மார்கழியின் ஒவ்வொரு காலையும் ஒரு புதிய பதிவு: நாளுக்கு ஒரு திருப்பாவைப் பாசுரம், அதன் பொருளுடனும் ஆசாரியர்களின் விளக்கங்களுடனும், ஐந்து மொழிகளிலும்.",
+          "linkLabel": "முதல் நாளைப் படிக்க"
+        },
+        "kn": {
+          "title": "ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ",
+          "body": "ಮಾರ್ಗೞಿಯ ಪ್ರತಿ ಮುಂಜಾನೆ ಒಂದು ಹೊಸ ಬರಹ: ದಿನಕ್ಕೊಂದು ತಿರುಪ್ಪಾವೈ ಪಾಸುರ, ಅದರ ಅರ್ಥ ಮತ್ತು ಆಚಾರ್ಯರ ವಿವರಣೆಗಳೊಂದಿಗೆ, ಐದೂ ಭಾಷೆಗಳಲ್ಲಿ.",
+          "linkLabel": "ಮೊದಲ ದಿನವನ್ನು ಓದಿ"
+        },
+        "hi": {
+          "title": "मार्गऴि तिंगळिल् तिरुप्पावै",
+          "body": "मार्गऴि की हर सुबह एक नई पोस्ट: हर दिन तिरुप्पावै का एक पासुरम्, उसके अर्थ और आचार्यों की व्याख्याओं के साथ, पाँचों भाषाओं में।",
+          "linkLabel": "पहला दिन पढ़ें"
+        },
+        "te": {
+          "title": "మార్గళి తింగళిల్ తిరుప్పావై",
+          "body": "మార్గళిలో ప్రతి ఉదయం ఒక కొత్త పోస్ట్: రోజుకొక తిరుప్పావై పాశురం, దాని అర్థంతో, ఆచార్యుల వివరణలతో, ఐదు భాషలలోనూ.",
+          "linkLabel": "మొదటి రోజు చదవండి"
+        }
+      }
+    },
+    {
       "id": "2026-12-10-padmavathi-karthika-brahmotsavam",
       "date": "2026-12-10",
       "platforms": [

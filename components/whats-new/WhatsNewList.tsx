@@ -12,6 +12,7 @@ import {
   localizeAnnouncement,
   type Announcement,
 } from "@/content-lib/announcements.ts";
+import { releasedOnly } from "@/content-lib/release.ts";
 import { useLanguage } from "@/lib/language-context";
 import { readJSON, writeJSON } from "@/lib/storage";
 import { useT } from "@/lib/ui-strings";
@@ -29,7 +30,7 @@ import { useT } from "@/lib/ui-strings";
  * the pre-rendered HTML can know.
  */
 export function WhatsNewList({
-  announcements,
+  announcements: allAnnouncements,
   limit,
   markSeen = false,
   compact = false,
@@ -45,10 +46,19 @@ export function WhatsNewList({
   // undefined = not read yet (no badges); null = never opened the list.
   const [lastSeen, setLastSeen] = useState<string | null | undefined>(undefined);
   const [today, setToday] = useState(announcementLocalDate);
+  // An entry with a publishAt stays hidden until that instant. 0 until mount,
+  // so the pre-rendered HTML and the first client render agree (timed
+  // entries hidden in both); the clock then shows those already due.
+  const [now, setNow] = useState(0);
   useEffect(() => {
-    const timer = setInterval(() => setToday(announcementLocalDate()), 60_000);
+    setNow(Date.now());
+    const timer = setInterval(() => {
+      setToday(announcementLocalDate());
+      setNow(Date.now());
+    }, 60_000);
     return () => clearInterval(timer);
   }, []);
+  const announcements = useMemo(() => releasedOnly(allAnnouncements, now), [allAnnouncements, now]);
 
 
   useEffect(() => {

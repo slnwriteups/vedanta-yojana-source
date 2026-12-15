@@ -49,3 +49,18 @@ test("the app's catalog summary carries publishAt, so the app can hide the chapt
   const untimed = toMobileChapterSummary(ChapterSchema.parse(makeChapterInput()));
   assert.equal("publishAt" in untimed, false);
 });
+
+test("What's New: a timed announcement stays out of both lists until its publishAt", async () => {
+  const fs = await import("node:fs");
+  const { loadAnnouncements } = await import("../../content-lib/announcements-loader.ts");
+  const timed = loadAnnouncements().filter((a) => a.publishAt);
+  for (const a of timed) {
+    const at = Date.parse(a.publishAt!);
+    assert.ok(!releasedOnly([a], at - 1).length, a.id);
+    assert.ok(releasedOnly([a], at).length, a.id);
+  }
+  for (const file of ["components/whats-new/WhatsNewList.tsx", "mobile/components/WhatsNewList.tsx"]) {
+    const src = fs.readFileSync(new URL(`../../${file}`, import.meta.url), "utf8");
+    assert.match(src, /releasedOnly\(allAnnouncements, now\)/, file);
+  }
+});

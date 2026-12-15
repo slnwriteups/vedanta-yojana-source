@@ -307,7 +307,7 @@ Sri Rāma / Lakshmaṇa = శ్రీరాముడు / లక్ష్మణ
 Sītā = సీత (oblique సీతను / సీతకు / సీతతో / సీతపై; honorific సీతాదేవి)
 Shūrpaṇakhā / rākshasas = శూర్పణఖ / రాక్షసులు
 Principle (author's direction): Telugu follows the Sanskrit roots.
-Hanumān = హనుమాన్ (హనుమానును, హనుమానుకు); the vāhanam keeps its name హనుమంత వాహనం
+Hanumān (prose) = హనుమంతుడు (హనుమంతుని, హనుమంతునికి), preferred, as in line 48 (owner decision 2026-12-15); the vāhanam keeps its name హనుమంత వాహనం
 # --- Tiruppāṇ Āzhwār part
 Rohiṇī (nakshatram) = రోహిణి
 Kārthigai = కార్తిగై

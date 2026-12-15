@@ -194,7 +194,7 @@ Periyāzhwār = ಪೆರಿಯಾಳ್ವಾರ್
 Nam Āzhwār / Madhurakavi Āzhwār = ನಮ್ಮಾಳ್ವಾರ್ / ಮಧುರಕವಿ ಆಳ್ವಾರ್
 Kulasekhara Āzhwār = ಕುಲಶೇಖರ ಆಳ್ವಾರ್
 # --- azhwar-vaibhavam (Tamil verses transliterated from translations.ta; final ம் = ಂ, ற = ಱ, ழ = ೞ)
-Āzhwārs (plural) = ಆಳ್ವಾರರು (honorific plural verbs for every Āzhwār; Āṇḍāl feminine singular ಅವಳು)
+Āzhwārs (plural) = ಆಳ್ವಾರರು (honorific plural verbs for every Āzhwār; Āṇḍāl too takes the honorific: ಅವರು, ಹಾಡಿದರು, ಕರೆಯುತ್ತಾರೆ, reflexive ತಮ್ಮ; owner decision 2026-12-15, per guide §6)
 Emperumān = ಎಂಪೆರುಮಾನ್
 amsham = ಅಂಶ
 Poigai Āzhwār = ಪೊಯ್ಗೈ ಆಳ್ವಾರ್
@@ -336,7 +336,7 @@ līlā = ಲೀಲೆ
 Bhūmi Devī = ಭೂದೇವಿ
 Bāla Krishna = ಬಾಲಕೃಷ್ಣ
 Kōdhai = ಕೋದೈ (feminine singular)
-Āṇḍāl (oblique) = ಆಂಡಾಳಳ / ಆಂಡಾಳಳನ್ನು
+Āṇḍāl (oblique) = ಆಂಡಾಳರ / ಆಂಡಾಳರನ್ನು (honorific; owner decision 2026-12-15)
 pītāmbaram = ಪೀತಾಂಬರ
 Senkaṇ Tirumāl = ಸೆಂಗಣ್ ತಿರುಮಾಲ್
 Krishna Jayanti = ಕೃಷ್ಣ ಜಯಂತಿ
