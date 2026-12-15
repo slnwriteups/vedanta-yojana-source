@@ -532,3 +532,25 @@ Pañcamī Tīrtha Maṇḍapam = பஞ்சமி தீர்த்த மண
 Puṣpayāgam = புஷ்பயாகம்
 Kārtika = கார்த்திகை
 Haṃsa = ஹம்ஸம்
+
+# Mārgazhi Thingalil Tiruppāvai series (commentators and names, Days 1-9)
+Srimad Āṇḍavan of Poundarikapuram = பௌண்டரீகபுரம் ஸ்ரீமத் ஆண்டவன்
+Anbil Ramaswamy = அன்பில் ராமஸ்வாமி
+V. Sadagopan = வி. சடகோபன்
+Sri P.B. Aṇṇaṅgarāchāriar = ஸ்ரீ பி.பி. அண்ணங்கராசாரியார்
+Dr V.K.S.N. Raghavan = டாக்டர் வி.கே.எஸ்.என். ராகவன்
+Uttamur Swami = உத்தமூர் ஸ்வாமி
+Trivikrama = திரிவிக்கிரமன்
+Padmanābha = பத்மநாபன்
+Dāmodara = தாமோதரன்
+Yasoda = யசோதை
+Pūtanā = பூதனை
+Kamsa = கம்சன்
+Vibhīshaṇa = விபீஷணன்
+Akrūra = அக்ரூரர்
+Prahlāda = பிரகலாதன்
+Draupadī = திரௌபதி
+Bhūtattāzhwār = பூதத்தாழ்வார்
+Toṇḍaraḍippoḍi Āzhwār = தொண்டரடிப்பொடி ஆழ்வார்
+Dvaya mantram = த்வய மந்திரம்
+bharadvāja bird (ānaiccāttan) = ஆனைச்சாத்தன்

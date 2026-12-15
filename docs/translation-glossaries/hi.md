@@ -550,3 +550,25 @@ Aśva Vāhanam = अश्व वाहनम्
 Śrīvāri Paḍi Sāre = श्रीवारि पडि सारे
 Pañcamī Tīrtha Maṇḍapam = पंचमी तीर्थ मंडपम्
 Puṣpayāgam = पुष्पयागम्
+
+# Mārgazhi Thingalil Tiruppāvai series (commentators and names, Days 1-9)
+Srimad Āṇḍavan of Poundarikapuram = पौण्डरीकपुरम् श्रीमद् आण्डवन्
+Anbil Ramaswamy = अन्बिल् रामस्वामी
+V. Sadagopan = वी. सडगोपन्
+Sri P.B. Aṇṇaṅgarāchāriar = श्री पी.बी. अण्णंगराचार्य
+Dr V.K.S.N. Raghavan = डॉ. वी.के.एस.एन. राघवन्
+Uttamur Swami = उत्तमूर् स्वामी
+Trivikrama = त्रिविक्रम
+Padmanābha = पद्मनाभ
+Dāmodara = दामोदर
+Yasoda = यशोदा
+Pūtanā = पूतना
+Kamsa = कंस
+Vibhīshaṇa = विभीषण
+Akrūra = अक्रूर
+Prahlāda = प्रह्लाद
+Draupadī = द्रौपदी
+Bhūtattāzhwār = भूतत्ताळ्वार्
+Toṇḍaraḍippoḍi Āzhwār = तोण्डरडिप्पोडि आळ्वार्
+Dvaya mantram = द्वय मंत्रम्
+bharadvāja bird (ānaiccāttan) = भारद्वाज पक्षी
