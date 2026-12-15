@@ -134,7 +134,7 @@ export function toDivyaDesamIndexRecord(record: DivyaDesam): PublicDivyaDesam {
  * page several megabytes (Sri Rama Charithram: 6.5 MB) just to list
  * titles. scripts/seo-audit.ts's page-weight check is what caught it.
  */
-export type PublicChapterListEntry = Pick<PublicChapter, "slug" | "title" | "status" | "migration"> & {
+export type PublicChapterListEntry = Pick<PublicChapter, "slug" | "title" | "status" | "migration" | "publishAt"> & {
   translations?: Partial<Record<keyof NonNullable<Chapter["translations"]>, { title?: string }>>;
 };
 
@@ -148,6 +148,7 @@ export function toChapterListEntry(record: Chapter): PublicChapterListEntry {
     slug: record.slug,
     title: record.title,
     status: record.status,
+    ...(record.publishAt ? { publishAt: record.publishAt } : {}),
     migration: toPublicMigration(record.migration),
     ...(Object.keys(translations).length > 0 ? { translations } : {}),
   };

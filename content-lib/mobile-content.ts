@@ -3,6 +3,7 @@ import {
   ImageAltStatusSchema,
   ImagePlacementSchema,
   RelatedContentRefSchema,
+  PublishAtSchema,
   SlugSchema,
   StatusSchema,
   translationsSchemaFor,
@@ -126,6 +127,8 @@ export const MobileChapterSchema = z.object({
   slug: SlugSchema,
   order: z.number().int(),
   status: StatusSchema,
+  /** See ChapterSchema.publishAt (content-lib/release.ts). */
+  publishAt: PublishAtSchema.optional(),
   migration: MobileMigrationSchema,
   body: z.string().min(1),
   images: z.array(MobileImageEntrySchema).default([]),
@@ -183,6 +186,8 @@ export const MobileChapterSummarySchema = z.object({
   slug: SlugSchema,
   order: z.number().int(),
   status: StatusSchema,
+  /** See ChapterSchema.publishAt (content-lib/release.ts). */
+  publishAt: PublishAtSchema.optional(),
   migration: MobileMigrationSchema,
   translations: ChapterSummaryTranslationsSchema.optional(),
 });

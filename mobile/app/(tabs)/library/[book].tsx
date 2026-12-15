@@ -14,6 +14,7 @@ import { localizeBook, localizeChapterSummary } from "../../../../content-lib/i1
 import { useLanguage } from "../../../language-context.ts";
 import { downloadBook, isBookAvailable } from "../../../services/bookOfflineService.ts";
 import { chapterOrdinalLabel, useT } from "../../../ui-strings.ts";
+import { releasedOnly } from "../../../../content-lib/release.ts";
 import { chapterRows, type ChapterListRow } from "../../../../content-lib/library-parts.ts";
 import { getLibraryCatalogEntry, syncLibraryCatalog } from "../../../services/libraryCatalogService.ts";
 import type { CatalogEntry } from "../../../services/libraryCatalogCore.ts";
@@ -94,7 +95,8 @@ export default function LibraryBookScreen() {
     );
   }
 
-  const chapters = entry.chapters.map((c) => localizeChapterSummary(c, language));
+  // Timed chapters (content-lib/release.ts) appear on their day.
+  const chapters = releasedOnly(entry.chapters, Date.now()).map((c) => localizeChapterSummary(c, language));
   const tint = sectionTint(book.slug, theme.scheme);
 
   async function openChapter(chapterSlug: string) {

@@ -1,4 +1,5 @@
 import { loadBooks, loadChapters, loadDivyaDesams, loadKnowledge } from "../loader/index.ts";
+import { releasedOnly } from "../release.ts";
 import type { SearchDocument, SearchField } from "./types.ts";
 
 /**
@@ -77,7 +78,8 @@ export function buildSearchCorpus(): SearchDocument[] {
       fields: bookFields,
     });
 
-    for (const chapter of loadChapters(book.slug)) {
+    // A timed chapter (content-lib/release.ts) becomes searchable with the first build after it opens.
+    for (const chapter of releasedOnly(loadChapters(book.slug), Date.now())) {
       const chapterFields: SearchField[] = [
         ...field("title", "title", chapter.title),
         ...field("parentBookTitle", "strong", book.title),

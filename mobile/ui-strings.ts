@@ -770,6 +770,20 @@ export function postCountLabel(language: LanguageCode | null, count: number): st
   );
 }
 
+/** When a timed chapter (content-lib/release.ts) opens, in the reader's own time zone. */
+export function chapterOpensLabel(language: LanguageCode | null, publishAt: string, kind: "book" | "blog" = "book"): string {
+  const locale = language ? `${language}-IN` : "en-IN";
+  let when: string;
+  try {
+    when = new Date(publishAt).toLocaleString(locale, { day: "numeric", month: "long", year: "numeric", hour: "numeric", minute: "2-digit" });
+  } catch {
+    when = publishAt;
+  }
+  return kind === "blog"
+    ? pick(language, `This post opens on ${when}.`, `இந்தப் பதிவு ${when} அன்று வெளியாகும்.`, `ಈ ಬರಹ ${when} ರಂದು ಪ್ರಕಟವಾಗುತ್ತದೆ.`, `यह लेख ${when} को प्रकाशित होगा।`, `ఈ రచన ${when}న ప్రచురితమవుతుంది.`)
+    : pick(language, `This chapter opens on ${when}.`, `இந்த அத்தியாயம் ${when} அன்று வெளியாகும்.`, `ಈ ಅಧ್ಯಾಯ ${when} ರಂದು ಪ್ರಕಟವಾಗುತ್ತದೆ.`, `यह अध्याय ${when} को प्रकाशित होगा।`, `ఈ అధ్యాయం ${when}న ప్రచురితమవుతుంది.`);
+}
+
 /** A Library entry's count line: chapters for a book, posts for a blog. */
 export function libraryEntryCountLabel(language: LanguageCode | null, kind: "book" | "blog", count: number): string {
   return kind === "blog" ? postCountLabel(language, count) : chapterCountLabel(language, count);

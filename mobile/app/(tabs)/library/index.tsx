@@ -8,6 +8,7 @@ import { bookCoverAsset } from "../../../book-covers.ts";
 import { localizeBook } from "../../../../content-lib/i18n.ts";
 import { useLanguage } from "../../../language-context.ts";
 import { libraryEntryCountLabel, useT } from "../../../ui-strings.ts";
+import { releasedOnly } from "../../../../content-lib/release.ts";
 import { getLibraryCatalog, syncLibraryCatalog } from "../../../services/libraryCatalogService.ts";
 import type { CatalogEntry } from "../../../services/libraryCatalogCore.ts";
 
@@ -72,7 +73,7 @@ export default function LibraryIndexScreen() {
               <GridTile
                 key={book.slug}
                 title={book.title}
-                subtitle={libraryEntryCountLabel(language, item.book.kind, item.chapters.length)}
+                subtitle={libraryEntryCountLabel(language, item.book.kind, releasedOnly(item.chapters, Date.now()).length)}
                 status={book.status}
                 needsReview={book.migration.needsReview}
                 imageAsset={bookCoverAsset(book.slug)}

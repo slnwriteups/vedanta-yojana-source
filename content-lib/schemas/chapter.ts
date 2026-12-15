@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { ImageEntrySchema, MigrationMetadataSchema } from "./shared.ts";
-import { SlugSchema, StatusSchema } from "./shared-safe.ts";
+import { PublishAtSchema, SlugSchema, StatusSchema } from "./shared-safe.ts";
 import { ChapterTranslationsSchema } from "./chapter-parts.ts";
 
 export * from "./chapter-parts.ts";
@@ -27,6 +27,8 @@ export const ChapterSchema = z.object({
   slug: SlugSchema,
   order: z.number().int(),
   status: StatusSchema,
+  /** Hidden from readers until this moment (content-lib/release.ts). Absent = always visible. */
+  publishAt: PublishAtSchema.optional(),
   migration: MigrationMetadataSchema,
   /** Long-form body text. Required and non-empty for an actual chapter. */
   body: z.string().min(1),

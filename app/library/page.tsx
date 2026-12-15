@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { loadBooks, loadChapters } from "@/content-lib/loader";
+import { releasedOnly } from "@/content-lib/release.ts";
 import { BookCard } from "@/components/library/BookCard";
 import { LocalizedPageHeading } from "@/components/shared/LocalizedPageHeading";
 import { LocalizedText } from "@/components/shared/LocalizedText";
@@ -69,7 +70,7 @@ function LibraryShelf({
       {showHeading ? <LocalizedText as="h2" stringKey={headingKey} className="section-heading" /> : null}
       <ul role="list" className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-4">
         {entries.map((entry) => (
-          <BookCard key={entry.slug} book={toPublicBook(entry)} chapterCount={loadChapters(entry.slug).length} />
+          <BookCard key={entry.slug} book={toPublicBook(entry)} chapterCount={releasedOnly(loadChapters(entry.slug), Date.now()).length} />
         ))}
       </ul>
     </section>

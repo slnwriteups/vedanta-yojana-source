@@ -31,7 +31,8 @@ import { useLanguage } from "../../../../language-context.ts";
 import { useReadingPosition } from "../../../../reading-position-context.ts";
 import { reportDepth } from "../../../../services/readingPingService.ts";
 import { useBookmarks } from "../../../../bookmarks-context.ts";
-import { chapterPositionLabel, minReadLabel, nowReadingAnnouncement, useT } from "../../../../ui-strings.ts";
+import { chapterOpensLabel, chapterPositionLabel, minReadLabel, nowReadingAnnouncement, useT } from "../../../../ui-strings.ts";
+import { isReleased, releasedOnly } from "../../../../../content-lib/release.ts";
 import { getOfflineBookImageUri, isBookAvailable, loadOfflineBook } from "../../../../services/bookOfflineService.ts";
 import { getLibraryCatalogEntry } from "../../../../services/libraryCatalogService.ts";
 import type { MobileChapter as Chapter } from "../../../../../content-lib/mobile-content.ts";
@@ -132,7 +133,10 @@ export default function LibraryChapterScreen() {
   // chapter is open (an edge case handled by offlineBook simply becoming
   // null on the next chapter switch, not by watching for it live here).
   const offlineBook = useMemo(() => (isBookAvailable(bookSlug) ? loadOfflineBook(bookSlug) : null), [bookSlug]);
-  const loadedChapter = offlineBook?.chapters.find((c) => c.slug === chapterSlug) ?? null;
+  const foundChapter = offlineBook?.chapters.find((c) => c.slug === chapterSlug) ?? null;
+  // Timed release (content-lib/release.ts): a chapter that is not out yet is not shown.
+  const pendingPublishAt = foundChapter && !isReleased(foundChapter.publishAt, Date.now()) ? foundChapter.publishAt ?? null : null;
+  const loadedChapter = pendingPublishAt ? null : foundChapter;
   const chapter = loadedChapter ? localizeChapter(loadedChapter, language) : null;
   const tint = sectionTint(bookSlug, theme.scheme);
   const adjacentRef = useRef<{ previous: Chapter | null; next: Chapter | null }>({ previous: null, next: null });
@@ -247,12 +251,14 @@ export default function LibraryChapterScreen() {
     return (
       <View style={[styles.container, { backgroundColor: theme.colors.background }]}>
         <Stack.Screen options={{ title: t("notFoundTitle") }} />
-        <Text style={[styles.empty, { color: theme.colors.muted }]}>{t("chapterNotFound")}</Text>
+        <Text style={[styles.empty, { color: theme.colors.muted }]}>
+          {pendingPublishAt ? chapterOpensLabel(language, pendingPublishAt, offlineBook?.book.kind ?? "book") : t("chapterNotFound")}
+        </Text>
       </View>
     );
   }
 
-  const localizedChapters = offlineBook.chapters.map((c) => localizeChapter(c, language));
+  const localizedChapters = releasedOnly(offlineBook.chapters, Date.now()).map((c) => localizeChapter(c, language));
   const { previous, next } = findAdjacentChapters(localizedChapters, chapterSlug);
   adjacentRef.current = { previous, next };
   const position = localizedChapters.findIndex((c) => c.slug === chapterSlug);

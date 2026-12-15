@@ -1,0 +1,51 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { isReleased, msUntilNextRelease, releasedOnly } from "../../content-lib/release.ts";
+import { ChapterSchema } from "../../content-lib/schemas/index.ts";
+import { MobileChapterSummarySchema } from "../../content-lib/mobile-content.ts";
+import { toMobileChapterSummary } from "../../content-lib/mobile-content-transform.ts";
+import { makeChapterInput } from "./fixtures/index.ts";
+
+const AT = "2026-12-16T06:30:00+05:30"; // 2026-12-16T01:00:00Z
+const AT_MS = Date.parse("2026-12-16T01:00:00Z");
+
+test("a chapter without publishAt is always released", () => {
+  assert.equal(isReleased(undefined, 0), true);
+  assert.equal(isReleased(null, 0), true);
+});
+
+test("a timed chapter opens exactly at publishAt, in any time zone", () => {
+  assert.equal(isReleased(AT, AT_MS - 1), false);
+  assert.equal(isReleased(AT, AT_MS), true);
+  assert.equal(isReleased(AT, AT_MS + 60_000), true);
+});
+
+test("an unparseable publishAt stays hidden", () => {
+  assert.equal(isReleased("not a date", Date.now()), false);
+});
+
+test("releasedOnly keeps order and drops pending chapters", () => {
+  const items = [{ slug: "a" }, { slug: "b", publishAt: AT }, { slug: "c", publishAt: "2026-12-15T06:30:00+05:30" }];
+  assert.deepEqual(releasedOnly(items, AT_MS - 1).map((i) => i.slug), ["a", "c"]);
+  assert.deepEqual(releasedOnly(items, AT_MS).map((i) => i.slug), ["a", "b", "c"]);
+});
+
+test("msUntilNextRelease finds the soonest pending release", () => {
+  const items = [{ publishAt: AT }, { publishAt: "2026-12-17T06:30:00+05:30" }, {}];
+  assert.equal(msUntilNextRelease(items, AT_MS - 5000), 5000);
+  assert.equal(msUntilNextRelease(items, Date.parse("2026-12-18T00:00:00Z")), null);
+});
+
+test("ChapterSchema accepts publishAt with an offset and rejects one without", () => {
+  assert.equal(ChapterSchema.safeParse(makeChapterInput({ publishAt: AT })).success, true);
+  assert.equal(ChapterSchema.safeParse(makeChapterInput({ publishAt: "2026-12-16T06:30:00" })).success, false);
+  assert.equal(ChapterSchema.safeParse(makeChapterInput({ publishAt: "16 Dec" })).success, false);
+});
+
+test("the app's catalog summary carries publishAt, so the app can hide the chapter", () => {
+  const chapter = ChapterSchema.parse(makeChapterInput({ publishAt: AT }));
+  const summary = MobileChapterSummarySchema.parse(toMobileChapterSummary(chapter));
+  assert.equal(summary.publishAt, AT);
+  const untimed = toMobileChapterSummary(ChapterSchema.parse(makeChapterInput()));
+  assert.equal("publishAt" in untimed, false);
+});

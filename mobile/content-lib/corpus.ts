@@ -1,4 +1,5 @@
 import { loadBooks, loadChapters, loadDivyaDesams, loadKnowledge } from "./loader.ts";
+import { releasedOnly } from "../../content-lib/release.ts";
 import type { SearchDocument, SearchField } from "../../content-lib/search/types.ts";
 
 /**
@@ -91,7 +92,8 @@ export function buildMobileSearchCorpus(): SearchDocument[] {
     // on the device. See mobile/services/bookOfflineService.ts's own doc
     // comment for the deferred next step (indexing a book's chapters
     // into this same corpus once it has been downloaded).
-    for (const chapter of loadChapters(book.slug)) {
+    // Timed chapters (content-lib/release.ts) stay out of search until they open.
+    for (const chapter of releasedOnly(loadChapters(book.slug), Date.now())) {
       const chapterFields: SearchField[] = [
         ...field("title", "title", chapter.title),
         ...field("parentBookTitle", "strong", book.title),

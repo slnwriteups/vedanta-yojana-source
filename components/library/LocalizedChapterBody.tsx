@@ -12,6 +12,7 @@ import { LongFormSection } from "@/components/shared/LongFormSection";
 import { ImageLightboxGrid, type LightboxImage } from "@/components/shared/ImageLightboxGrid";
 import { partLabelFor } from "@/content-lib/library-parts.ts";
 import { placeInlineImages } from "@/content-lib/inline-images.ts";
+import { useReleased } from "@/components/library/ReleaseGate";
 
 /** A chapter image with its public URL already resolved by the server page, and where in the text it goes. */
 export interface ChapterImageItem extends LightboxImage {
@@ -63,6 +64,7 @@ export function LocalizedChapterBody({
   badge,
   bookmarkButton,
   images,
+  nextReleasedAtBuild = true,
 }: {
   book: PublicBook;
   bookSlug: string;
@@ -75,6 +77,8 @@ export function LocalizedChapterBody({
   badge: ReactNode;
   bookmarkButton: ReactNode;
   images: ChapterImageItem[];
+  /** Whether `next` was already out when this page was built (timed release, content-lib/release.ts). */
+  nextReleasedAtBuild?: boolean;
 }) {
   const { language } = useLanguage();
   const { preferences } = useReadingPreferences();
@@ -82,7 +86,9 @@ export function LocalizedChapterBody({
   const localized = useMemo(() => localizeChapter(chapter, language), [chapter, language]);
   const localizedBook = useMemo(() => localizeBook(book, language), [book, language]);
   const localizedPrevious = useMemo(() => (previous ? localizeChapter(previous, language) : null), [previous, language]);
-  const localizedNext = useMemo(() => (next ? localizeChapter(next, language) : null), [next, language]);
+  // A next chapter that is not out yet (timed release) gets no link until it opens.
+  const nextReleased = useReleased(next?.publishAt, nextReleasedAtBuild);
+  const localizedNext = useMemo(() => (next && nextReleased ? localizeChapter(next, language) : null), [next, nextReleased, language]);
   // Mirrors mobile's chapter screen: some chapter bodies repeat their own
   // title as a leading line (a leftover of the source material's own
   // formatting) -- redundant under a screen that already shows the same

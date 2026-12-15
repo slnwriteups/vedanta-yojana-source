@@ -7,6 +7,8 @@ import { loadBook, loadBooks, loadChapters } from "@/content-lib/loader";
 import { Breadcrumbs } from "@/components/shared/Breadcrumbs";
 import { DraftBadge } from "@/components/shared/DraftBadge";
 import { ChapterListItem } from "@/components/library/ChapterListItem";
+import { ReleaseGate } from "@/components/library/ReleaseGate";
+import { isReleased } from "@/content-lib/release.ts";
 import { LocalizedBookHeader } from "@/components/library/LocalizedBookHeader";
 import { LocalizedPartHeading } from "@/components/library/LocalizedPartHeading";
 import { LocalizedPlaceHeading } from "@/components/library/LocalizedPlaceHeading";
@@ -95,7 +97,10 @@ export default async function LibraryBookPage({
                   {group.part && group.title !== null ? <LocalizedPartHeading part={group.part} level={place.group ? 3 : 2} /> : null}
                   <ol role="list" className="space-y-3" start={group.items[0].index + 1}>
                     {group.items.map(({ item: chapter, index }) => (
-                      <ChapterListItem key={chapter.slug} bookSlug={book.slug} kind={book.kind} chapter={toChapterListEntry(chapter)} position={index + 1} />
+                      // Timed chapters (content-lib/release.ts) appear on their day.
+                      <ReleaseGate key={chapter.slug} publishAt={chapter.publishAt} releasedAtBuild={isReleased(chapter.publishAt, Date.now())}>
+                        <ChapterListItem bookSlug={book.slug} kind={book.kind} chapter={toChapterListEntry(chapter)} position={index + 1} />
+                      </ReleaseGate>
                     ))}
                   </ol>
                 </div>

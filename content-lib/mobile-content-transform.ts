@@ -79,6 +79,7 @@ export function toMobileChapterSummary(record: Chapter): MobileChapterSummary {
     slug: record.slug,
     order: record.order,
     status: record.status,
+    ...(record.publishAt ? { publishAt: record.publishAt } : {}),
     migration: toMobileMigration(record.migration),
     ...(translations && Object.keys(translations).length > 0 ? { translations } : {}),
   };

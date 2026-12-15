@@ -11,6 +11,8 @@ import { LocalizedChapterBody } from "@/components/library/LocalizedChapterBody"
 import { ReadingPositionTracker } from "@/components/library/ReadingPositionTracker";
 import { BookFinishedTracker } from "@/components/library/BookFinishedTracker";
 import { BookmarkButton } from "@/components/library/BookmarkButton";
+import { ChapterNotYetOpen, ReleaseGate } from "@/components/library/ReleaseGate";
+import { isReleased } from "@/content-lib/release.ts";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { pageMetadata, truncateForDescription } from "@/lib/metadata";
 import { siteUrl } from "@/lib/site";
@@ -125,6 +127,11 @@ export default async function LibraryChapterPage({
 
       <ReadingPositionTracker bookSlug={book.slug} chapterSlug={chapter.slug} />
 
+      <ReleaseGate
+        publishAt={chapter.publishAt}
+        releasedAtBuild={isReleased(chapter.publishAt, Date.now())}
+        fallback={chapter.publishAt ? <ChapterNotYetOpen publishAt={chapter.publishAt} kind={book.kind} /> : null}
+      >
       <LocalizedChapterBody
         book={toPublicBook(book)}
         bookSlug={book.slug}
@@ -133,6 +140,7 @@ export default async function LibraryChapterPage({
         total={chapters.length}
         previous={previous ? toPublicChapter(previous) : null}
         next={next ? toPublicChapter(next) : null}
+        nextReleasedAtBuild={isReleased(next?.publishAt, Date.now())}
         badge={<DraftBadge status={chapter.status} needsReview={chapter.migration.needsReview} />}
         bookmarkButton={<BookmarkButton bookSlug={book.slug} chapterSlug={chapter.slug} />}
         images={chapter.images.flatMap((image) => {
@@ -144,6 +152,7 @@ export default async function LibraryChapterPage({
             : [];
         })}
       />
+      </ReleaseGate>
 
       {/* End of the book: reaching this leaves "Continue Reading". */}
       {next ? null : <BookFinishedTracker bookSlug={book.slug} chapterSlug={chapter.slug} />}

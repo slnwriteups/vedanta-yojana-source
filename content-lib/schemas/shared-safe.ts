@@ -38,6 +38,12 @@ export type ContentStatus = z.infer<typeof ContentStatusSchema>;
 
 export const StatusSchema = ContentStatusSchema.default("draft");
 
+/**
+ * When a chapter opens to readers (content-lib/release.ts): an ISO 8601
+ * date-time with an explicit offset, e.g. "2026-12-16T06:30:00+05:30".
+ */
+export const PublishAtSchema = z.string().datetime({ offset: true });
+
 // ---------------------------------------------------------------------------
 // Slug
 // ---------------------------------------------------------------------------

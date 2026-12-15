@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { loadBooks, loadChapters, loadDivyaDesams, loadKnowledge } from "../content-lib/loader/index.ts";
+import { releasedOnly } from "../content-lib/release.ts";
 import { siteUrl } from "./site.ts";
 
 /**
@@ -71,7 +72,8 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
 
   for (const book of loadBooks()) {
     entries.push({ url: toUrl(`/library/${book.slug}`) });
-    for (const chapter of loadChapters(book.slug)) {
+    // A timed chapter (content-lib/release.ts) joins the sitemap with the first build after it opens.
+    for (const chapter of releasedOnly(loadChapters(book.slug), Date.now())) {
       entries.push({ url: toUrl(`/library/${book.slug}/${chapter.slug}`) });
     }
   }
