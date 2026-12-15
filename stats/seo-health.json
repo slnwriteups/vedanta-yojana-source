@@ -1881,6 +1881,27 @@
           "warnings": 1
         }
       }
+    },
+    {
+      "checkedAt": "2026-12-15T18:34:58.519Z",
+      "trigger": "deploy",
+      "pages": 572,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
     }
   ]
 }
