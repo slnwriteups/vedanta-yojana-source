@@ -33,7 +33,7 @@ Post drafts: `docs/drafts/tiruppavai-2026/dayN.en.txt` (Days 3–30 are all draf
 ### Day 7 — opens 22 Dec 2026, 6:30 am IST
 
 - **Title** (33/120): Tiruppāvai, Day 7: Kīśu Kīśu Enṟu
-- **Body** (131/220): Birds chatter and the churning begins, yet the girl who knows the Lord best still sleeps. Āṇḍāl wakes her with the name of Keshava.
+- **Body** (131/220): Birds chatter and the churning begins, yet the girl who knows the Lord well still sleeps. Āṇḍāl wakes her with the name of Keshava.
 - **Link:** Read Day 7
 
 ### Day 8 — opens 23 Dec 2026, 6:30 am IST
