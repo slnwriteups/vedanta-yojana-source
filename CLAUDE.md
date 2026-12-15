@@ -40,6 +40,12 @@ validates it):
 - `translations` (`ta`/`kn`/`hi`/`te`, with any of `title`, `body`,
   `linkLabel`) is optional. Untranslated fields fall back to English.
 
+Owner direction, 15 December 2026: every post of the Mārgazhi Thingalil
+Tiruppāvai series gets its own What's New entry about that post and its
+contents, with `publishAt` equal to the post's, so the entry and its push
+notification appear when the post opens. `npm run test:content` checks this.
+The wording of each entry still goes to the owner for approval.
+
 The website picks up a new entry on its next deploy. Installed apps fetch
 `https://vedantayojana.org/announcements.json` on launch, so they see it
 from that same deploy, with no app update.

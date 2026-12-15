@@ -64,3 +64,17 @@ test("What's New: a timed announcement stays out of both lists until its publish
     assert.match(src, /releasedOnly\(allAnnouncements, now\)/, file);
   }
 });
+
+test("every Mārgazhi Thingalil Tiruppāvai post has a What's New entry timed to open with it", async () => {
+  const { loadAnnouncements } = await import("../../content-lib/announcements-loader.ts");
+  const { loadChapters } = await import("../../content-lib/loader/index.ts");
+  const announcements = loadAnnouncements();
+  for (const chapter of loadChapters("margazhi-thingalil-tiruppavai")) {
+    const href = `/library/margazhi-thingalil-tiruppavai/${chapter.slug}`;
+    const entry = announcements.find((a) => a.link?.href === href);
+    assert.ok(entry, `no announcement links to ${href}`);
+    assert.equal(entry.publishAt, chapter.publishAt, chapter.slug);
+    assert.equal(entry.date, chapter.publishAt!.slice(0, 10), chapter.slug);
+    for (const lang of ["ta", "kn", "hi", "te"] as const) assert.ok(entry.translations?.[lang]?.title, `${chapter.slug} ${lang}`);
+  }
+});
