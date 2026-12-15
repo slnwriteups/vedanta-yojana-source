@@ -43,7 +43,10 @@ validates it):
 Owner direction, 15 December 2026: every post of the Mārgazhi Thingalil
 Tiruppāvai series gets its own What's New entry about that post and its
 contents, with `publishAt` equal to the post's, so the entry and its push
-notification appear when the post opens. `npm run test:content` checks this.
+notification appear when the post opens. Each entry is written in all five
+languages (readers get the one matching their app language, in the list and
+in the push), with every title at most 120 and every body at most 220
+characters so the push shows it whole. `npm run test:content` checks this.
 The wording of each entry still goes to the owner for approval.
 
 The website picks up a new entry on its next deploy. Installed apps fetch

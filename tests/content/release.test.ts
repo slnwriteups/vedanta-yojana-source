@@ -75,6 +75,14 @@ test("every Mārgazhi Thingalil Tiruppāvai post has a What's New entry timed to
     assert.ok(entry, `no announcement links to ${href}`);
     assert.equal(entry.publishAt, chapter.publishAt, chapter.slug);
     assert.equal(entry.date, chapter.publishAt!.slice(0, 10), chapter.slug);
-    for (const lang of ["ta", "kn", "hi", "te"] as const) assert.ok(entry.translations?.[lang]?.title, `${chapter.slug} ${lang}`);
+    // Every language is announced in the reader's app language, in the list and the push.
+    // The push service (cloudflare/announcement-push/core.js) cuts titles past 120 and
+    // bodies past 220 characters, so each language must fit whole.
+    const versions = [{ lang: "en", title: entry.title, body: entry.body }, ...(["ta", "kn", "hi", "te"] as const).map((lang) => ({ lang, title: entry.translations?.[lang]?.title, body: entry.translations?.[lang]?.body }))];
+    for (const v of versions) {
+      assert.ok(v.title && v.body, `${chapter.slug} ${v.lang}: title and body needed`);
+      assert.ok(v.title.length <= 120, `${chapter.slug} ${v.lang}: title too long for the push`);
+      assert.ok(v.body.replace(/\s+/g, " ").trim().length <= 220, `${chapter.slug} ${v.lang}: body too long for the push`);
+    }
   }
 });
