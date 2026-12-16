@@ -21,7 +21,7 @@ Post drafts: `docs/drafts/tiruppavai-2026/dayN.en.txt` (corrected after the Chat
 ### Day 12 — opens 27 Dec 2026, 6:30 am IST
 
 - **Title** (42/120): Tiruppāvai, Day 12: Kanaittiḷam Kaṟṟerumai
-- **Body** (182/220): Buffaloes stream milk for their calves until the house turns to mud, while dew falls on the girls at the door. They wake the sister of Krishna's closest companion by singing of Rāma.
+- **Body** (183/220): Buffaloes stream milk for their calves until the house turns to mud, while dew falls on the girls at the door. They wake the sister of a close companion of Krishna by singing of Rāma.
 - **Link:** Read Day 12
 
 ### Day 13 — opens 28 Dec 2026, 6:30 am IST
@@ -33,7 +33,7 @@ Post drafts: `docs/drafts/tiruppavai-2026/dayN.en.txt` (corrected after the Chat
 ### Day 14 — opens 29 Dec 2026, 6:30 am IST
 
 - **Title** (38/120): Tiruppāvai, Day 14: Uṅgaḷ Puzhaikkaḍai
-- **Body** (186/220): The girl who promised to wake everyone first is still asleep. The lilies in her own pond have opened and closed, and her friends want her gift for words to speak for them before Krishna.
+- **Body** (196/220): The girl who promised to wake everyone first is still asleep. The red lilies have opened and the night lilies have closed, and her friends want her gift for words to speak for them before Krishna.
 - **Link:** Read Day 14
 
 ### Day 15 — opens 30 Dec 2026, 6:30 am IST
@@ -51,3 +51,9 @@ Post drafts: `docs/drafts/tiruppavai-2026/dayN.en.txt` (corrected after the Chat
 ## Reply format
 
 "Approve Days 10–16", or list changes per day (e.g. "Day 12 body: …").
+
+## Owner corrections (applied)
+
+- Day 12 announcement: "Krishna's closest companion" became "a close companion of Krishna".
+- Day 14 announcement: "The lilies in her own pond have opened and closed" became "The red lilies have opened and the night lilies have closed".
+- Day 16 post, meaning paragraph: "Yesterday the Wondrous One, whose colour is a sapphire, promised us, the little cowherd girls, the resounding drum."
