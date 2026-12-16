@@ -6,6 +6,7 @@ import { DraftBadge } from "../../../components/DraftBadge";
 import { BookDownloadControl } from "../../../components/BookDownloadControl";
 import { Section } from "../../../components/Section";
 import { PasuramResource } from "../../../components/PasuramResource";
+import { BookAudioPlayer } from "../../../components/BookAudioPlayer";
 import { isPasuramAvailable } from "../../../services/pasuramOfflineService.ts";
 import { layout, spacing, typography, useTheme } from "../../../theme";
 import { sectionTint } from "../../../section-tints.ts";
@@ -59,6 +60,10 @@ import type { ChapterSummary } from "../../../content-lib/loader.ts";
  * Divya Desam's pasurams. Only resources this build actually bundles are
  * shown, so a book that arrives through the remote catalog before an app
  * update never shows a button that can't open.
+ *
+ * A book with a recording (BookSchema.audioUrl, the chanted Tiruppāvai)
+ * shows a player above those PDFs, so a reader can listen while
+ * following in the script of their choice.
  */
 export default function LibraryBookScreen() {
   const { book: bookSlug } = useLocalSearchParams<{ book: string }>();
@@ -154,8 +159,16 @@ export default function LibraryBookScreen() {
       {book.description ? (
         <Text style={[styles.description, { color: theme.colors.muted }]}>{book.description}</Text>
       ) : null}
+      {entry.book.audioUrl ? (
+        <Section heading={t("listenHeading")}>
+          <View style={styles.listen}>
+            <Text style={[styles.description, { color: theme.colors.muted }]}>{t("listenHint")}</Text>
+            <BookAudioPlayer url={entry.book.audioUrl} />
+          </View>
+        </Section>
+      ) : null}
       {resources.length > 0 ? (
-        <Section heading={t("stotramResourcesHeading")}>
+        <Section heading={t(resources.every((resource) => resource.type === "stotram-pdf") ? "stotramResourcesHeading" : "pasuramResourcesHeading")}>
           <View style={styles.linkList}>
             {resources.map((resource, index) => (
               <PasuramResource
@@ -227,6 +240,9 @@ const styles = StyleSheet.create({
   },
   linkList: {
     gap: spacing.xs,
+  },
+  listen: {
+    gap: spacing.sm,
   },
   resourceAttribution: {
     fontSize: typography.small,

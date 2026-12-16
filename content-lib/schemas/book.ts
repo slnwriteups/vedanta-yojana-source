@@ -41,6 +41,13 @@ export const BookSchema = z.object({
    * way a Divya Desam shows its pasuram PDFs. Empty for most books.
    */
   resources: z.array(ResourceEntrySchema).default([]),
+  /**
+   * A recording of the text the book is about (the chanted Tiruppāvai, for
+   * Mārgazhi Thingalil Tiruppāvai), streamed from its https URL by a player
+   * above the chapter list, beside the PDFs in `resources` so a reader can
+   * listen while following in their own script. Absent for most books.
+   */
+  audioUrl: z.string().url().startsWith("https://").optional(),
   translations: BookTranslationsSchema.optional(),
 });
 export type Book = z.infer<typeof BookSchema>;

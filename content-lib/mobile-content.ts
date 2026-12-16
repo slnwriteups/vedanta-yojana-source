@@ -164,6 +164,8 @@ export const MobileBookSchema = z.object({
   chapterOrder: z.array(SlugSchema).default([]),
   /** See BookSchema.resources. */
   resources: z.array(ResourceEntrySchema).default([]),
+  /** See BookSchema.audioUrl. */
+  audioUrl: z.string().url().startsWith("https://").optional(),
   translations: BookTranslationsSchema.optional(),
 });
 export type MobileBook = z.infer<typeof MobileBookSchema>;

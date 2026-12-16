@@ -20,7 +20,7 @@ test("Pasuram mirror: every PDF the app bundles has a unique path on the site", 
   for (const url of Object.keys(pasuramFilenameByUrl)) {
     const relative = pasuramMirrorRelativePath(url);
     assert.ok(relative, `no mirror path for ${url}`);
-    assert.match(relative, /^\/pasurams\/[a-z]+\/[a-z0-9]+\.pdf$/);
+    assert.match(relative, /^\/pasurams\/[a-z]+\/(?:[a-z0-9]+\/)*[a-z0-9]+\.pdf$/);
     assert.ok(!seen.has(relative), `duplicate mirror path ${relative}`);
     seen.add(relative);
   }
@@ -33,7 +33,13 @@ test("Pasuram mirror: keeps Prapatti's layout and rejects anything else", () => 
     "/pasurams/tamil/tiruvarangampaasurangal.pdf"
   );
   assert.equal(pasuramMirrorHref("https://www.prapatti.com/slokas/tamil/tiruvarangampaasurangal.pdf"), "/pasurams/tamil/tiruvarangampaasurangal.pdf");
+  assert.equal(
+    pasuramMirrorRelativePath("https://www.prapatti.com/slokas/tamil/naalaayiram/aandaal/tiruppaavai.pdf"),
+    "/pasurams/tamil/naalaayiram/aandaal/tiruppaavai.pdf"
+  );
   assert.equal(pasuramMirrorRelativePath("https://www.prapatti.com/slokas/tamil/../x.pdf"), null);
+  assert.equal(pasuramMirrorRelativePath("https://www.prapatti.com/slokas/tamil/a/../x.pdf"), null);
+  assert.equal(pasuramMirrorRelativePath("https://www.prapatti.com/slokas/tamil//x.pdf"), null);
   assert.equal(pasuramMirrorRelativePath("https://example.com/slokas/tamil/x.pdf"), null);
   assert.equal(pasuramMirrorRelativePath("https://www.google.com/maps"), null);
 });

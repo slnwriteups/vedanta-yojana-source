@@ -237,3 +237,33 @@ test("the Book detail page groups chapters by place, then part (groupByPlace), w
   const part = read("components/library/LocalizedPartHeading.tsx");
   assert.match(part, /<h3/, "a part inside a place is one heading level down");
 });
+
+test("Mārgazhi Thingalil Tiruppāvai: the chanting plays above the posts, with the Tiruppāvai PDF in every reader's script", () => {
+  const book = loadBook("margazhi-thingalil-tiruppavai");
+  assert.ok(book);
+  assert.equal(book.audioUrl, "https://www.prapatti.com/slokas/mp3/tiruppaavai.mp3");
+  // One PDF per script a reader can choose (Hindi readers follow the Devanagari).
+  assert.deepEqual(book.resources.map((r) => r.language).sort(), ["Devanagari", "English", "Kannada", "Tamil", "Telugu"]);
+  for (const resource of book.resources) {
+    assert.equal(resource.type, "pasuram-pdf");
+    assert.match(resource.url, /^https:\/\/www\.prapatti\.com\/slokas\/[a-z]+\/naalaayiram\/aandaal\/tiruppaavai\.pdf$/);
+  }
+  // Web: the player sits in the book header, which comes before the chapter list; nothing loads until Play.
+  const header = read("components/library/LocalizedBookHeader.tsx");
+  assert.ok(header.indexOf("<BookAudio ") < header.indexOf("<ResourceLinks "));
+  const audio = read("components/library/BookAudio.tsx");
+  assert.match(audio, /<audio controls preload="none"/);
+  assert.match(audio, /listenHeading/);
+  // App: the same, above the PDFs in the list header, streaming only once Play is pressed.
+  const screen = read("mobile/app/(tabs)/library/[book].tsx");
+  assert.ok(screen.indexOf("<BookAudioPlayer ") > 0 && screen.indexOf("<BookAudioPlayer ") < screen.indexOf("<PasuramResource"));
+  const player = read("mobile/components/BookAudioPlayer.tsx");
+  assert.match(player, /useAudioPlayer\(null\)/);
+  assert.match(player, /player\.replace\(\{ uri: url \}\)/);
+});
+
+test("a book without a recording shows no player", () => {
+  for (const book of loadBooks().filter((b) => b.slug !== "margazhi-thingalil-tiruppavai")) {
+    assert.equal(book.audioUrl, undefined, book.slug);
+  }
+});

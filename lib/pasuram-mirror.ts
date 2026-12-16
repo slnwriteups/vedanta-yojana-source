@@ -12,11 +12,13 @@
  * The mirror keeps Prapatti's own layout:
  *   https://www.prapatti.com/slokas/<language>/<file>.pdf
  *   -> /pasurams/<language>/<file>.pdf
+ * including Prapatti's sub-folders (the Tiruppāvai is under
+ * naalaayiram/aandaal/), which keep their names on this site too.
  */
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
-const PRAPATTI_PDF = /^https:\/\/www\.prapatti\.com\/slokas\/([a-z]+)\/([a-z0-9]+\.pdf)$/;
+const PRAPATTI_PDF = /^https:\/\/www\.prapatti\.com\/slokas\/([a-z]+)\/((?:[a-z0-9]+\/)*[a-z0-9]+\.pdf)$/;
 
 /** Site-relative path (without base path) of the mirrored copy, or null for a URL the mirror does not cover. */
 export function pasuramMirrorRelativePath(url: string): string | null {

@@ -8,6 +8,7 @@ import { useTheme } from "@/lib/theme";
 import { sectionTint } from "@/lib/section-tints";
 import { bookCoverAsset } from "@/lib/book-covers";
 import { ResourceLinks } from "@/components/divya-desams/ResourceLinks";
+import { BookAudio } from "@/components/library/BookAudio";
 
 /**
  * Localizes a Book detail page's own title/description (content-lib/
@@ -17,6 +18,7 @@ import { ResourceLinks } from "@/components/divya-desams/ResourceLinks";
  * text on web, the one place mobile's per-book color coding didn't
  * reach at all. A book with resources (its stotram's PDFs) lists them
  * under the description, the way a Divya Desam lists its pasuram PDFs.
+ * A book with a recording (audioUrl) shows a player above those PDFs.
  */
 export function LocalizedBookHeader({ book }: { book: PublicBook }) {
   const { language } = useLanguage();
@@ -42,6 +44,7 @@ export function LocalizedBookHeader({ book }: { book: PublicBook }) {
       {localized.description ? (
         <p className="prose-body max-w-2xl text-[var(--muted)]">{localized.description}</p>
       ) : null}
+      {book.audioUrl ? <BookAudio url={book.audioUrl} language={language} /> : null}
       <ResourceLinks resources={book.resources} language={language} />
     </>
   );
