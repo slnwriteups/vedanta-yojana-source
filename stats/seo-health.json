@@ -1923,6 +1923,27 @@
           "warnings": 1
         }
       }
+    },
+    {
+      "checkedAt": "2026-12-16T02:21:32.770Z",
+      "trigger": "deploy",
+      "pages": 573,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
     }
   ]
 }
