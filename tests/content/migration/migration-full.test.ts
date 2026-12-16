@@ -79,7 +79,7 @@ test("exactly 1 held-back unresolved record exists (Page150)", () => {
   assert.equal(unresolvedFiles.length, 1);
 });
 
-test("no unexpected content records: total /content file count matches exactly 107+66+1(book.json)+1+1+1(README)+15(_provenance/divya-desams, post image-fixes)+1(_provenance/library, Phase 6E)+1(_provenance/library, chapter needsReview corrections)+76(sri-rama-charithram: 1 book.json + 75 chapters)+34(srimad-bhagavata-kathasagaram: 1 book.json + 33 chapters)+71(jaya: 1 book.json + 70 chapters)+39(azhwar-vaibhavam blog: 1 book.json + 38 posts)+41(temples-and-festivals blog: 1 book.json + 40 posts)+12(nityasuri-vaibhavam blog: 1 book.json + 11 posts)+1(announcements.json)+89(sri-vishnu-sahasranaama-anubhavam: 1 book.json + 88 chapters)+28(sri-vishnu-sahasranaama-anubhavam birth-star appendix: 28 chapters)+18(margazhi-thingalil-tiruppavai blog: 1 book.json + 17 posts) = 603", () => {
+test("no unexpected content records: total /content file count matches exactly 107+66+1(book.json)+1+1+1(README)+15(_provenance/divya-desams, post image-fixes)+1(_provenance/library, Phase 6E)+1(_provenance/library, chapter needsReview corrections)+76(sri-rama-charithram: 1 book.json + 75 chapters)+34(srimad-bhagavata-kathasagaram: 1 book.json + 33 chapters)+71(jaya: 1 book.json + 70 chapters)+39(azhwar-vaibhavam blog: 1 book.json + 38 posts)+41(temples-and-festivals blog: 1 book.json + 40 posts)+12(nityasuri-vaibhavam blog: 1 book.json + 11 posts)+1(announcements.json)+89(sri-vishnu-sahasranaama-anubhavam: 1 book.json + 88 chapters)+28(sri-vishnu-sahasranaama-anubhavam birth-star appendix: 28 chapters)+32(margazhi-thingalil-tiruppavai blog: 1 book.json + 31 posts) = 617", () => {
   // Phase 6E added content/_provenance/ -- one small JSON file per Divya
   // Desam record that received a category-B text supplement and/or a
   // book-sourced image/shrine from "108 Divyadesam 2nd Edition.pdf" (101
@@ -159,8 +159,8 @@ test("no unexpected content records: total /content file count matches exactly 1
   // Twelve Temples and Festivals posts on the Tiruchanur Kārtika Brahmotsavam: 568 -> 580.
   // Five mutt-lineage sub-chapters in A Brief Insight to Visishtadvaita Philosophy: 580 -> 585.
   // Mārgazhi Thingalil Tiruppāvai blog, 1 book.json + its Day 1 post: 585 -> 587.
-  // Its Day 2 post: 587 -> 588. Days 3-9: 588 -> 595. Days 10-16: 595 -> 602. Taniyans post: 602 -> 603.
-  assert.equal(total, 603);
+  // Its Day 2 post: 587 -> 588. Days 3-9: 588 -> 595. Days 10-16: 595 -> 602. Taniyans post: 602 -> 603. Days 17-30: 603 -> 617.
+  assert.equal(total, 617);
 });
 
 function countFilesRecursive(dir: string): number {
