@@ -14,6 +14,7 @@ const bookCovers: Record<string, number> = {
   "nityasuri-vaibhavam": require("./assets/book-covers/nityasuri-vaibhavam.jpg"),
   "temples-and-festivals": require("./assets/book-covers/temples-and-festivals.jpg"),
   "sri-vishnu-sahasranaama-anubhavam": require("./assets/book-covers/sri-vishnu-sahasranaama-anubhavam.jpg"),
+  "margazhi-thingalil-tiruppavai": require("./assets/book-covers/margazhi-thingalil-tiruppavai.jpg"),
 };
 
 export function bookCoverAsset(slug: string): number | null {
