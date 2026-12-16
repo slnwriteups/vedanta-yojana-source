@@ -58,3 +58,14 @@ nām kaḍavā vaṇṇamē nalgu"
 O radiant creeper, who wore the garland and then gave it! O you of many bangles, who can sing the ancient Pāvai and bestow it on us! You said to the Lord, "Destine me for the Lord of Vēṅgaḍam." Come near us and grant that we never stray from those words.
 
 In the second taniyan, Uyyakkoṇḍār said that singing Āṇḍāl's name is enough. Here he asks that we also follow the path she showed through her vow. Āṇḍāl declared that our bond with the Lord can never be broken, and that we will serve Him alone. Uyyakkoṇḍār prays that she will come near us, with her Lord, and help us keep the vow of the Tiruppāvai without straying from her path. The verse also points to our service to the Āchārya.
+
+## Owner approval and corrections (applied)
+
+Approved with four corrections; the What's New entry approved as written.
+
+1. "Kuttu viḷakkeriya" became "Kuttu viḻakkeriya".
+2. "Śūḍikkoḍuttāḻaic collu" became "Śūḍi kkoḍuttāḻai ccollu".
+3. Meaning paragraph opens: "Krishna lay asleep resting against Nīḷā Devī, who is Nappinnai."
+4. Closing line added: "With these verses of praise, we turn to Āṇḍāl's first Pāsuram, Mārgazhi Thingal."
+
+Also aligned with the owner's wording: Tirukkōṭṭiyūr (the site's Divya Desam spelling) and Devī throughout.

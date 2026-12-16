@@ -204,6 +204,26 @@ test("M: an exact-match title repeated as the first line is still excluded, whil
   );
 });
 
+test("M: the closing line of a quoted verse is never a named section, whether it ends in a closing quote or in ||", () => {
+  // Real case: the Tiruppāvai Taniyans post quotes three verses -- a
+  // Sanskrit one ending in "||" and two Tamil ones in quotation marks --
+  // each followed by its meaning. Their last lines are short, unpunctuated
+  // and followed by prose, so they read as three headings.
+  const longParagraph = Array(6).fill("This verse is explained here in careful, extended detail for the reader.").join(" ");
+  const text = [
+    "The first verse:",
+    "nīḻātuṅga stanagiritaṭī suptamudbōdhya kṛṣṇam\npārārthyaṃ svaṃ śrutiśataśirassiddhamadhyāpayantī |\nsvōcchiṣṭāyāṃ srajinigaḻitaṃ yā balātkṛtya bhuṅktē\ngōdā tasyai nama idamidaṃ bhūya ēvāstu bhūyaḥ ||",
+    longParagraph,
+    "The second verse:",
+    '"annavayal puduvai āṇḍāḻ araṅgaṟku\npannu tiruppāvai ppalpadiyam\ninniśaiyāl pāḍi kkoḍuttāḻ naṟ pāmālai\npūmālai śūḍi kkoḍuttāḻai ccollu"',
+    longParagraph,
+    "The third verse:",
+    '"śūḍi kkoḍutta śuḍarkkoḍiyē ! tol pāvai\npāḍi aruḻavalla palvaḻaiyāy !\nnāḍinī vēṅgaḍavaṟkennai vidi enṟa immāṭram\nnām kaḍavā vaṇṇamē nalgu"',
+    longParagraph,
+  ].join("\n\n");
+  assert.deepEqual(findNamedSections(text, "The Taniyans"), []);
+});
+
 test("M: no chapter, in any language, has two or more named sections -- such a chapter is split into sub-chapters instead of shown with a table of contents", async () => {
   const { loadBooks, loadChapters } = await import("../../content-lib/loader/index.ts");
   const { localizeChapter } = await import("../../content-lib/i18n.ts");

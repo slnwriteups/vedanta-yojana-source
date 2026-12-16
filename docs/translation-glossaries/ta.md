@@ -597,3 +597,20 @@ Praṇavam = பிரணவம்
 rākshasī = ராக்ஷசி
 Divine Mother (Pirāṭṭi) = பிராட்டி
 Mahābali = மகாபலி
+
+# Mārgazhi Thingalil Tiruppāvai series (Taniyans post)
+taniyan (pl. taniyans) = தனியன் (தனியன்கள்)
+Parāśara Bhaṭṭar / Bhaṭṭar = பராசர பட்டர் / பட்டர்
+Uyyakkoṇḍār = உய்யக்கொண்டார்
+Nāthamuni = நாதமுனிகள்
+Godā = கோதை
+Nīḷā Devī = நீளா தேவி
+Nappinnai = நப்பின்னை
+Tirukkōṭṭiyūr = திருக்கோட்டியூர்
+Saraṇāgati Gadyam = சரணாகதி கத்யம்
+Puduvai = புதுவை
+Lord of Araṅgam = அரங்கநாதன்
+swan incarnation (Hamsāvatāra) = ஹம்ஸாவதாரம்
+Vēṅgaḍam (Lord of) = வேங்கடவன்
+Pāvai (the vow) = பாவை
+Upanishads = உபநிஷத்துகள்

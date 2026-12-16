@@ -489,3 +489,20 @@ Praṇavam = ప్రణవం
 rākshasī = రాక్షసి
 Divine Mother (Pirāṭṭi) = దివ్య మాత
 Mahābali = మహాబలి
+
+# Mārgazhi Thingalil Tiruppāvai series (Taniyans post)
+taniyan (pl. taniyans) = తనియన్ (తనియన్‌లు)
+Parāśara Bhaṭṭar / Bhaṭṭar = పరాశర భట్టర్ / భట్టర్
+Uyyakkoṇḍār = ఉయ్యక్కొండార్
+Nāthamuni = నాథమునులు
+Godā = గోదా
+Nīḷā Devī = నీళా దేవి
+Nappinnai = నప్పిన్నై
+Tirukkōṭṭiyūr = తిరుక్కోట్టియూర్
+Saraṇāgati Gadyam = శరణాగతి గద్యం
+Puduvai = పుదువై
+Lord of Araṅgam = అరంగనాథన్
+swan incarnation (Hamsāvatāra) = హంసావతారం
+Vēṅgaḍam (Lord of) = వేంగడపు స్వామి
+Pāvai (the vow) = పావై
+Upanishads = ఉపనిషత్తులు

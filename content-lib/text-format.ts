@@ -289,6 +289,7 @@ export function iastVerseParagraphIndexes(text: string, targetLength: number = D
 const LIST_MARKER = /^\(?(\d+|[ivxlcdm]+)[.)]/i;
 const MIN_LABEL_LENGTH = 10;
 const MIN_FOLLOWING_LENGTH = 150;
+const VERSE_CLOSING_LINE = /^[^"]+"$|\|\|(\s*\d+\s*\|\|)?$/;
 
 /**
  * True when `paragraph` opens with a numbered or roman-numeral list
@@ -397,6 +398,12 @@ export function findNamedSections(text: string, title: string): NamedSection[] {
     // block, not a standalone heading -- Devanagari appears nowhere
     // else in the corpus today.
     if (isVerseTransliterationLine(paragraphs, index)) return;
+
+    // The closing line of any other quoted verse: a multi-line quotation
+    // (a Tamil pāsuram printed in quotation marks) ends in its only `"`,
+    // and a transliterated Sanskrit verse ends in "||" (or "|| 1 ||").
+    // A heading ends in neither.
+    if (VERSE_CLOSING_LINE.test(paragraph.trim())) return;
 
     const next = paragraphs[index + 1] ?? "";
     if (isListItemLine(next) || looksLikeSubheading(next)) return;
