@@ -29,8 +29,8 @@ Changes outside Days 17–30, included in this batch:
 
 ### Day 19 — opens 3 Jan 2027, 6:30 am IST
 
-- **Title** (37/120): Tiruppāvai, Day 19: Kuttu Viḷakkeriya
-- **Body** (142/220): Nappinnai rose to open the door, but Krishna drew her back. By the light of the lamps on the ivory-legged bed, the girls plead with them both.
+- **Title** (37/120): Tiruppāvai, Day 19: Kuttu Viḻakkeriya
+- **Body** (139/220): Nappinnai rose to open the door, but Krishna drew her back. With lamps burning beside the ivory-legged bed, the girls plead with them both.
 - **Link:** Read Day 19
 
 ### Day 20 — opens 4 Jan 2027, 6:30 am IST
