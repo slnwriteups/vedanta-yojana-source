@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1241 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1190 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 14: Uṅgaḷ Puzhaikkaḍai
@@ -80,8 +80,6 @@ The girl who promised to wake everyone first is still asleep. The red lilies hav
 
 How can “shameless one” become a word of praise?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

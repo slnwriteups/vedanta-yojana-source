@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1281 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1230 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 15: Ellē Iḷam Kiḷiyē
@@ -80,8 +80,6 @@ A conversation through the door, line by line. The Āchāryas call it the Tirupp
 
 How does “let it be that I am the one at fault” become the heart of this Pāsuram?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

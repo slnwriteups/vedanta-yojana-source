@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1217 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1166 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 22: Aṅgaṇ Mā Ñālattaraśar
@@ -80,8 +80,6 @@ Like kings who have set aside their pride to crowd around His throne, the girls 
 
 Why do the girls speak of a “curse”, and not a “sin”?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

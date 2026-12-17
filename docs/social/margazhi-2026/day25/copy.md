@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1167 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1116 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 25: Orutti Maganāy
@@ -80,8 +80,6 @@ The girls return to why they came. In two lines Āṇḍāl tells the mystery of
 
 Why was He born at night?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

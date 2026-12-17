@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1140 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1089 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 9: Tūmaṇi Māḍattu
@@ -80,8 +80,6 @@ At a jewelled mansion the girls call to their sleeping cousin's mother, and lear
 
 Is she mute, deaf, or under a spell? And what is that spell?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

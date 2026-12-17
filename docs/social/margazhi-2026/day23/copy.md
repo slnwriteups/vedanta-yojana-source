@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1166 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1115 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 23: Māri Malai Muzhaiñjil
@@ -80,8 +80,6 @@ Krishna asks why the girls have come. They ask Him to rise like a lion waking in
 
 Why do the girls ask Him to come out and sit on His throne?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1263 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1212 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 18: Undu Mada Kaḷiṟṟan
@@ -80,8 +80,6 @@ The girls turn to Nappinnai, Krishna's beloved, asleep with her hand on a ball w
 
 Why was this Pāsuram so dear to Rāmānuja?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

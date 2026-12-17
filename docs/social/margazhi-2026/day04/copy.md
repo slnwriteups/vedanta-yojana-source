@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1249 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1198 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 4: Āzhi Mazhai Kaṇṇā
@@ -80,8 +80,6 @@ O Lord of the rain, deep as the ocean, hold nothing back. Enter the sea, draw up
 
 Of all His names, why Padmanābha when the cloud is asked to flash like His discus?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

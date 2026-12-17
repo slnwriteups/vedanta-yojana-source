@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1254 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1203 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 13: Puḷḷin Vāy Kīṇḍānai
@@ -80,8 +80,6 @@ An argument over Rāma and Krishna ends when the girls remember the two are one.
 
 The birds are calling again, as on Day 6. Is it a repetition?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1198 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1147 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 5: Māyanai Mannu
@@ -80,8 +80,6 @@ Will anything stand in the way of the vow? Sing of Dāmodara, whom Yasoda tied w
 
 Why does Āṇḍāl say He “appeared”, and not that He was born?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

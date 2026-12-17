@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1219 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1168 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 16: Nāyaganāy Ninṟa
@@ -80,8 +80,6 @@ All the girls are together at last. At Nandagopa's palace they first ask the gat
 
 Why do the girls go through the gatekeeper, and not straight to Krishna?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

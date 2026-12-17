@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1174 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1123 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 20: Muppattu Mūvar
@@ -80,8 +80,6 @@ The last of the waking Pāsurams. The girls call on the Lord who frees the Devas
 
 What do the opening letters of Pāsurams 17, 18 and 20 reveal?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

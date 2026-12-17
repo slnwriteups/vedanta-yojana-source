@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1365 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1314 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 2: Vaiyattu Vāzhvīrgāl
@@ -80,8 +80,6 @@ What the vow asks: sing of the Lord on the Ocean of Milk; give up ghee, milk, ko
 
 Why does Āṇḍāl say the Lord only seems to sleep on the Ocean of Milk?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1216 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1165 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 11: Kaṟṟu Kaṟavai
@@ -80,8 +80,6 @@ Today's girl is the pride of a noble cowherd family, a golden creeper and a peac
 
 Why did the girl go back to bed the moment she heard His name?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1246 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1195 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 27: Kūḍārai Vellum
@@ -80,8 +80,6 @@ The vow is nearly done. The girls tell Krishna of the reward they hope for, fine
 
 Who are “those who will not come”, whom Govinda still wins over?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

@@ -162,7 +162,7 @@ function copyMd(d) {
   const status = `🪔 ${d.series} · Day ${d.n}\n${d.name}\n\n${d.summary}\n\n${d.hook}\n\n${d.read}: ${d.url}`;
   const caption = `${d.read}: ${d.url}`;
   const message = `*${d.series}*\n*Day ${d.n}: ${d.name}*\n\n_${d.verse.join("_\n_")}_\n\n${d.summary}\n\n*${d.hook}*\n\n📖 ${d.read}, free:\n${d.url}\n\n📱 Or in the Vedanta Yojana app:\niPhone: ${APP_STORE_URL}\nAndroid: ${ANDROID_URL}\n\n🙏 Forward this to someone keeping the Mārgazhi vow.`;
-  const ig = `${d.series} · Day ${d.n}: ${d.name}\n\n${verse}\n\n${d.meaning}\n\n${d.summary}\n\n${d.hook}\n${d.read} in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).\n\nShare this with someone keeping the Mārgazhi vow.\n\n${HASHTAGS}`;
+  const ig = `${d.series} · Day ${d.n}: ${d.name}\n\n${verse}\n\n${d.meaning}\n\n${d.summary}\n\n${d.hook}\n${d.read} in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).\n\n${HASHTAGS}`;
   if (status.length > WA_STATUS_LIMIT) throw new Error(`Day ${d.n}: WhatsApp status is ${status.length} > ${WA_STATUS_LIMIT}`);
   if (ig.length > IG_CAPTION_LIMIT) throw new Error(`Day ${d.n}: Instagram caption is ${ig.length} > ${IG_CAPTION_LIMIT}`);
   return [

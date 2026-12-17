@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1112 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1061 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 26: Mālē Maṇivaṇṇā
@@ -80,8 +80,6 @@ Krishna asks what the girls want, and they tell Him, item by item: conches like 
 
 Krishna has only one conch. How can every girl have one?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```

@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1231 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1180 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 6: Puḷḷum Śilambina
@@ -80,8 +80,6 @@ Ten days of waking the girls begin. Birds call, the temple conch sounds, sages r
 
 Why do the sages and yogis rise so gently?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
-
-Share this with someone keeping the Mārgazhi vow.
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
 ```
