@@ -2049,6 +2049,27 @@
           "warnings": 1
         }
       }
+    },
+    {
+      "checkedAt": "2026-12-17T01:19:33.022Z",
+      "trigger": "deploy",
+      "pages": 575,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
     }
   ]
 }
