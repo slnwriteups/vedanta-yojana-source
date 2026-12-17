@@ -562,3 +562,5 @@ Mandara = మందర
 Bhaṭṭar Pirān = భట్టర్ పిరాన్
 Tamil Saṅgam = తమిళ సంగమం
 Pañchavaṭī = పంచవటి
+Pongal pānai = పొంగల్ పానై
+Kaṇuppiḍi = కణుప్పిడి

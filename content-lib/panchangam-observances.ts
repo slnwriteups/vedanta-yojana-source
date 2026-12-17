@@ -33,7 +33,7 @@
  */
 
 import type { LanguageCode } from "./schemas/language.ts";
-import { FESTIVAL_NAMES } from "./panchangam-engine.ts";
+import { FESTIVAL_NAMES, RASI_NAMES } from "./panchangam-engine.ts";
 import { localizePadukaFestival, type PadukaPanchangamDay } from "./paduka-panchangam.ts";
 
 export type ObservanceSource = "paduka" | "calculated";
@@ -55,7 +55,7 @@ export type ObservanceBasis = "published" | "ashramam-rule" | "provisional-rule"
 export interface Observance {
   /** The name shown: the Pādukā's for a published observance, else the engine's. */
   name: string;
-  /** A detail the engine adds to a published name ("06:21" after "Tula Ravi"). */
+  /** A published time window or a time supplied by the engine. */
   detail?: string;
   sources: ObservanceSource[];
   basis: ObservanceBasis;
@@ -92,15 +92,27 @@ const EQUIVALENTS: Record<string, string> = {
   "Thula Ravi": "Tula Ravi",
   "Vruschika Ravi": "Vrischika Ravi",
   "Vruschika Masa Punyakalam": "Vishnupati Punya Kalam",
+  "Vaikunta Ekadasi": "Sarva Vaikunta Ekadasi",
+  "Thondaradippodi Azhvar": "Tondaradippodi Azhvar Tirunakshatram",
+  "Periya Nambi": "Sri Periya Nambigal Tirunakshatram",
+  "Koodarai Vellum": "Koodaravalli",
+  Bhogi: "Bhogi Festival",
+  "Kanu Pandigai": "Kanu Festival",
+  "Uttarayana Punyakalam": "Uttarayana Punya Kalam",
 };
 
 /**
  * Engine names that match a published name only on the same day as a
- * given sankramanam: the engine's plain "Punyakalam" is the Tula
- * sankramanam's Visuva Punya Kalam on the day of Tula Ravi.
+ * given published observance: the engine's plain "Punyakalam" is the
+ * Tula sankramanam's Visuva Punya Kalam on the day of Tula Ravi, and the
+ * Dhanur sankramanam's Shadasiti Punya Kalam on the day of Dhanur Ravi;
+ * its "Ekadasi Vratam" is the Srivaishnava Ekadasi on the day the Pādukā
+ * prints one (19 Jan 2027, a Dvadasi at sunrise).
  */
 const SAME_DAY_EQUIVALENTS: Array<{ name: string; published: string; when: string }> = [
   { name: "Punyakalam", published: "Visuva Punya Kalam", when: "Tula Ravi" },
+  { name: "Punyakalam", published: "Shadasiti Punya Kalam", when: "Dhanur Ravi" },
+  { name: "Ekadasi Vratam", published: "Srivaishnava Ekadasi", when: "Srivaishnava Ekadasi" },
 ];
 
 /**
@@ -146,6 +158,20 @@ export const ASHRAMAM_ONLY_OBSERVANCES: ReadonlySet<string> = new Set([
   "Kadai Mugam",
   "Mudavan Muzhukku",
   "Naraka Chaturdasi Snanam",
+  "Chapa Sukla Ashtami",
+  "Chapa-Makara Sukla Saptami",
+  "Makara Sukla Ashtami",
+  "Bhrigu Revati",
+  "Margazhi Masa Pravesa Tarpanam",
+  "Tai Masa Pravesa Tarpanam",
+  "Commencement of Dhanur Masa Aradhanam",
+  "Conclusion of Dhanur Masa Aradhanam",
+  "Tiruppavai Sattrumurai",
+  "Pongal Festival",
+  "Pongal pānai",
+  "Kaṇuppiḍi",
+  "Hanumad Jayanti",
+  "Srimad Chinna Andavan Sri Paduka Sevaka Ramanuja Mahadesikan Varshika Kainkaryam",
 ]);
 
 /**
@@ -158,7 +184,8 @@ export function isClassifiedPadukaObservance(name: string): boolean {
     ASHRAMAM_ONLY_OBSERVANCES.has(name) ||
     Object.values(EQUIVALENTS).includes(name) ||
     SAME_DAY_EQUIVALENTS.some((e) => e.published === name) ||
-    FESTIVAL_NAMES.includes(name)
+    FESTIVAL_NAMES.includes(name) ||
+    RASI_NAMES.some((rasi) => name === `${rasi} Ravi`)
   );
 }
 
@@ -190,12 +217,16 @@ export function dayObservances(
   const sameClock = keepsIndianTime(timeZone);
   const shown: Observance[] = published
     .filter((name) => sameClock || ASHRAMAM_ONLY_OBSERVANCES.has(name))
-    .map((name): Observance => ({
-      name,
-      sources: ["paduka"],
-      basis: "published",
-      ...(sameClock ? {} : { referencePlace: "Srirangam" as const }),
-    }));
+    .map((name): Observance => {
+      const detail = paduka?.festivalTimes?.[name];
+      return {
+        name,
+        sources: ["paduka"],
+        basis: "published",
+        ...(detail ? { detail } : {}),
+        ...(sameClock ? {} : { referencePlace: "Srirangam" as const }),
+      };
+    });
 
   const publishedNameOf = (name: string): string => {
     const sameDay = SAME_DAY_EQUIVALENTS.find((e) => e.name === name && published.includes(e.when));
@@ -206,7 +237,7 @@ export function dayObservances(
     const match = sameClock ? shown.find((o) => o.name === publishedName) : undefined;
     if (match) {
       match.sources.push("calculated");
-      if (detail) match.detail = detail;
+      if (detail && !match.detail) match.detail = detail;
       continue;
     }
     // On a covered date, the Ashramam decides these observances' day.

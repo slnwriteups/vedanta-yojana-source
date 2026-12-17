@@ -545,7 +545,7 @@ function PadukaFallbackRows({ day }: { day: PadukaPanchangamDay }) {
     <View style={styles.contentRows}>
       {day.festival ? (
         <View style={styles.observances}>
-          <Text style={[styles.festival, { color: theme.colors.accent }]}>{localizePadukaFestival(day.festival, language)}</Text>
+          <Text style={[styles.festival, { color: theme.colors.accent }]}>{localizePadukaFestival(day.festival, language, day.festivalTimes)}</Text>
         </View>
       ) : null}
       {pakshaTithi ? (

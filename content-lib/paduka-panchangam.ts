@@ -45,6 +45,8 @@ export interface PadukaPanchangamDay {
   nakshatram: string;
   /** The day's observances, comma-separated, or "" on an ordinary day; each one is a key of OBSERVANCE_LABELS. */
   festival: string;
+  /** Published time windows in IST, keyed by observance name. */
+  festivalTimes?: Readonly<Record<string, string>>;
 }
 
 export interface PadukaTarpanam {
@@ -241,6 +243,141 @@ export const PADUKA_PANCHANGAM_ISSUES: PadukaPanchangamIssue[] = [
     ],
     tarpanams: [],
   },
+  {
+    issue: "Sri Ranganātha Pādukā (English), Volume 64 Issue 9 (2026 December)",
+    days: [
+      { date: "2026-12-16", paksha: "Shukla Paksha", tithi: "Saptami", nakshatram: "Satabhisha", festival: "Dhanur Ravi, Shadasiti Punya Kalam, Margazhi Masa Pravesa Tarpanam, Commencement of Dhanur Masa Aradhanam" },
+      { date: "2026-12-17", paksha: "Shukla Paksha", tithi: "Ashtami", nakshatram: "Purva Badra", festival: "Chapa Sukla Ashtami" },
+      { date: "2026-12-18", paksha: "Shukla Paksha", tithi: "Navami", nakshatram: "Uttara Badra", festival: "" },
+      { date: "2026-12-19", paksha: "Shukla Paksha", tithi: "Dasami", nakshatram: "Revathi", festival: "" },
+      { date: "2026-12-20", paksha: "Shukla Paksha", tithi: "Ekadasi", nakshatram: "Aswini", festival: "Sarva Vaikunta Ekadasi" },
+      { date: "2026-12-21", paksha: "Shukla Paksha", tithi: "Dvadasi", nakshatram: "Bharani", festival: "Mahapradosham" },
+      { date: "2026-12-22", paksha: "Shukla Paksha", tithi: "Trayodasi", nakshatram: "Krittika", festival: "" },
+      { date: "2026-12-23", paksha: "Shukla Paksha", tithi: "Chaturdasi", nakshatram: "Rohini", festival: "" },
+      { date: "2026-12-24", paksha: "Shukla Paksha", tithi: "Pournami", nakshatram: "Ardra", festival: "" },
+      { date: "2026-12-25", paksha: "Krishna Paksha", tithi: "Dvithiya", nakshatram: "Punarvasu", festival: "" },
+      { date: "2026-12-26", paksha: "Krishna Paksha", tithi: "Trithiya", nakshatram: "Pushyami", festival: "" },
+      { date: "2026-12-27", paksha: "Krishna Paksha", tithi: "Chaturthi", nakshatram: "Aslesha", festival: "" },
+      { date: "2026-12-28", paksha: "Krishna Paksha", tithi: "Panchami", nakshatram: "Makha", festival: "" },
+      { date: "2026-12-29", paksha: "Krishna Paksha", tithi: "Shashthi", nakshatram: "Purva Phalguni", festival: "" },
+      { date: "2026-12-30", paksha: "Krishna Paksha", tithi: "Saptami", nakshatram: "Uttara Phalguni", festival: "" },
+      { date: "2026-12-31", paksha: "Krishna Paksha", tithi: "Ashtami", nakshatram: "Hasta", festival: "" },
+      { date: "2027-01-01", paksha: "Krishna Paksha", tithi: "Navami", nakshatram: "Chitra", festival: "" },
+      { date: "2027-01-02", paksha: "Krishna Paksha", tithi: "Dasami", nakshatram: "Swathi", festival: "" },
+      { date: "2027-01-03", paksha: "Krishna Paksha", tithi: "Ekadasi", nakshatram: "Visakha", festival: "" },
+      { date: "2027-01-04", paksha: "Krishna Paksha", tithi: "Dvadasi", nakshatram: "Anuradha", festival: "" },
+      { date: "2027-01-05", paksha: "Krishna Paksha", tithi: "Trayodasi", nakshatram: "Jyeshta", festival: "Tondaradippodi Azhvar Tirunakshatram, Sri Periya Nambigal Tirunakshatram, Mahapradosham" },
+      { date: "2027-01-06", paksha: "Krishna Paksha", tithi: "Chaturdasi", nakshatram: "Moola", festival: "" },
+      { date: "2027-01-07", paksha: "Krishna Paksha", tithi: "Amavasya", nakshatram: "Moola", festival: "Sarva Amavasya, Hanumad Jayanti" },
+      { date: "2027-01-08", paksha: "Shukla Paksha", tithi: "Prathama", nakshatram: "Purva Ashadha", festival: "" },
+      { date: "2027-01-09", paksha: "Shukla Paksha", tithi: "Dvithiya", nakshatram: "Uttara Ashadha", festival: "Sravana Vratam, Chandra Darsanam" },
+      { date: "2027-01-10", paksha: "Shukla Paksha", tithi: "Dvithiya", nakshatram: "Shravana", festival: "" },
+      { date: "2027-01-11", paksha: "Shukla Paksha", tithi: "Trithiya", nakshatram: "Dhanishta", festival: "Koodaravalli" },
+      { date: "2027-01-12", paksha: "Shukla Paksha", tithi: "Chaturthi", nakshatram: "Satabhisha", festival: "" },
+      { date: "2027-01-13", paksha: "Shukla Paksha", tithi: "Panchami", nakshatram: "Purva Badra", festival: "" },
+      { date: "2027-01-14", paksha: "Shukla Paksha", tithi: "Shashthi", nakshatram: "Uttara Badra", festival: "Conclusion of Dhanur Masa Aradhanam, Tiruppavai Sattrumurai, Bhogi Festival, Srimad Chinna Andavan Sri Paduka Sevaka Ramanuja Mahadesikan Varshika Kainkaryam, Makara Ravi, Chapa-Makara Sukla Saptami" },
+      {
+        date: "2027-01-15", paksha: "Shukla Paksha", tithi: "Saptami", nakshatram: "Revathi",
+        festival: "Uttarayana Punya Kalam, Tai Masa Pravesa Tarpanam, Makara Sankranti, Pongal Festival, Makara Sukla Ashtami, Bhrigu Revati, Pongal pānai",
+        festivalTimes: { "Pongal pānai": "08:00–08:45 IST" },
+      },
+      {
+        date: "2027-01-16", paksha: "Shukla Paksha", tithi: "Ashtami", nakshatram: "Aswini",
+        festival: "Kanu Festival, Kaṇuppiḍi",
+        festivalTimes: { "Kaṇuppiḍi": "07:00–08:00 IST" },
+      },
+      { date: "2027-01-17", paksha: "Shukla Paksha", tithi: "Navami", nakshatram: "Bharani", festival: "" },
+      { date: "2027-01-18", paksha: "Shukla Paksha", tithi: "Ekadasi", nakshatram: "Krittika", festival: "" },
+      { date: "2027-01-19", paksha: "Shukla Paksha", tithi: "Dvadasi", nakshatram: "Rohini", festival: "Srivaishnava Ekadasi" },
+      { date: "2027-01-20", paksha: "Shukla Paksha", tithi: "Trayodasi", nakshatram: "Mrigasira", festival: "Mahapradosham" },
+    ],
+    tarpanams: [
+      {
+        date: "2026-12-16",
+        title: "Parābhava Mārgazhi 1, Wednesday, Mārgazhi māsa praveśam tarpaṇam, ṣaḍaśīti puṇya kalam",
+        sankalpam:
+          "Parābhava nāma samvatsare, dakṣiṇāyane, hemanta ṛtau, cāpa māse (śarad ṛtau, vṛścika māse till 25.04), śukla pakṣe, saptamyām puṇya tithau, saumya vāsara yuktāyām, pūrvaproṣṭhapada (śatabhiṣak till 10.41) nakṣatra yuktāyām, siddhi (vajra till 11.44) yoga, vaṇija karaṇa, ṣaḍaśīti puṇya kāle, cāpa saṅkramaṇa śrāddham tila tarpaṇa rūpeṇa.",
+        translations: {
+          ta: {
+            title: "பராபவ மார்கழி 1, புதன், மார்கழி மாஸ ப்ரவேசம் தர்ப்பணம், ஷடசீதி புண்ய காலம்",
+            sankalpam:
+              "பராபவ நாம ஸம்வத்ஸரே, தக்ஷிணாயநே, ஹேமந்த ருதௌ, சாப மாஸே (சரத் ருதௌ, வ்ருச்சிக மாஸே 25.04 வரை), சுக்ல பக்ஷே, ஸப்தம்யாம் புண்ய திதௌ, ஸௌம்ய வாஸர யுக்தாயாம், பூர்வப்ரோஷ்டபத (சதபிஷக் 10.41 வரை) நக்ஷத்ர யுக்தாயாம், ஸித்தி (வஜ்ர 11.44 வரை) யோக, வணிஜ கரண, ஷடசீதி புண்ய காலே, சாப ஸங்க்ரமண ச்ராத்தம் தில தர்பண ரூபேண.",
+          },
+          kn: {
+            title: "ಪರಾಭವ ಮಾರ್ಗೞಿ 1, ಬುಧವಾರ, ಮಾರ್ಗೞಿ ಮಾಸ ಪ್ರವೇಶಮ್ ತರ್ಪಣಮ್, ಷಡಶೀತಿ ಪುಣ್ಯ ಕಾಲಮ್",
+            sankalpam:
+              "ಪರಾಭವ ನಾಮ ಸಮ್ವತ್ಸರೇ, ದಕ್ಷಿಣಾಯನೇ, ಹೇಮನ್ತ ಋತೌ, ಚಾಪ ಮಾಸೇ (ಶರದ್ ಋತೌ, ವೃಶ್ಚಿಕ ಮಾಸೇ 25.04 ವರೆಗೆ), ಶುಕ್ಲ ಪಕ್ಷೇ, ಸಪ್ತಮ್ಯಾಮ್ ಪುಣ್ಯ ತಿಥೌ, ಸೌಮ್ಯ ವಾಸರ ಯುಕ್ತಾಯಾಮ್, ಪೂರ್ವಪ್ರೋಷ್ಠಪದ (ಶತಭಿಷಕ್ 10.41 ವರೆಗೆ) ನಕ್ಷತ್ರ ಯುಕ್ತಾಯಾಮ್, ಸಿದ್ಧಿ (ವಜ್ರ 11.44 ವರೆಗೆ) ಯೋಗ, ವಣಿಜ ಕರಣ, ಷಡಶೀತಿ ಪುಣ್ಯ ಕಾಲೇ, ಚಾಪ ಸಙ್ಕ್ರಮಣ ಶ್ರಾದ್ಧಮ್ ತಿಲ ತರ್ಪಣ ರೂಪೇಣ.",
+          },
+          hi: {
+            title: "पराभव मार्गऴि 1, बुधवार, मार्गऴि मास प्रवेशम् तर्पणम्, षडशीति पुण्य कालम्",
+            sankalpam:
+              "पराभव नाम सम्वत्सरे, दक्षिणायने, हेमन्त ऋतौ, चाप मासे (शरद् ऋतौ, वृश्चिक मासे 25.04 तक), शुक्ल पक्षे, सप्तम्याम् पुण्य तिथौ, सौम्य वासर युक्तायाम्, पूर्वप्रोष्ठपद (शतभिषक् 10.41 तक) नक्षत्र युक्तायाम्, सिद्धि (वज्र 11.44 तक) योग, वणिज करण, षडशीति पुण्य काले, चाप सङ्क्रमण श्राद्धम् तिल तर्पण रूपेण.",
+          },
+          te: {
+            title: "పరాభవ మార్గళి 1, బుధవారం, మార్గళి మాస ప్రవేశం తర్పణం, షడశీతి పుణ్య కాలం",
+            sankalpam:
+              "పరాభవ నామ సమ్వత్సరే, దక్షిణాయనే, హేమన్త ఋతౌ, చాప మాసే (శరద్ ఋతౌ, వృశ్చిక మాసే 25.04 వరకు), శుక్ల పక్షే, సప్తమ్యామ్ పుణ్య తిథౌ, సౌమ్య వాసర యుక్తాయామ్, పూర్వప్రోష్ఠపద (శతభిషక్ 10.41 వరకు) నక్షత్ర యుక్తాయామ్, సిద్ధి (వజ్ర 11.44 వరకు) యోగ, వణిజ కరణ, షడశీతి పుణ్య కాలే, చాప సఙ్క్రమణ శ్రాద్ధమ్ తిల తర్పణ రూపేణ.",
+          },
+        },
+      },
+      {
+        date: "2027-01-07",
+        title: "Parābhava Mārgazhi 23, Thursday, amāvāsyai",
+        sankalpam:
+          "Parābhava nāma samvatsare, dakṣiṇāyane, hemanta ṛtau, cāpa māse, kṛṣṇa pakṣe, amāvāsyāyām puṇya tithau, guru vāsara yuktāyām, pūrvāṣāḍha nakṣatra yuktāyām, dhruva yoga, catuṣpāda karaṇa, amāvāsyā puṇya kala, darśa śrāddham, tila tarpaṇa rūpeṇa.",
+        translations: {
+          ta: {
+            title: "பராபவ மார்கழி 23, வியாழன், அமாவாசை",
+            sankalpam:
+              "பராபவ நாம ஸம்வத்ஸரே, தக்ஷிணாயநே, ஹேமந்த ருதௌ, சாப மாஸே, க்ருஷ்ண பக்ஷே, அமாவாஸ்யாயாம் புண்ய திதௌ, குரு வாஸர யுக்தாயாம், பூர்வாஷாட நக்ஷத்ர யுக்தாயாம், த்ருவ யோக, சதுஷ்பாத கரண, அமாவாஸ்யா புண்ய கல, தர்ச ச்ராத்தம், தில தர்பண ரூபேண.",
+          },
+          kn: {
+            title: "ಪರಾಭವ ಮಾರ್ಗೞಿ 23, ಗುರುವಾರ, ಅಮಾವಾಸ್ಯೆ",
+            sankalpam:
+              "ಪರಾಭವ ನಾಮ ಸಮ್ವತ್ಸರೇ, ದಕ್ಷಿಣಾಯನೇ, ಹೇಮನ್ತ ಋತೌ, ಚಾಪ ಮಾಸೇ, ಕೃಷ್ಣ ಪಕ್ಷೇ, ಅಮಾವಾಸ್ಯಾಯಾಮ್ ಪುಣ್ಯ ತಿಥೌ, ಗುರು ವಾಸರ ಯುಕ್ತಾಯಾಮ್, ಪೂರ್ವಾಷಾಢ ನಕ್ಷತ್ರ ಯುಕ್ತಾಯಾಮ್, ಧ್ರುವ ಯೋಗ, ಚತುಷ್ಪಾದ ಕರಣ, ಅಮಾವಾಸ್ಯಾ ಪುಣ್ಯ ಕಲ, ದರ್ಶ ಶ್ರಾದ್ಧಮ್, ತಿಲ ತರ್ಪಣ ರೂಪೇಣ.",
+          },
+          hi: {
+            title: "पराभव मार्गऴि 23, गुरुवार, अमावस्या",
+            sankalpam:
+              "पराभव नाम सम्वत्सरे, दक्षिणायने, हेमन्त ऋतौ, चाप मासे, कृष्ण पक्षे, अमावास्यायाम् पुण्य तिथौ, गुरु वासर युक्तायाम्, पूर्वाषाढ नक्षत्र युक्तायाम्, ध्रुव योग, चतुष्पाद करण, अमावास्या पुण्य कल, दर्श श्राद्धम्, तिल तर्पण रूपेण.",
+          },
+          te: {
+            title: "పరాభవ మార్గళి 23, గురువారం, అమావాస్య",
+            sankalpam:
+              "పరాభవ నామ సమ్వత్సరే, దక్షిణాయనే, హేమన్త ఋతౌ, చాప మాసే, కృష్ణ పక్షే, అమావాస్యాయామ్ పుణ్య తిథౌ, గురు వాసర యుక్తాయామ్, పూర్వాషాఢ నక్షత్ర యుక్తాయామ్, ధ్రువ యోగ, చతుష్పాద కరణ, అమావాస్యా పుణ్య కల, దర్శ శ్రాద్ధమ్, తిల తర్పణ రూపేణ.",
+          },
+        },
+      },
+      {
+        date: "2027-01-15",
+        title: "Parābhava Tai 1, Friday, Tai māsa praveśam, Uttarāyaṇa puṇya kālam",
+        sankalpam:
+          "Parābhava nāma samvatsare, uttarāyaṇe, hemanta ṛtau, makara māse, śukla pakṣe, saptamyām (aṣṭamyām after 7:47) puṇya tithau, bhṛgu vāsara yuktāyām, revatī nakṣatra yuktāyām, śiva yoga, vaṇija (bhadra after 7:47) karaṇa, uttarāyaṇa puṇya kāle, makara saṅkramaṇa śrāddham, tila tarpaṇa rūpeṇa.",
+        translations: {
+          ta: {
+            title: "பராபவ தை 1, வெள்ளி, தை மாஸ ப்ரவேசம், உத்தராயண புண்ய காலம்",
+            sankalpam:
+              "பராபவ நாம ஸம்வத்ஸரே, உத்தராயணே, ஹேமந்த ருதௌ, மகர மாஸே, சுக்ல பக்ஷே, ஸப்தம்யாம் (அஷ்டம்யாம் 7:47க்குப் பிறகு) புண்ய திதௌ, ப்ருகு வாஸர யுக்தாயாம், ரேவதீ நக்ஷத்ர யுக்தாயாம், சிவ யோக, வணிஜ (பத்ர 7:47க்குப் பிறகு) கரண, உத்தராயண புண்ய காலே, மகர ஸங்க்ரமண ச்ராத்தம், தில தர்பண ரூபேண.",
+          },
+          kn: {
+            title: "ಪರಾಭವ ತೈ 1, ಶುಕ್ರವಾರ, ತೈ ಮಾಸ ಪ್ರವೇಶಮ್, ಉತ್ತರಾಯಣ ಪುಣ್ಯ ಕಾಲಮ್",
+            sankalpam:
+              "ಪರಾಭವ ನಾಮ ಸಮ್ವತ್ಸರೇ, ಉತ್ತರಾಯಣೇ, ಹೇಮನ್ತ ಋತೌ, ಮಕರ ಮಾಸೇ, ಶುಕ್ಲ ಪಕ್ಷೇ, ಸಪ್ತಮ್ಯಾಮ್ (ಅಷ್ಟಮ್ಯಾಮ್ 7:47ರ ನಂತರ) ಪುಣ್ಯ ತಿಥೌ, ಭೃಗು ವಾಸರ ಯುಕ್ತಾಯಾಮ್, ರೇವತೀ ನಕ್ಷತ್ರ ಯುಕ್ತಾಯಾಮ್, ಶಿವ ಯೋಗ, ವಣಿಜ (ಭದ್ರ 7:47ರ ನಂತರ) ಕರಣ, ಉತ್ತರಾಯಣ ಪುಣ್ಯ ಕಾಲೇ, ಮಕರ ಸಙ್ಕ್ರಮಣ ಶ್ರಾದ್ಧಮ್, ತಿಲ ತರ್ಪಣ ರೂಪೇಣ.",
+          },
+          hi: {
+            title: "पराभव तै 1, शुक्रवार, तै मास प्रवेशम्, उत्तरायण पुण्य कालम्",
+            sankalpam:
+              "पराभव नाम सम्वत्सरे, उत्तरायणे, हेमन्त ऋतौ, मकर मासे, शुक्ल पक्षे, सप्तम्याम् (अष्टम्याम् 7:47 के बाद) पुण्य तिथौ, भृगु वासर युक्तायाम्, रेवती नक्षत्र युक्तायाम्, शिव योग, वणिज (भद्र 7:47 के बाद) करण, उत्तरायण पुण्य काले, मकर सङ्क्रमण श्राद्धम्, तिल तर्पण रूपेण.",
+          },
+          te: {
+            title: "పరాభవ తై 1, శుక్రవారం, తై మాస ప్రవేశం, ఉత్తరాయణ పుణ్య కాలం",
+            sankalpam:
+              "పరాభవ నామ సమ్వత్సరే, ఉత్తరాయణే, హేమన్త ఋతౌ, మకర మాసే, శుక్ల పక్షే, సప్తమ్యామ్ (అష్టమ్యామ్ 7:47 తర్వాత) పుణ్య తిథౌ, భృగు వాసర యుక్తాయామ్, రేవతీ నక్షత్ర యుక్తాయామ్, శివ యోగ, వణిజ (భద్ర 7:47 తర్వాత) కరణ, ఉత్తరాయణ పుణ్య కాలే, మకర సఙ్క్రమణ శ్రాద్ధమ్, తిల తర్పణ రూపేణ.",
+          },
+        },
+      },
+    ],
+  },
 ];
 
 /** Every observance name used in `festival`, in each non-English language's script. */
@@ -345,6 +482,37 @@ const OBSERVANCE_LABELS: Record<string, Record<LanguageCode, string>> = {
   "Kaisika Ekadasi": { ta: "கைசிக ஏகாதசி", kn: "ಕೈಶಿಕ ಏಕಾದಶಿ", hi: "कैशिक एकादशी", te: "కైశిక ఏకాదశి" },
   "Vaikhanasa - Sri Pancharatra Deepam": { ta: "வைகானஸ - ஸ்ரீ பாஞ்சராத்ர தீபம்", kn: "ವೈಖಾನಸ - ಶ್ರೀ ಪಾಂಚರಾತ್ರ ದೀಪಮ್", hi: "वैखानस - श्री पाञ्चरात्र दीपम्", te: "వైఖానస - శ్రీ పాంచరాత్ర దీపం" },
   "Tirumangai Azhvar Tirunakshatram": { ta: "திருமங்கையாழ்வார் திருநக்ஷத்திரம்", kn: "ತಿರುಮಂಗೈಯಾಳ್ವಾರ್ ತಿರುನಕ್ಷತ್ರಮ್", hi: "तिरुमङ्गैयाऴ्वार् तिरुनक्षत्रम्", te: "తిరుమంగైయాళ్వార్ తిరునక్షత్రం" },
+  "Dhanur Ravi": { ta: "தனுர் ரவி", kn: "ಧನುರ್ ರವಿ", hi: "धनुर् रवि", te: "ధనుర్ రవి" },
+  "Shadasiti Punya Kalam": { ta: "ஷடசீதி புண்ய காலம்", kn: "ಷಡಶೀತಿ ಪುಣ್ಯ ಕಾಲಮ್", hi: "षडशीति पुण्य कालम्", te: "షడశీతి పుణ్య కాలం" },
+  "Margazhi Masa Pravesa Tarpanam": { ta: "மார்கழி மாஸ ப்ரவேச தர்ப்பணம்", kn: "ಮಾರ್ಗೞಿ ಮಾಸ ಪ್ರವೇಶ ತರ್ಪಣಮ್", hi: "मार्गऴि मास प्रवेश तर्पणम्", te: "మార్గళి మాస ప్రవేశ తర్పణం" },
+  "Commencement of Dhanur Masa Aradhanam": { ta: "தனுர் மாஸ ஆராதனம் ஆரம்பம்", kn: "ಧನುರ್ ಮಾಸ ಆರಾಧನ ಆರಂಭ", hi: "धनुर् मास आराधन आरम्भ", te: "ధనుర్ మాస ఆరాధన ఆరంభం" },
+  "Conclusion of Dhanur Masa Aradhanam": { ta: "தனுர் மாஸ ஆராதனம் ஸமாப்தி", kn: "ಧನುರ್ ಮಾಸ ಆರಾಧನ ಸಮಾಪ್ತಿ", hi: "धनुर् मास आराधन समाप्ति", te: "ధనుర్ మాస ఆరాధన సమాప్తి" },
+  "Chapa Sukla Ashtami": { ta: "சாப சுக்ல அஷ்டமி", kn: "ಚಾಪ ಶುಕ್ಲ ಅಷ್ಟಮಿ", hi: "चाप शुक्ल अष्टमी", te: "చాప శుక్ల అష్టమి" },
+  "Sarva Vaikunta Ekadasi": { ta: "ஸர்வ வைகுண்ட ஏகாதசி", kn: "ಸರ್ವ ವೈಕುಂಠ ಏಕಾದಶಿ", hi: "सर्व वैकुण्ठ एकादशी", te: "సర్వ వైకుంఠ ఏకాదశి" },
+  "Tondaradippodi Azhvar Tirunakshatram": { ta: "தொண்டரடிப்பொடி ஆழ்வார் திருநக்ஷத்திரம்", kn: "ತೊಂಡರಡಿಪ್ಪೊಡಿ ಆಳ್ವಾರ್ ತಿರುನಕ್ಷತ್ರಮ್", hi: "तोण्डरडिप्पोडि आळ्वार् तिरुनक्षत्रम्", te: "తొండరడిప్పొడి ఆళ్వార్ తిరునక్షత్రం" },
+  "Sri Periya Nambigal Tirunakshatram": { ta: "ஸ்ரீ பெரிய நம்பிகள் திருநக்ஷத்திரம்", kn: "ಶ್ರೀ ಪೆರಿಯ ನಂಬಿಗಳ್ ತಿರುನಕ್ಷತ್ರಮ್", hi: "श्री पेरिय नम्बिगळ् तिरुनक्षत्रम्", te: "శ్రీ పెరియ నంబిగళ్ తిరునక్షత్రం" },
+  "Hanumad Jayanti": { ta: "ஹனுமத் ஜயந்தி", kn: "ಹನುಮದ್ ಜಯಂತಿ", hi: "हनुमद् जयन्ती", te: "హనుమద్ జయంతి" },
+  Koodaravalli: { ta: "கூடாரவல்லி", kn: "ಕೂಡಾರವಲ್ಲಿ", hi: "कूडारवल्लि", te: "కూడారవల్లి" },
+  "Tiruppavai Sattrumurai": { ta: "திருப்பாவை சாற்றுமுறை", kn: "ತಿರುಪ್ಪಾವೈ ಸಾಟ್ರುಮುರೈ", hi: "तिरुप्पावै साट्रुमुरै", te: "తిరుప్పావై సాట్రుమురై" },
+  "Bhogi Festival": { ta: "போகிப் பண்டிகை", kn: "ಭೋಗಿ ಹಬ್ಬ", hi: "भोगी पर्व", te: "భోగి పండుగ" },
+  "Srimad Chinna Andavan Sri Paduka Sevaka Ramanuja Mahadesikan Varshika Kainkaryam": {
+    ta: "ஸ்ரீமத் சின்ன ஆண்டவன் ஸ்ரீ பாதுகா ஸேவக ராமானுஜ மஹாதேசிகன் வார்ஷிக கைங்கர்யம்",
+    kn: "ಶ್ರೀಮದ್ ಚಿನ್ನ ಆಂಡವನ್ ಶ್ರೀ ಪಾದುಕಾ ಸೇವಕ ರಾಮಾನುಜ ಮಹಾದೇಶಿಕನ್ ವಾರ್ಷಿಕ ಕೈಂಕರ್ಯಮ್",
+    hi: "श्रीमद् चिन्न आण्डवन् श्री पादुका सेवक रामानुज महादेशिकन् वार्षिक कैङ्कर्यम्",
+    te: "శ్రీమద్ చిన్న ఆండవన్ శ్రీ పాదుకా సేవక రామానుజ మహాదేశికన్ వార్షిక కైంకర్యం",
+  },
+  "Makara Ravi": { ta: "மகர ரவி", kn: "ಮಕರ ರವಿ", hi: "मकर रवि", te: "మకర రవి" },
+  "Chapa-Makara Sukla Saptami": { ta: "சாப-மகர சுக்ல ஸப்தமி", kn: "ಚಾಪ-ಮಕರ ಶುಕ್ಲ ಸಪ್ತಮಿ", hi: "चाप-मकर शुक्ल सप्तमी", te: "చాప-మకర శుక్ల సప్తమి" },
+  "Uttarayana Punya Kalam": { ta: "உத்தராயண புண்ய காலம்", kn: "ಉತ್ತರಾಯಣ ಪುಣ್ಯ ಕಾಲಮ್", hi: "उत्तरायण पुण्य कालम्", te: "ఉత్తరాయణ పుణ్య కాలం" },
+  "Tai Masa Pravesa Tarpanam": { ta: "தை மாஸ ப்ரவேச தர்ப்பணம்", kn: "ತೈ ಮಾಸ ಪ್ರವೇಶ ತರ್ಪಣಮ್", hi: "तै मास प्रवेश तर्पणम्", te: "తై మాస ప్రవేశ తర్పణం" },
+  "Makara Sankranti": { ta: "மகர ஸங்க்ராந்தி", kn: "ಮಕರ ಸಂಕ್ರಾಂತಿ", hi: "मकर संक्रान्ति", te: "మకర సంక్రాంతి" },
+  "Pongal Festival": { ta: "பொங்கல் பண்டிகை", kn: "ಪೊಂಗಲ್ ಹಬ್ಬ", hi: "पोंगल पर्व", te: "పొంగల్ పండుగ" },
+  "Pongal pānai": { ta: "பொங்கல் பானை", kn: "ಪೊಂಗಲ್ ಪಾನೈ", hi: "पोंगल पानै", te: "పొంగల్ పానై" },
+  "Makara Sukla Ashtami": { ta: "மகர சுக்ல அஷ்டமி", kn: "ಮಕರ ಶುಕ್ಲ ಅಷ್ಟಮಿ", hi: "मकर शुक्ल अष्टमी", te: "మకర శుక్ల అష్టమి" },
+  "Bhrigu Revati": { ta: "ப்ருகு ரேவதி", kn: "ಭೃಗು ರೇವತಿ", hi: "भृगु रेवती", te: "భృగు రేవతి" },
+  "Kanu Festival": { ta: "கனுப் பண்டிகை", kn: "ಕನು ಹಬ್ಬ", hi: "कनु पर्व", te: "కను పండుగ" },
+  "Kaṇuppiḍi": { ta: "கணுப்பிடி", kn: "ಕಣುಪ್ಪಿಡಿ", hi: "कणुप्पिडि", te: "కణుప్పిడి" },
+  "Srivaishnava Ekadasi": { ta: "ஸ்ரீவைஷ்ணவ ஏகாதசி", kn: "ಶ್ರೀವೈಷ್ಣವ ಏಕಾದಶಿ", hi: "श्रीवैष्णव एकादशी", te: "శ్రీవైష్ణవ ఏకాదశి" },
 };
 
 /** Whether `name` has an entry in OBSERVANCE_LABELS -- lets tests enforce that every observance translates. */
@@ -352,12 +520,19 @@ export function isKnownPadukaObservance(name: string): boolean {
   return name in OBSERVANCE_LABELS;
 }
 
-/** A day's `festival` in `language`; English (null) is returned as stored, and an unmapped name degrades to English, never blank. */
-export function localizePadukaFestival(festival: string, language: LanguageCode | null): string {
-  if (!language || !festival) return festival;
+/** Localized observance names with any published time windows supplied by the caller. */
+export function localizePadukaFestival(
+  festival: string,
+  language: LanguageCode | null,
+  festivalTimes?: PadukaPanchangamDay["festivalTimes"]
+): string {
   return festival
     .split(", ")
-    .map((name) => OBSERVANCE_LABELS[name]?.[language] ?? name)
+    .map((name) => {
+      const label = (language && OBSERVANCE_LABELS[name]?.[language]) || name;
+      const time = festivalTimes?.[name];
+      return time ? `${label} ${time}` : label;
+    })
     .join(", ");
 }
 

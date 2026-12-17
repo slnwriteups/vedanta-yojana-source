@@ -668,3 +668,5 @@ Mandara = மந்தர
 Bhaṭṭar Pirān = பட்டர்பிரான்
 Tamil Saṅgam = தமிழ்ச் சங்க
 Pañchavaṭī = பஞ்சவடி
+Pongal pānai = பொங்கல் பானை
+Kaṇuppiḍi = கணுப்பிடி
