@@ -45,6 +45,8 @@ export interface PadukaPanchangamDay {
   nakshatram: string;
   /** The day's observances, comma-separated, or "" on an ordinary day; each one is a key of OBSERVANCE_LABELS. */
   festival: string;
+  /** Published time windows in IST, keyed by observance name. */
+  festivalTimes?: Readonly<Record<string, string>>;
 }
 
 export interface PadukaTarpanam {
@@ -274,8 +276,16 @@ export const PADUKA_PANCHANGAM_ISSUES: PadukaPanchangamIssue[] = [
       { date: "2027-01-12", paksha: "Shukla Paksha", tithi: "Chaturthi", nakshatram: "Satabhisha", festival: "" },
       { date: "2027-01-13", paksha: "Shukla Paksha", tithi: "Panchami", nakshatram: "Purva Badra", festival: "" },
       { date: "2027-01-14", paksha: "Shukla Paksha", tithi: "Shashthi", nakshatram: "Uttara Badra", festival: "Conclusion of Dhanur Masa Aradhanam, Tiruppavai Sattrumurai, Bhogi Festival, Srimad Chinna Andavan Sri Paduka Sevaka Ramanuja Mahadesikan Varshika Kainkaryam, Makara Ravi, Chapa-Makara Sukla Saptami" },
-      { date: "2027-01-15", paksha: "Shukla Paksha", tithi: "Saptami", nakshatram: "Revathi", festival: "Uttarayana Punya Kalam, Tai Masa Pravesa Tarpanam, Makara Sankranti, Pongal Festival, Makara Sukla Ashtami, Bhrigu Revati" },
-      { date: "2027-01-16", paksha: "Shukla Paksha", tithi: "Ashtami", nakshatram: "Aswini", festival: "Kanu Festival" },
+      {
+        date: "2027-01-15", paksha: "Shukla Paksha", tithi: "Saptami", nakshatram: "Revathi",
+        festival: "Uttarayana Punya Kalam, Tai Masa Pravesa Tarpanam, Makara Sankranti, Pongal Festival, Makara Sukla Ashtami, Bhrigu Revati, Pongal pānai",
+        festivalTimes: { "Pongal pānai": "08:00–08:45 IST" },
+      },
+      {
+        date: "2027-01-16", paksha: "Shukla Paksha", tithi: "Ashtami", nakshatram: "Aswini",
+        festival: "Kanu Festival, Kaṇuppiḍi",
+        festivalTimes: { "Kaṇuppiḍi": "07:00–08:00 IST" },
+      },
       { date: "2027-01-17", paksha: "Shukla Paksha", tithi: "Navami", nakshatram: "Bharani", festival: "" },
       { date: "2027-01-18", paksha: "Shukla Paksha", tithi: "Ekadasi", nakshatram: "Krittika", festival: "" },
       { date: "2027-01-19", paksha: "Shukla Paksha", tithi: "Dvadasi", nakshatram: "Rohini", festival: "Srivaishnava Ekadasi" },
@@ -497,9 +507,11 @@ const OBSERVANCE_LABELS: Record<string, Record<LanguageCode, string>> = {
   "Tai Masa Pravesa Tarpanam": { ta: "தை மாஸ ப்ரவேச தர்ப்பணம்", kn: "ತೈ ಮಾಸ ಪ್ರವೇಶ ತರ್ಪಣಮ್", hi: "तै मास प्रवेश तर्पणम्", te: "తై మాస ప్రవేశ తర్పణం" },
   "Makara Sankranti": { ta: "மகர ஸங்க்ராந்தி", kn: "ಮಕರ ಸಂಕ್ರಾಂತಿ", hi: "मकर संक्रान्ति", te: "మకర సంక్రాంతి" },
   "Pongal Festival": { ta: "பொங்கல் பண்டிகை", kn: "ಪೊಂಗಲ್ ಹಬ್ಬ", hi: "पोंगल पर्व", te: "పొంగల్ పండుగ" },
+  "Pongal pānai": { ta: "பொங்கல் பானை", kn: "ಪೊಂಗಲ್ ಪಾನೈ", hi: "पोंगल पानै", te: "పొంగల్ పానై" },
   "Makara Sukla Ashtami": { ta: "மகர சுக்ல அஷ்டமி", kn: "ಮಕರ ಶುಕ್ಲ ಅಷ್ಟಮಿ", hi: "मकर शुक्ल अष्टमी", te: "మకర శుక్ల అష్టమి" },
   "Bhrigu Revati": { ta: "ப்ருகு ரேவதி", kn: "ಭೃಗು ರೇವತಿ", hi: "भृगु रेवती", te: "భృగు రేవతి" },
   "Kanu Festival": { ta: "கனுப் பண்டிகை", kn: "ಕನು ಹಬ್ಬ", hi: "कनु पर्व", te: "కను పండుగ" },
+  "Kaṇuppiḍi": { ta: "கணுப்பிடி", kn: "ಕಣುಪ್ಪಿಡಿ", hi: "कणुप्पिडि", te: "కణుప్పిడి" },
   "Srivaishnava Ekadasi": { ta: "ஸ்ரீவைஷ்ணவ ஏகாதசி", kn: "ಶ್ರೀವೈಷ್ಣವ ಏಕಾದಶಿ", hi: "श्रीवैष्णव एकादशी", te: "శ్రీవైష్ణవ ఏకాదశి" },
 };
 
@@ -508,12 +520,19 @@ export function isKnownPadukaObservance(name: string): boolean {
   return name in OBSERVANCE_LABELS;
 }
 
-/** A day's `festival` in `language`; English (null) is returned as stored, and an unmapped name degrades to English, never blank. */
-export function localizePadukaFestival(festival: string, language: LanguageCode | null): string {
-  if (!language || !festival) return festival;
+/** Localized observance names with any published time windows supplied by the caller. */
+export function localizePadukaFestival(
+  festival: string,
+  language: LanguageCode | null,
+  festivalTimes?: PadukaPanchangamDay["festivalTimes"]
+): string {
   return festival
     .split(", ")
-    .map((name) => OBSERVANCE_LABELS[name]?.[language] ?? name)
+    .map((name) => {
+      const label = (language && OBSERVANCE_LABELS[name]?.[language]) || name;
+      const time = festivalTimes?.[name];
+      return time ? `${label} ${time}` : label;
+    })
     .join(", ");
 }
 

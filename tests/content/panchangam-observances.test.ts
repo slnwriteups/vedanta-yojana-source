@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { computePanchangam, dayNumberOf, type PanchangamPlace } from "../../content-lib/panchangam-engine.ts";
-import { PADUKA_PANCHANGAM_ISSUES, padukaPanchangamFor } from "../../content-lib/paduka-panchangam.ts";
+import { PADUKA_PANCHANGAM_ISSUES, localizePadukaFestival, padukaPanchangamFor } from "../../content-lib/paduka-panchangam.ts";
 import {
   dayObservances,
   isClassifiedPadukaObservance,
@@ -124,6 +124,23 @@ test("the observance line is the names alone, with no source marker", () => {
   assert.equal(observanceLine([{ ...p("Mahavyatipatam"), referencePlace: "Srirangam" }], null), "Mahavyatipatam");
   // Published names are localized; the engine's stay in English.
   assert.equal(observanceLine([p("Chandra Darsanam"), c("Rohini")], "ta"), "சந்த்ர தர்சனம், Rohini");
+});
+
+test("Pādukā ritual windows render with their labels and IST in both calendar paths", () => {
+  const rituals = [
+    { date: 15, english: "Pongal pānai", tamil: "பொங்கல் பானை", time: "08:00–08:45 IST" },
+    { date: 16, english: "Kaṇuppiḍi", tamil: "கணுப்பிடி", time: "07:00–08:00 IST" },
+  ];
+  for (const { date, english, tamil, time } of rituals) {
+    const day = padukaPanchangamFor(new Date(2027, 0, date))?.day;
+    assert.ok(day);
+    assert.ok(shown(SRIRANGAM, day.date).includes(`${english} ${time} [P]`));
+    assert.ok(shown(NEW_YORK, day.date).includes(`${english} ${time} [P]`));
+    const fallback = localizePadukaFestival(day.festival, "ta", day.festivalTimes);
+    const merged = observanceLine(dayObservances("", day, SRIRANGAM.timeZone), "ta");
+    assert.ok(fallback.includes(`${tamil} ${time}`));
+    assert.equal(fallback, merged);
+  }
 });
 
 test("each observance says why it falls on its day, and whose date it is", () => {

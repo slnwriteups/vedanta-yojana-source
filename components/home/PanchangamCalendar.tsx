@@ -485,7 +485,7 @@ function PadukaFallbackRows({ day }: { day: PadukaPanchangamDay }) {
     <div className="space-y-2 pt-1">
       {day.festival ? (
         <div>
-          <p className="text-sm font-bold text-[var(--accent)]">{localizePadukaFestival(day.festival, language)}</p>
+          <p className="text-sm font-bold text-[var(--accent)]">{localizePadukaFestival(day.festival, language, day.festivalTimes)}</p>
         </div>
       ) : null}
       {pakshaTithi ? <Row label={t("homeCalendarTithiLabel")} value={pakshaTithi} /> : null}

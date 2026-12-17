@@ -683,3 +683,5 @@ Mandara = मंदर
 Bhaṭṭar Pirān = भट्टर् पिरान्
 Tamil Saṅgam = तमिऴ् संगम
 Pañchavaṭī = पंचवटी
+Pongal pānai = पोंगल पानै
+Kaṇuppiḍi = कणुप्पिडि

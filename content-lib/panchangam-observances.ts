@@ -55,7 +55,7 @@ export type ObservanceBasis = "published" | "ashramam-rule" | "provisional-rule"
 export interface Observance {
   /** The name shown: the Pādukā's for a published observance, else the engine's. */
   name: string;
-  /** A detail the engine adds to a published name ("06:21" after "Tula Ravi"). */
+  /** A published time window or a time supplied by the engine. */
   detail?: string;
   sources: ObservanceSource[];
   basis: ObservanceBasis;
@@ -168,6 +168,8 @@ export const ASHRAMAM_ONLY_OBSERVANCES: ReadonlySet<string> = new Set([
   "Conclusion of Dhanur Masa Aradhanam",
   "Tiruppavai Sattrumurai",
   "Pongal Festival",
+  "Pongal pānai",
+  "Kaṇuppiḍi",
   "Hanumad Jayanti",
   "Srimad Chinna Andavan Sri Paduka Sevaka Ramanuja Mahadesikan Varshika Kainkaryam",
 ]);
@@ -215,12 +217,16 @@ export function dayObservances(
   const sameClock = keepsIndianTime(timeZone);
   const shown: Observance[] = published
     .filter((name) => sameClock || ASHRAMAM_ONLY_OBSERVANCES.has(name))
-    .map((name): Observance => ({
-      name,
-      sources: ["paduka"],
-      basis: "published",
-      ...(sameClock ? {} : { referencePlace: "Srirangam" as const }),
-    }));
+    .map((name): Observance => {
+      const detail = paduka?.festivalTimes?.[name];
+      return {
+        name,
+        sources: ["paduka"],
+        basis: "published",
+        ...(detail ? { detail } : {}),
+        ...(sameClock ? {} : { referencePlace: "Srirangam" as const }),
+      };
+    });
 
   const publishedNameOf = (name: string): string => {
     const sameDay = SAME_DAY_EQUIVALENTS.find((e) => e.name === name && published.includes(e.when));
@@ -231,7 +237,7 @@ export function dayObservances(
     const match = sameClock ? shown.find((o) => o.name === publishedName) : undefined;
     if (match) {
       match.sources.push("calculated");
-      if (detail) match.detail = detail;
+      if (detail && !match.detail) match.detail = detail;
       continue;
     }
     // On a covered date, the Ashramam decides these observances' day.

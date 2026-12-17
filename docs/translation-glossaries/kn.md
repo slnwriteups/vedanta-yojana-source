@@ -633,3 +633,5 @@ Mandara = ಮಂದರ
 Bhaṭṭar Pirān = ಭಟ್ಟರ್ ಪಿರಾನ್
 Tamil Saṅgam = ತಮಿಳು ಸಂಗಮ
 Pañchavaṭī = ಪಂಚವಟಿ
+Pongal pānai = ಪೊಂಗಲ್ ಪಾನೈ
+Kaṇuppiḍi = ಕಣುಪ್ಪಿಡಿ
