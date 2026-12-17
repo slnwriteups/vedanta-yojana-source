@@ -33,7 +33,7 @@
  */
 
 import type { LanguageCode } from "./schemas/language.ts";
-import { FESTIVAL_NAMES } from "./panchangam-engine.ts";
+import { FESTIVAL_NAMES, RASI_NAMES } from "./panchangam-engine.ts";
 import { localizePadukaFestival, type PadukaPanchangamDay } from "./paduka-panchangam.ts";
 
 export type ObservanceSource = "paduka" | "calculated";
@@ -92,15 +92,27 @@ const EQUIVALENTS: Record<string, string> = {
   "Thula Ravi": "Tula Ravi",
   "Vruschika Ravi": "Vrischika Ravi",
   "Vruschika Masa Punyakalam": "Vishnupati Punya Kalam",
+  "Vaikunta Ekadasi": "Sarva Vaikunta Ekadasi",
+  "Thondaradippodi Azhvar": "Tondaradippodi Azhvar Tirunakshatram",
+  "Periya Nambi": "Sri Periya Nambigal Tirunakshatram",
+  "Koodarai Vellum": "Koodaravalli",
+  Bhogi: "Bhogi Festival",
+  "Kanu Pandigai": "Kanu Festival",
+  "Uttarayana Punyakalam": "Uttarayana Punya Kalam",
 };
 
 /**
  * Engine names that match a published name only on the same day as a
- * given sankramanam: the engine's plain "Punyakalam" is the Tula
- * sankramanam's Visuva Punya Kalam on the day of Tula Ravi.
+ * given published observance: the engine's plain "Punyakalam" is the
+ * Tula sankramanam's Visuva Punya Kalam on the day of Tula Ravi, and the
+ * Dhanur sankramanam's Shadasiti Punya Kalam on the day of Dhanur Ravi;
+ * its "Ekadasi Vratam" is the Srivaishnava Ekadasi on the day the Pādukā
+ * prints one (19 Jan 2027, a Dvadasi at sunrise).
  */
 const SAME_DAY_EQUIVALENTS: Array<{ name: string; published: string; when: string }> = [
   { name: "Punyakalam", published: "Visuva Punya Kalam", when: "Tula Ravi" },
+  { name: "Punyakalam", published: "Shadasiti Punya Kalam", when: "Dhanur Ravi" },
+  { name: "Ekadasi Vratam", published: "Srivaishnava Ekadasi", when: "Srivaishnava Ekadasi" },
 ];
 
 /**
@@ -146,6 +158,18 @@ export const ASHRAMAM_ONLY_OBSERVANCES: ReadonlySet<string> = new Set([
   "Kadai Mugam",
   "Mudavan Muzhukku",
   "Naraka Chaturdasi Snanam",
+  "Chapa Sukla Ashtami",
+  "Chapa-Makara Sukla Saptami",
+  "Makara Sukla Ashtami",
+  "Bhrigu Revati",
+  "Margazhi Masa Pravesa Tarpanam",
+  "Tai Masa Pravesa Tarpanam",
+  "Commencement of Dhanur Masa Aradhanam",
+  "Conclusion of Dhanur Masa Aradhanam",
+  "Tiruppavai Sattrumurai",
+  "Pongal Festival",
+  "Hanumad Jayanti",
+  "Srimad Chinna Andavan Sri Paduka Sevaka Ramanuja Mahadesikan Varshika Kainkaryam",
 ]);
 
 /**
@@ -158,7 +182,8 @@ export function isClassifiedPadukaObservance(name: string): boolean {
     ASHRAMAM_ONLY_OBSERVANCES.has(name) ||
     Object.values(EQUIVALENTS).includes(name) ||
     SAME_DAY_EQUIVALENTS.some((e) => e.published === name) ||
-    FESTIVAL_NAMES.includes(name)
+    FESTIVAL_NAMES.includes(name) ||
+    RASI_NAMES.some((rasi) => name === `${rasi} Ravi`)
   );
 }
 
