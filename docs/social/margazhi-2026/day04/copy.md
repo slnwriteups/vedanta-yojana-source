@@ -1,4 +1,4 @@
-# Tiruppāvai Day 4 social kit
+# Tiruppāvai Day 4 social kit (English)
 
 Post opens 2026-12-19T06:30:00+05:30 (06:30 IST). Post the kit after that, so the link works.
 

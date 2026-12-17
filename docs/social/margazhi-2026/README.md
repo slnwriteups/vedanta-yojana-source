@@ -1,4 +1,4 @@
-# Mārgazhi 2026 daily social kit (English)
+# Mārgazhi 2026 daily social kit (English and Kannada)
 
 One folder per day (`day02/` … `day30/`), made by:
 
@@ -10,20 +10,24 @@ Each folder holds:
 
 | File | Use |
 |---|---|
-| `image.png` | One 1080×1350 (4:5) image for WhatsApp Status, WhatsApp messages, the Instagram feed and the Instagram story |
-| `copy.md` | WhatsApp status caption and text status, forwardable WhatsApp message, Instagram caption, story link |
+| `image.png` / `image-kn.png` | One 1080×1350 (4:5) image per language for WhatsApp Status, WhatsApp messages, the Instagram feed and the Instagram story |
+| `copy.md` / `copy-kn.md` | WhatsApp status caption and text status, forwardable WhatsApp message, Instagram caption, story link |
 
 The image carries the full Pāsuram, then a short commentary box: the day's
 summary and a gold hook line, a question the post answers, to send readers to
-the full post in the app or on the website. Day 30 says "Read the final post".
+the full post in the app or on the website. Day 30 says "Read the final post"
+("ಕೊನೆಯ ಬರಹವನ್ನು" in Kannada).
 
 ## Where the words come from
 
-- Pāsuram and its meaning: the published post.
-- Summary: the day's owner-approved What's New entry.
+- Pāsuram and its meaning: the published post; for Kannada, its published
+  Kannada translation (the Pāsuram in Kannada script).
+- Summary: the day's owner-approved What's New entry, in English or Kannada.
 - Hook line: `hooks.json`, one per day, drawn from a point the post itself
   explains; approved by the owner on 17 December 2026. Edit a hook there and
-  rerun the script for that day.
+  rerun the script for that day. Kannada hooks are in `hooks.kn.json`,
+  translated from the approved English using each post's own Kannada wording
+  and the Kannada glossary.
 - Fixed lines ("Read today's post", the app line, the forwarding line) were
   approved by the owner on 17 December 2026.
 

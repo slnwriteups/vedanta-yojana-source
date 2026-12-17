@@ -1,4 +1,4 @@
-# Tiruppāvai Day 25 social kit
+# Tiruppāvai Day 25 social kit (English)
 
 Post opens 2027-01-09T06:30:00+05:30 (06:30 IST). Post the kit after that, so the link works.
 

@@ -1,18 +1,19 @@
 #!/usr/bin/env node
-// Daily social media kit for the Mārgazhi Thingalil Tiruppāvai series (English).
+// Daily social media kit for the Mārgazhi Thingalil Tiruppāvai series
+// (English and Kannada).
 //
 //   node scripts/social/tiruppavai-day.mjs 2        (one day)
 //   node scripts/social/tiruppavai-day.mjs 2 30     (a range)
 //
-// Writes docs/social/margazhi-2026/dayNN/:
-//   image.png  1080x1350 (4:5). One image for WhatsApp Status, WhatsApp
-//              messages, the Instagram feed and the Instagram story.
-//   copy.md    WhatsApp status caption and text status, WhatsApp message,
-//              Instagram caption and story link, with character counts.
+// Writes docs/social/margazhi-2026/dayNN/, for English and for Kannada (-kn):
+//   image.png / image-kn.png  1080x1350 (4:5). One image for WhatsApp Status,
+//                             WhatsApp messages, the Instagram feed and story.
+//   copy.md / copy-kn.md      WhatsApp status caption and text status, WhatsApp
+//                             message, Instagram caption and story link.
 //
-// Wording: the full Pāsuram and its meaning come from the published post, the
-// summary from the post's owner-approved What's New entry, and the hook line
-// from docs/social/margazhi-2026/hooks.json (owner-reviewed).
+// Wording: the full Pāsuram and its meaning come from the published post (its
+// Kannada translation for Kannada), the summary from the post's owner-approved
+// What's New entry, and the hook line from hooks.json / hooks.kn.json.
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -35,7 +36,32 @@ const MIN_VERSE_PX = 34; // smaller is hard to read on a phone
 const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), "utf8"));
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-function loadDay(n) {
+// Fixed strings. The Kannada ones were approved by the owner on 17 December 2026.
+const LANG = {
+  en: {
+    suffix: "", hooks: "hooks.json", locale: "en-GB", font: "'VY Latin', serif",
+    day: (n) => `Day ${n}`, margazhi: "Mārgazhi",
+    read: (final) => (final ? "Read the final post" : "Read today's post"),
+    readFree: (final) => (final ? "Read the final post, free" : "Read today's post, free"),
+    imageCta: (final) => `<b>${final ? "Read the final post" : "Read today's post"}</b> in the Vedanta Yojana app or at vedantayojana.org`,
+    app: "Or in the Vedanta Yojana app",
+    forward: "Forward this to someone keeping the Mārgazhi vow.",
+    igCta: (final) => `${final ? "Read the final post" : "Read today's post"} in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).`,
+  },
+  kn: {
+    suffix: "-kn", hooks: "hooks.kn.json", locale: "kn-IN", font: "'VY Kannada', 'VY Latin', serif",
+    day: (n) => `ದಿನ ${n}`, margazhi: "ಮಾರ್ಗೞಿ",
+    read: (final) => (final ? "ಕೊನೆಯ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ" : "ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ"),
+    readFree: (final) => (final ? "ಕೊನೆಯ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ" : "ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ"),
+    imageCta: (final) => `<b>${final ? "ಕೊನೆಯ ಬರಹವನ್ನು" : "ಇಂದಿನ ಬರಹವನ್ನು"}</b> ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ`,
+    app: "ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲೂ ಓದಬಹುದು",
+    forward: "ಮಾರ್ಗೞಿ ವ್ರತ ಆಚರಿಸುವವರಿಗೆ ಇದನ್ನು ಕಳುಹಿಸಿ.",
+    igCta: (final) => `${final ? "ಕೊನೆಯ ಬರಹವನ್ನು" : "ಇಂದಿನ ಬರಹವನ್ನು"} iPhone ಮತ್ತು Android ನಲ್ಲಿರುವ ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ (ಲಿಂಕ್ ಬಯೋದಲ್ಲಿದೆ).`,
+  },
+};
+
+function loadDay(n, lang) {
+  const L = LANG[lang];
   const dir = join(ROOT, "content/library", BOOK, "chapters");
   const file = readdirSync(dir).find((f) => f.startsWith(`day-${n}-`));
   if (!file) throw new Error(`No chapter for day ${n}`);
@@ -44,31 +70,38 @@ function loadDay(n) {
   const all = readJson("content/announcements.json");
   const wn = (all.announcements ?? all).find((a) => a.id.endsWith(`tiruppavai-day-${n}`));
   if (!wn) throw new Error(`No What's New entry for day ${n}`);
-  const hook = readJson("docs/social/margazhi-2026/hooks.json")[String(n)];
+  const hook = readJson(`docs/social/margazhi-2026/${L.hooks}`)[String(n)];
   if (!hook) throw new Error(`No hook line for day ${n}`);
 
   // The Pāsuram is the first quoted paragraph of four or more lines (other
   // quoted paragraphs are prose quotations); its meaning follows it.
-  const paras = ch.body.split("\n\n");
-  const vi = paras.findIndex((x) => x.trim().startsWith('"') && x.trim().split("\n").length >= 4);
+  const isVerse = (x) => x.trim().startsWith('"') && x.trim().split("\n").length >= 4;
+  const enParas = ch.body.split("\n\n");
+  const vi = enParas.findIndex(isVerse);
   if (vi < 0) throw new Error(`Day ${n}: no Pāsuram found`);
+  const tr = lang === "en" ? null : ch.translations?.[lang];
+  if (tr && !tr.body) throw new Error(`Day ${n}: no ${lang} translation`);
+  const paras = tr ? tr.body.split("\n\n") : enParas;
+  // Translations keep the English paragraphs one for one (translation guide §4).
+  if (paras.length !== enParas.length || !isVerse(paras[vi])) throw new Error(`Day ${n} ${lang}: paragraphs do not line up with the English`);
   const verse = paras[vi].trim().replace(/^"|"$/g, "").split("\n").map((l) => l.trim());
+  if (verse.length !== enParas[vi].trim().split("\n").length) throw new Error(`Day ${n} ${lang}: verse line count differs from English`);
 
   const url = `${SITE}/library/${BOOK}/${ch.slug}/`;
   if (!ch.slug.startsWith(`day-${n}-`)) throw new Error(`Day ${n}: slug ${ch.slug} is for another day`);
   if (`${SITE}${wn.link.href}/` !== url) throw new Error(`Day ${n}: What's New links to ${wn.link.href}, kit links to ${url}`);
   if (wn.publishAt !== ch.publishAt) throw new Error(`Day ${n}: What's New and post open at different times`);
 
-  const [, name] = wn.title.split(/:\s*/, 2);
-  const date = new Date(ch.publishAt).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "Asia/Kolkata" });
+  const w = lang === "en" ? wn : { ...wn, ...wn.translations[lang] };
+  const [, name] = w.title.split(/:\s*/, 2);
+  const date = new Date(ch.publishAt).toLocaleDateString(L.locale, { weekday: "long", day: "numeric", month: "long", timeZone: "Asia/Kolkata" });
   const final = n === LAST_DAY;
   return {
-    n, url, date, name, verse, hook,
+    n, lang, L, final, url, date, name, verse, hook,
     publishAt: ch.publishAt,
-    series: book.title,
+    series: lang === "en" ? book.title : book.translations[lang].title,
     meaning: paras[vi + 1].trim(),
-    summary: wn.body,
-    read: final ? "Read the final post" : "Read today's post",
+    summary: w.body,
   };
 }
 
@@ -78,15 +111,15 @@ function fontFaces() {
   // Inlined: a page made with setContent() may not load file:// fonts.
   const f = (name, file) =>
     `@font-face{font-family:'${name}';src:url(data:font/woff2;base64,${readFileSync(join(ROOT, "app/fonts", file)).toString("base64")}) format('woff2');font-weight:100 900;}`;
-  return f("VY Latin", "noto-serif-latin.woff2");
+  return f("VY Latin", "noto-serif-latin.woff2") + f("VY Kannada", "noto-serif-kannada.woff2");
 }
 
 function imageHtml(d) {
   const verse = d.verse.map((l) => `<span>${esc(l)}</span>`).join("");
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
+  return `<!doctype html><html lang="${d.lang}"><head><meta charset="utf-8"><style>
 ${fontFaces()}
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:${W}px;height:${H}px;overflow:hidden;color:#f6eedf;font-family:'VY Latin',serif;
+body{width:${W}px;height:${H}px;overflow:hidden;color:#f6eedf;font-family:${d.L.font};
   background:radial-gradient(ellipse at 50% 30%,#5a2a1f 0%,#3a1a14 55%,#22100c 100%);}
 .frame{position:absolute;inset:30px;border:3px solid #e9b949;border-radius:26px}
 .frame::after{content:"";position:absolute;inset:10px;border:1px solid rgba(233,185,73,.45);border-radius:18px}
@@ -105,17 +138,18 @@ body{width:${W}px;height:${H}px;overflow:hidden;color:#f6eedf;font-family:'VY La
 .summary{font-size:29px;line-height:1.42;color:#f1e6d2}
 .hook{margin-top:12px;font-size:31px;line-height:1.35;font-style:italic;font-weight:600;color:#e9b949}
 .cta{font-size:26px;color:#f6eedf}
+:lang(kn) .cta{text-wrap:balance}
 .cta b{color:#e9b949}
 </style></head><body><div class="frame"></div><div class="c">
 <div class="series">${esc(d.series)}</div>
-<div class="day">Day ${d.n}</div>
-<div class="sub">Mārgazhi ${d.n} · ${esc(d.date)}</div>
+<div class="day">${esc(d.L.day(d.n))}</div>
+<div class="sub">${esc(d.L.margazhi)} ${d.n} · ${esc(d.date)}</div>
 <div class="name">${esc(d.name)}</div>
 <div class="rule"></div>
 <div class="verse">${verse}</div>
 <div class="rule"></div>
 <div class="note"><div class="summary">${esc(d.summary)}</div><div class="hook">${esc(d.hook)}</div></div>
-<div class="cta"><b>${esc(d.read)}</b> in the Vedanta Yojana app or at vedantayojana.org</div>
+<div class="cta">${d.L.imageCta(d.final)}</div>
 </div></body></html>`;
 }
 
@@ -123,6 +157,7 @@ async function render(browser, html, out) {
   const p = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   await p.setContent(html, { waitUntil: "load" });
   const bad = await p.evaluate(async () => {
+    await Promise.all([...document.fonts].map((f) => f.load().catch(() => {})));
     await document.fonts.ready;
     return [...document.fonts].filter((f) => f.status !== "loaded").map((f) => `${f.family}:${f.status}`);
   });
@@ -159,30 +194,31 @@ async function render(browser, html, out) {
 function copyMd(d) {
   const block = (s) => "```text\n" + s + "\n```";
   const verse = d.verse.join("\n");
-  const status = `🪔 ${d.series} · Day ${d.n}\n${d.name}\n\n${d.summary}\n\n${d.hook}\n\n${d.read}: ${d.url}`;
-  const caption = `${d.read}: ${d.url}`;
-  const message = `*${d.series}*\n*Day ${d.n}: ${d.name}*\n\n_${d.verse.join("_\n_")}_\n\n${d.summary}\n\n*${d.hook}*\n\n📖 ${d.read}, free:\n${d.url}\n\n📱 Or in the Vedanta Yojana app:\niPhone: ${APP_STORE_URL}\nAndroid: ${ANDROID_URL}\n\n🙏 Forward this to someone keeping the Mārgazhi vow.`;
-  const ig = `${d.series} · Day ${d.n}: ${d.name}\n\n${verse}\n\n${d.meaning}\n\n${d.summary}\n\n${d.hook}\n${d.read} in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).\n\n${HASHTAGS}`;
+  const L = d.L;
+  const status = `🪔 ${d.series} · ${L.day(d.n)}\n${d.name}\n\n${d.summary}\n\n${d.hook}\n\n${L.read(d.final)}: ${d.url}`;
+  const caption = `${L.read(d.final)}: ${d.url}`;
+  const message = `*${d.series}*\n*${L.day(d.n)}: ${d.name}*\n\n_${d.verse.join("_\n_")}_\n\n${d.summary}\n\n*${d.hook}*\n\n📖 ${L.readFree(d.final)}:\n${d.url}\n\n📱 ${L.app}:\niPhone: ${APP_STORE_URL}\nAndroid: ${ANDROID_URL}\n\n🙏 ${L.forward}`;
+  const ig = `${d.series} · ${L.day(d.n)}: ${d.name}\n\n${verse}\n\n${d.meaning}\n\n${d.summary}\n\n${d.hook}\n${L.igCta(d.final)}\n\n${HASHTAGS}`;
   if (status.length > WA_STATUS_LIMIT) throw new Error(`Day ${d.n}: WhatsApp status is ${status.length} > ${WA_STATUS_LIMIT}`);
   if (ig.length > IG_CAPTION_LIMIT) throw new Error(`Day ${d.n}: Instagram caption is ${ig.length} > ${IG_CAPTION_LIMIT}`);
   return [
-    `# Tiruppāvai Day ${d.n} social kit`, "",
+    `# Tiruppāvai Day ${d.n} social kit (${d.lang === "en" ? "English" : "Kannada"})`, "",
     `Post opens ${d.publishAt} (06:30 IST). Post the kit after that, so the link works.`, "",
     `Link: ${d.url}`, "",
-    "One image, `image.png` (1080×1350), for every channel below.", "",
+    `One image, \`image${L.suffix}.png\` (1080×1350), for every channel below.`, "",
     "## 1. WhatsApp Status", "",
-    "Post `image.png` with this caption (the link is tappable in the caption, not in the image):", "",
+    `Post \`image${L.suffix}.png\` with this caption (the link is tappable in the caption, not in the image):`, "",
     block(caption), "",
     `Text-only status instead (${status.length} / ${WA_STATUS_LIMIT} characters):`, "",
     block(status), "",
     "## 2. WhatsApp message (groups and broadcast lists)", "",
-    `Send \`image.png\`, then this message (${message.length} characters):`, "",
+    `Send \`image${L.suffix}.png\`, then this message (${message.length} characters):`, "",
     block(message), "",
     "## 3. Instagram post", "",
-    `\`image.png\` with this caption (${ig.length} / ${IG_CAPTION_LIMIT} characters, 5 hashtags):`, "",
+    `\`image${L.suffix}.png\` with this caption (${ig.length} / ${IG_CAPTION_LIMIT} characters, 5 hashtags):`, "",
     block(ig), "",
     "## 4. Instagram story", "",
-    "Share `image.png` to the story (or the feed post itself), then add a Link sticker below the image pointing to:", "",
+    `Share \`image${L.suffix}.png\` to the story (or the feed post itself), then add a Link sticker below the image pointing to:`, "",
     block(d.url), "",
   ].join("\n");
 }
@@ -196,11 +232,14 @@ if (!from) { console.error("usage: tiruppavai-day.mjs <day> [toDay]"); process.e
 const executablePath = process.env.CHROMIUM_PATH || (existsSync("/opt/pw-browsers/chromium") ? "/opt/pw-browsers/chromium" : undefined);
 const browser = await chromium.launch(executablePath ? { executablePath } : {});
 for (let n = from; n <= to; n++) {
-  const d = loadDay(n);
   const outDir = join(ROOT, "docs/social/margazhi-2026", `day${String(n).padStart(2, "0")}`);
   mkdirSync(outDir, { recursive: true });
-  const r = await render(browser, imageHtml(d), join(outDir, "image.png"));
-  writeFileSync(join(outDir, "copy.md"), copyMd(d));
-  console.log(`day ${n}: verse ${r.verse}px${r.wrapped ? " (long lines wrapped)" : ""}, summary ${r.summary}px`);
+  for (const lang of Object.keys(LANG)) {
+    const d = loadDay(n, lang);
+    const sfx = LANG[lang].suffix;
+    const r = await render(browser, imageHtml(d), join(outDir, `image${sfx}.png`));
+    writeFileSync(join(outDir, `copy${sfx}.md`), copyMd(d));
+    console.log(`day ${n} ${lang}: verse ${r.verse}px${r.wrapped ? " (long lines wrapped)" : ""}, summary ${r.summary}px`);
+  }
 }
 await browser.close();
