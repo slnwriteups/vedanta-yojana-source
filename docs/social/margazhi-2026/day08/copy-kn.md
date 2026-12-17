@@ -14,7 +14,7 @@ Post `image-kn.png` with this caption (the link is tappable in the caption, not 
 ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ: https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-8-kizhvanam-vellenru/
 ```
 
-Text-only status instead (412 / 700 characters):
+Text-only status instead (408 / 700 characters):
 
 ```text
 🪔 ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ · ದಿನ 8
@@ -22,14 +22,14 @@ Text-only status instead (412 / 700 characters):
 
 ಪೂರ್ವದ ಆಕಾಶ ಬಿಳುಪಾಗುತ್ತದೆ, ಎಮ್ಮೆಗಳು ಮೇಯಲು ಹೊರಟಿವೆ. ಕೃಷ್ಣನಿಗೆ ಅಷ್ಟು ಪ್ರಿಯಳಾದ ಗೆಳತಿಗಾಗಿ ಆಂಡಾಳ್ ಕಾಯುತ್ತಾರೆ; ಅವಳನ್ನು ಮುಂದಿಟ್ಟುಕೊಂಡರೆ ಅವರು ಅವನನ್ನು ಬೇಗ ತಲುಪುತ್ತಾರೆ.
 
-ಒಬ್ಬ ಗೆಳತಿಗಾಗಿ ಕಾಯಲು ಹುಡುಗಿಯರು ಉಳಿದವರೆಲ್ಲರನ್ನೂ ಏಕೆ ತಡೆದು ನಿಲ್ಲಿಸುತ್ತಾರೆ?
+ಒಬ್ಬಳಿಗಾಗಿ ಕಾಯಲು ಹುಡುಗಿಯರು ಉಳಿದವರೆಲ್ಲರನ್ನೂ ಏಕೆ ತಡೆದು ನಿಲ್ಲಿಸುತ್ತಾರೆ?
 
 ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ: https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-8-kizhvanam-vellenru/
 ```
 
 ## 2. WhatsApp message (groups and broadcast lists)
 
-Send `image-kn.png`, then this message (946 characters):
+Send `image-kn.png`, then this message (942 characters):
 
 ```text
 *ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ*
@@ -46,7 +46,7 @@ _ಆವಾ ಎನ್ಱಾರಾಯ್ಂದರುಳೇಲೋರ್ ಎಂ ಪ�
 
 ಪೂರ್ವದ ಆಕಾಶ ಬಿಳುಪಾಗುತ್ತದೆ, ಎಮ್ಮೆಗಳು ಮೇಯಲು ಹೊರಟಿವೆ. ಕೃಷ್ಣನಿಗೆ ಅಷ್ಟು ಪ್ರಿಯಳಾದ ಗೆಳತಿಗಾಗಿ ಆಂಡಾಳ್ ಕಾಯುತ್ತಾರೆ; ಅವಳನ್ನು ಮುಂದಿಟ್ಟುಕೊಂಡರೆ ಅವರು ಅವನನ್ನು ಬೇಗ ತಲುಪುತ್ತಾರೆ.
 
-*ಒಬ್ಬ ಗೆಳತಿಗಾಗಿ ಕಾಯಲು ಹುಡುಗಿಯರು ಉಳಿದವರೆಲ್ಲರನ್ನೂ ಏಕೆ ತಡೆದು ನಿಲ್ಲಿಸುತ್ತಾರೆ?*
+*ಒಬ್ಬಳಿಗಾಗಿ ಕಾಯಲು ಹುಡುಗಿಯರು ಉಳಿದವರೆಲ್ಲರನ್ನೂ ಏಕೆ ತಡೆದು ನಿಲ್ಲಿಸುತ್ತಾರೆ?*
 
 📖 ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ:
 https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-8-kizhvanam-vellenru/
@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image-kn.png` with this caption (1128 / 2200 characters, 5 hashtags):
+`image-kn.png` with this caption (1124 / 2200 characters, 5 hashtags):
 
 ```text
 ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ · ದಿನ 8: ಕೀೞ್ವಾನಂ ವೆಳ್ಳೆನ್ಱು
@@ -78,7 +78,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ಪೂರ್ವದ ಆಕಾಶ ಬಿಳುಪಾಗುತ್ತದೆ, ಎಮ್ಮೆಗಳು ಮೇಯಲು ಹೊರಟಿವೆ. ಕೃಷ್ಣನಿಗೆ ಅಷ್ಟು ಪ್ರಿಯಳಾದ ಗೆಳತಿಗಾಗಿ ಆಂಡಾಳ್ ಕಾಯುತ್ತಾರೆ; ಅವಳನ್ನು ಮುಂದಿಟ್ಟುಕೊಂಡರೆ ಅವರು ಅವನನ್ನು ಬೇಗ ತಲುಪುತ್ತಾರೆ.
 
-ಒಬ್ಬ ಗೆಳತಿಗಾಗಿ ಕಾಯಲು ಹುಡುಗಿಯರು ಉಳಿದವರೆಲ್ಲರನ್ನೂ ಏಕೆ ತಡೆದು ನಿಲ್ಲಿಸುತ್ತಾರೆ?
+ಒಬ್ಬಳಿಗಾಗಿ ಕಾಯಲು ಹುಡುಗಿಯರು ಉಳಿದವರೆಲ್ಲರನ್ನೂ ಏಕೆ ತಡೆದು ನಿಲ್ಲಿಸುತ್ತಾರೆ?
 ಇಂದಿನ ಬರಹವನ್ನು iPhone ಮತ್ತು Android ನಲ್ಲಿರುವ ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ (ಲಿಂಕ್ ಬಯೋದಲ್ಲಿದೆ).
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana

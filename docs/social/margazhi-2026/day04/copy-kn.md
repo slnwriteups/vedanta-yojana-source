@@ -14,7 +14,7 @@ Post `image-kn.png` with this caption (the link is tappable in the caption, not 
 ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ: https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-4-azhi-mazhai-kanna/
 ```
 
-Text-only status instead (378 / 700 characters):
+Text-only status instead (374 / 700 characters):
 
 ```text
 🪔 ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ · ದಿನ 4
@@ -22,14 +22,14 @@ Text-only status instead (378 / 700 characters):
 
 ಆಂಡಾಳ್ ಮಳೆಯೊಂದಿಗೇ ಮಾತನಾಡುತ್ತಾರೆ: ಭಗವಂತನಂತೆ ಕಪ್ಪಾಗಿ ಏಳು, ಅವನ ಚಕ್ರದಂತೆ ಮಿಂಚು, ಅವನ ಶಂಖದಂತೆ ಗುಡುಗು, ಅವನ ಬಿಲ್ಲಿನ ಬಾಣಗಳಂತೆ ಸುರಿ.
 
-ಅವನ ಚಕ್ರದಂತೆ ಮಿಂಚು ಎಂದು ಮೋಡವನ್ನು ಕೇಳುವಾಗ, ಅವನ ಎಲ್ಲ ನಾಮಗಳಲ್ಲಿ ಪದ್ಮನಾಭ ಎಂಬುದೇ ಏಕೆ?
+ಮೋಡವನ್ನು ಅವನ ಚಕ್ರದಂತೆ ಮಿಂಚಲು ಕೇಳುವಾಗ, “ಪದ್ಮನಾಭ” ಎಂಬ ನಾಮವನ್ನೇ ಏಕೆ ಬಳಸುತ್ತಾರೆ?
 
 ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ: https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-4-azhi-mazhai-kanna/
 ```
 
 ## 2. WhatsApp message (groups and broadcast lists)
 
-Send `image-kn.png`, then this message (908 characters):
+Send `image-kn.png`, then this message (904 characters):
 
 ```text
 *ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ*
@@ -46,7 +46,7 @@ _ನಾಂಗಳುಂ ಮಾರ್ಗೞಿ ನೀರಾಡ ಮಗಿೞ್ಂ�
 
 ಆಂಡಾಳ್ ಮಳೆಯೊಂದಿಗೇ ಮಾತನಾಡುತ್ತಾರೆ: ಭಗವಂತನಂತೆ ಕಪ್ಪಾಗಿ ಏಳು, ಅವನ ಚಕ್ರದಂತೆ ಮಿಂಚು, ಅವನ ಶಂಖದಂತೆ ಗುಡುಗು, ಅವನ ಬಿಲ್ಲಿನ ಬಾಣಗಳಂತೆ ಸುರಿ.
 
-*ಅವನ ಚಕ್ರದಂತೆ ಮಿಂಚು ಎಂದು ಮೋಡವನ್ನು ಕೇಳುವಾಗ, ಅವನ ಎಲ್ಲ ನಾಮಗಳಲ್ಲಿ ಪದ್ಮನಾಭ ಎಂಬುದೇ ಏಕೆ?*
+*ಮೋಡವನ್ನು ಅವನ ಚಕ್ರದಂತೆ ಮಿಂಚಲು ಕೇಳುವಾಗ, “ಪದ್ಮನಾಭ” ಎಂಬ ನಾಮವನ್ನೇ ಏಕೆ ಬಳಸುತ್ತಾರೆ?*
 
 📖 ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ:
 https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-4-azhi-mazhai-kanna/
@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image-kn.png` with this caption (1120 / 2200 characters, 5 hashtags):
+`image-kn.png` with this caption (1116 / 2200 characters, 5 hashtags):
 
 ```text
 ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ · ದಿನ 4: ಆೞಿ ಮೞೈಕ್ಕಣ್ಣಾ
@@ -78,7 +78,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ಆಂಡಾಳ್ ಮಳೆಯೊಂದಿಗೇ ಮಾತನಾಡುತ್ತಾರೆ: ಭಗವಂತನಂತೆ ಕಪ್ಪಾಗಿ ಏಳು, ಅವನ ಚಕ್ರದಂತೆ ಮಿಂಚು, ಅವನ ಶಂಖದಂತೆ ಗುಡುಗು, ಅವನ ಬಿಲ್ಲಿನ ಬಾಣಗಳಂತೆ ಸುರಿ.
 
-ಅವನ ಚಕ್ರದಂತೆ ಮಿಂಚು ಎಂದು ಮೋಡವನ್ನು ಕೇಳುವಾಗ, ಅವನ ಎಲ್ಲ ನಾಮಗಳಲ್ಲಿ ಪದ್ಮನಾಭ ಎಂಬುದೇ ಏಕೆ?
+ಮೋಡವನ್ನು ಅವನ ಚಕ್ರದಂತೆ ಮಿಂಚಲು ಕೇಳುವಾಗ, “ಪದ್ಮನಾಭ” ಎಂಬ ನಾಮವನ್ನೇ ಏಕೆ ಬಳಸುತ್ತಾರೆ?
 ಇಂದಿನ ಬರಹವನ್ನು iPhone ಮತ್ತು Android ನಲ್ಲಿರುವ ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ (ಲಿಂಕ್ ಬಯೋದಲ್ಲಿದೆ).
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana

@@ -14,7 +14,7 @@ Post `image-kn.png` with this caption (the link is tappable in the caption, not 
 ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ: https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-24-anrivvulagam-alandai/
 ```
 
-Text-only status instead (387 / 700 characters):
+Text-only status instead (394 / 700 characters):
 
 ```text
 🪔 ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ · ದಿನ 24
@@ -22,14 +22,14 @@ Text-only status instead (387 / 700 characters):
 
 ಕೃಷ್ಣನು ಸಿಂಹಾಸನದಲ್ಲಿ ಕುಳಿತಾಗ, ಹುಡುಗಿಯರು ತಮ್ಮ ಬೇಡಿಕೆಯನ್ನು ಮರೆತು, ಅವನ ಪಾದಗಳಿಗೆ, ಪರಾಕ್ರಮಕ್ಕೆ ಮತ್ತು ವಿಜಯಗಳಿಗೆ ಮಂಗಳ ಹಾಡಿ, ಅವನ ಕ್ಷೇಮಕ್ಕಾಗಿ ಪ್ರಾರ್ಥಿಸುತ್ತಾರೆ.
 
-ಆಂಡಾಳ್ ತ್ರಿವಿಕ್ರಮನನ್ನು ಮೂರನೆಯ ಬಾರಿ ಏಕೆ ಹಾಡುತ್ತಾರೆ?
+ಆಂಡಾಳ್ ತ್ರಿವಿಕ್ರಮನ ಮಹಿಮೆಯನ್ನು ಮೂರನೆಯ ಬಾರಿ ಏಕೆ ಹಾಡುತ್ತಾರೆ?
 
 ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ: https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-24-anrivvulagam-alandai/
 ```
 
 ## 2. WhatsApp message (groups and broadcast lists)
 
-Send `image-kn.png`, then this message (934 characters):
+Send `image-kn.png`, then this message (941 characters):
 
 ```text
 *ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ*
@@ -46,7 +46,7 @@ _ಇನ್ಱು ಯಾಂ ವಂದೋಂ ಇರಂಗೇಲೋರ್ ಎಂ �
 
 ಕೃಷ್ಣನು ಸಿಂಹಾಸನದಲ್ಲಿ ಕುಳಿತಾಗ, ಹುಡುಗಿಯರು ತಮ್ಮ ಬೇಡಿಕೆಯನ್ನು ಮರೆತು, ಅವನ ಪಾದಗಳಿಗೆ, ಪರಾಕ್ರಮಕ್ಕೆ ಮತ್ತು ವಿಜಯಗಳಿಗೆ ಮಂಗಳ ಹಾಡಿ, ಅವನ ಕ್ಷೇಮಕ್ಕಾಗಿ ಪ್ರಾರ್ಥಿಸುತ್ತಾರೆ.
 
-*ಆಂಡಾಳ್ ತ್ರಿವಿಕ್ರಮನನ್ನು ಮೂರನೆಯ ಬಾರಿ ಏಕೆ ಹಾಡುತ್ತಾರೆ?*
+*ಆಂಡಾಳ್ ತ್ರಿವಿಕ್ರಮನ ಮಹಿಮೆಯನ್ನು ಮೂರನೆಯ ಬಾರಿ ಏಕೆ ಹಾಡುತ್ತಾರೆ?*
 
 📖 ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ:
 https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-24-anrivvulagam-alandai/
@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image-kn.png` with this caption (1187 / 2200 characters, 5 hashtags):
+`image-kn.png` with this caption (1194 / 2200 characters, 5 hashtags):
 
 ```text
 ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ · ದಿನ 24: ಅನ್ಱಿವ್ವುಲಗಂ ಅಳಂದಾಯ್
@@ -78,7 +78,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ಕೃಷ್ಣನು ಸಿಂಹಾಸನದಲ್ಲಿ ಕುಳಿತಾಗ, ಹುಡುಗಿಯರು ತಮ್ಮ ಬೇಡಿಕೆಯನ್ನು ಮರೆತು, ಅವನ ಪಾದಗಳಿಗೆ, ಪರಾಕ್ರಮಕ್ಕೆ ಮತ್ತು ವಿಜಯಗಳಿಗೆ ಮಂಗಳ ಹಾಡಿ, ಅವನ ಕ್ಷೇಮಕ್ಕಾಗಿ ಪ್ರಾರ್ಥಿಸುತ್ತಾರೆ.
 
-ಆಂಡಾಳ್ ತ್ರಿವಿಕ್ರಮನನ್ನು ಮೂರನೆಯ ಬಾರಿ ಏಕೆ ಹಾಡುತ್ತಾರೆ?
+ಆಂಡಾಳ್ ತ್ರಿವಿಕ್ರಮನ ಮಹಿಮೆಯನ್ನು ಮೂರನೆಯ ಬಾರಿ ಏಕೆ ಹಾಡುತ್ತಾರೆ?
 ಇಂದಿನ ಬರಹವನ್ನು iPhone ಮತ್ತು Android ನಲ್ಲಿರುವ ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ (ಲಿಂಕ್ ಬಯೋದಲ್ಲಿದೆ).
 
 #Tiruppavai #Margazhi #Andal #SriVaishnavam #VedantaYojana
