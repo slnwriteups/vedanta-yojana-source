@@ -205,7 +205,7 @@ All commentary comes from the Tiruppāvai ebooks at sadagopan.org (Srimad Āṇ�
 - P12: Sadagopan tell how, as he went on his rounds for alms reciting this verse, he reached the house of his Āchārya, Periya Nambi, just as the door opened with a ringing of bangles.
 - P13: Sadagopan says, we first invoke the Āchārya and the eternal attendants, and then Pirāṭṭi; in waking Nappinnai, the girls have done all three.
 
-## Day 19: Kuttu Viḷakkeriya (`day-19-kuttu-vilakkeriya`)
+## Day 19: Kuttu Viḻakkeriya (`day-19-kuttu-vilakkeriya`)
 
 - P0: Anbil Ramaswamy says the Lord and Pirāṭṭi are each eager to be the first to help, and in their eagerness they hold each other back; so the door stays shut.
 - P0: Sadagopan notes that this Pāsuram gave Parāśara Bhaṭṭar the words of his famous Taniyan to the Tiruppāvai, which speaks of Āṇḍāl waking Krishna as He sleeps beside Nīḷā Devī.
