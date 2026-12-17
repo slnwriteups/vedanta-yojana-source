@@ -14,7 +14,7 @@ Post `image.png` with this caption (the link is tappable in the caption, not in 
 Read today's post: https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-20-muppattu-muvar/
 ```
 
-Text-only status instead (402 / 700 characters):
+Text-only status instead (398 / 700 characters):
 
 ```text
 🪔 Mārgazhi Thingalil Tiruppāvai · Day 20
@@ -22,14 +22,14 @@ Muppattu Mūvar
 
 The last of the waking Pāsurams. The girls call on the Lord who frees the Devas from fear, then ask Nappinnai for a fan, a mirror and her beloved, so that they may bathe.
 
-What do the first letters of these three Pāsurams spell together?
+What do the opening letters of Pāsurams 17, 18 and 20 reveal?
 
 Read today's post: https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-20-muppattu-muvar/
 ```
 
 ## 2. WhatsApp message (groups and broadcast lists)
 
-Send `image.png`, then this message (953 characters):
+Send `image.png`, then this message (949 characters):
 
 ```text
 *Mārgazhi Thingalil Tiruppāvai*
@@ -46,7 +46,7 @@ _ippōdē emmai nīrāṭṭēlōr em pāvāy_
 
 The last of the waking Pāsurams. The girls call on the Lord who frees the Devas from fear, then ask Nappinnai for a fan, a mirror and her beloved, so that they may bathe.
 
-*What do the first letters of these three Pāsurams spell together?*
+*What do the opening letters of Pāsurams 17, 18 and 20 reveal?*
 
 📖 Read today's post, free:
 https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-20-muppattu-muvar/
@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1178 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1174 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 20: Muppattu Mūvar
@@ -78,7 +78,7 @@ Mighty One, who goes before the thirty-three gods and frees them from trembling,
 
 The last of the waking Pāsurams. The girls call on the Lord who frees the Devas from fear, then ask Nappinnai for a fan, a mirror and her beloved, so that they may bathe.
 
-What do the first letters of these three Pāsurams spell together?
+What do the opening letters of Pāsurams 17, 18 and 20 reveal?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
 
 Share this with someone keeping the Mārgazhi vow.

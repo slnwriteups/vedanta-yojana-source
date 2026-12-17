@@ -22,7 +22,8 @@ the full post in the app or on the website. Day 30 says "Read the final post".
 - Pāsuram and its meaning: the published post.
 - Summary: the day's owner-approved What's New entry.
 - Hook line: `hooks.json`, one per day, drawn from a point the post itself
-  explains. Edit a hook there and rerun the script for that day.
+  explains; approved by the owner on 17 December 2026. Edit a hook there and
+  rerun the script for that day.
 - Fixed lines ("Read today's post", the app line, the forwarding line) were
   approved by the owner on 17 December 2026.
 

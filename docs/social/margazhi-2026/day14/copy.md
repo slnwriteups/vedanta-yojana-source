@@ -14,7 +14,7 @@ Post `image.png` with this caption (the link is tappable in the caption, not in 
 Read today's post: https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-14-ungal-puzhaikkadai/
 ```
 
-Text-only status instead (417 / 700 characters):
+Text-only status instead (419 / 700 characters):
 
 ```text
 🪔 Mārgazhi Thingalil Tiruppāvai · Day 14
@@ -22,14 +22,14 @@ Uṅgaḷ Puzhaikkaḍai
 
 The girl who promised to wake everyone first is still asleep. The red lilies have opened and the night lilies have closed, and her friends want her gift for words to speak for them before Krishna.
 
-How can “shameless one” be the highest praise?
+How can “shameless one” become a word of praise?
 
 Read today's post: https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-14-ungal-puzhaikkadai/
 ```
 
 ## 2. WhatsApp message (groups and broadcast lists)
 
-Send `image.png`, then this message (970 characters):
+Send `image.png`, then this message (972 characters):
 
 ```text
 *Mārgazhi Thingalil Tiruppāvai*
@@ -46,7 +46,7 @@ _paṅgaya kkaṇṇānai ppāḍēlōr em pāvāy_
 
 The girl who promised to wake everyone first is still asleep. The red lilies have opened and the night lilies have closed, and her friends want her gift for words to speak for them before Krishna.
 
-*How can “shameless one” be the highest praise?*
+*How can “shameless one” become a word of praise?*
 
 📖 Read today's post, free:
 https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-14-ungal-puzhaikkadai/
@@ -60,7 +60,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image.png` with this caption (1239 / 2200 characters, 5 hashtags):
+`image.png` with this caption (1241 / 2200 characters, 5 hashtags):
 
 ```text
 Mārgazhi Thingalil Tiruppāvai · Day 14: Uṅgaḷ Puzhaikkaḍai
@@ -78,7 +78,7 @@ Look, in the pond in the garden behind your house the red lilies have opened and
 
 The girl who promised to wake everyone first is still asleep. The red lilies have opened and the night lilies have closed, and her friends want her gift for words to speak for them before Krishna.
 
-How can “shameless one” be the highest praise?
+How can “shameless one” become a word of praise?
 Read today's post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).
 
 Share this with someone keeping the Mārgazhi vow.
