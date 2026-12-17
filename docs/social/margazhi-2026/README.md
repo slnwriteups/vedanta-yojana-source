@@ -31,6 +31,8 @@ the full post in the app or on the website. Day 30 says "Read the final post"
 - Fixed lines ("Read today's post", the app line) were approved by the owner
   on 17 December 2026. The owner removed the forwarding line from the
   WhatsApp message and the sharing line from the Instagram caption that day.
+- Never add a line asking readers to forward or share (in any language).
+  The generator refuses to write one.
 
 No commentator is named and no source line is added.
 
