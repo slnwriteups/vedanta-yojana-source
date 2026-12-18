@@ -20,18 +20,40 @@ import { Platform } from "react-native";
  * app cannot be joined, and the route pair is one hop -- the row knows
  * the screen before this one and nothing earlier.
  *
- * Android only, deliberately. iOS is being prepared for the App Store
- * separately and is out of scope here, exactly as the update check is
- * (updateCheckService.ts), so an iOS build reports nothing at all and
- * its privacy declaration is unaffected.
+ * Android and iOS both report, each under its own row kind ("app" and
+ * "ios", with "app-depth" and "ios-depth"), so the two platforms are
+ * counted side by side and never summed into a number that is neither.
+ * Android keeps the type codes it has always sent, so builds already
+ * installed are unaffected. The web build of the app reports nothing:
+ * the website has its own page ping (components/SitePing.tsx).
+ *
+ * iOS reporting is declared in docs/APP-STORE-PRIVACY.md (Usage Data →
+ * Product Interaction, not linked to the user, not used for tracking)
+ * and in the privacy policy; change all three together.
  */
 
 const PING_URL = "https://vedantayojana.org/_ping";
 const TIMEOUT_MS = 4000;
 
+/**
+ * The type codes each platform sends for a screen view and for read
+ * depth. The Worker (cloudflare/request-analytics/worker.js) accepts
+ * exactly these and files each under its own row kind.
+ */
+export const PING_TYPES = {
+  android: { view: "app", depth: "ad" },
+  ios: { view: "ios", depth: "iosd" },
+} as const;
+
+/** This build's type codes, or null where the app does not report (web). */
+function pingTypes(): { view: string; depth: string } | null {
+  if (Platform.OS === "android") return PING_TYPES.android;
+  if (Platform.OS === "ios") return PING_TYPES.ios;
+  return null;
+}
+
 /** Reporting is a side effect of reading, and must never delay or break it. */
 function send(query: string): void {
-  if (Platform.OS !== "android") return;
   try {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
@@ -81,12 +103,16 @@ export function reportScreen(pathname: string, from: string, language: string | 
   if (!path) return;
   const hop = from ? `&f=${encodeURIComponent(screenPath(from))}` : "";
   const code = language && /^[a-z]{2,3}$/.test(language) ? language : "en";
-  send(`t=app&p=${encodeURIComponent(path)}&l=${code}${hop}`);
+  const types = pingTypes();
+  if (!types) return;
+  send(`t=${types.view}&p=${encodeURIComponent(path)}&l=${code}${hop}`);
 }
 
 /** How far a chapter was read, reported when the reader leaves it. */
 export function reportDepth(pathname: string, fraction: number): void {
   const path = screenPath(pathname);
   if (!path) return;
-  send(`t=ad&p=${encodeURIComponent(path)}&d=${depthBucket(fraction)}`);
+  const types = pingTypes();
+  if (!types) return;
+  send(`t=${types.depth}&p=${encodeURIComponent(path)}&d=${depthBucket(fraction)}`);
 }
