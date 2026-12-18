@@ -299,13 +299,17 @@ test("nothing still claims the site records no path", () => {
   assert.ok(policy.includes("fewer than five readers"), "the policy states the disclosure floor");
 });
 
-test("the Android app reports what is read, and iOS reports nothing", () => {
+test("the Android and iOS apps report what is read, each with its own type codes, and the web build reports nothing", () => {
   const service = read("mobile/services/readingPingService.ts");
 
-  // Same gate as the update check: iOS is being prepared for the App
-  // Store separately, so an iOS build sends nothing and its privacy
-  // declaration is unaffected by any of this.
-  assert.ok(service.includes('if (Platform.OS !== "android") return;'));
+  // Android keeps the codes installed builds already send; iOS has its
+  // own, so the Worker can file the two platforms separately.
+  assert.ok(service.includes('android: { view: "app", depth: "ad" }'));
+  assert.ok(service.includes('ios: { view: "ios", depth: "iosd" }'));
+  // Any other platform (the web build) sends nothing.
+  assert.ok(service.includes('if (Platform.OS === "ios") return PING_TYPES.ios;'));
+  assert.ok(service.includes("  return null;"));
+  assert.ok(service.includes("if (!types) return;"));
   // Router group segments are not content, so app and website rows line
   // up on the same route names.
   assert.ok(service.includes("!/^\\(.*\\)$/.test(segment)"));
@@ -318,12 +322,17 @@ test("the Android app reports what is read, and iOS reports nothing", () => {
   }
 });
 
-test("app rows are their own kind, so app and website figures are never summed", () => {
+test("app rows are their own kind per platform, so app, iOS and website figures are never summed", () => {
   const worker = read("cloudflare/request-analytics/worker.js");
 
   // A screen route and a page path are different namespaces; adding them
-  // would give a number that is neither.
-  assert.ok(worker.includes('isDepth ? "app-depth" : "app"'));
+  // would give a number that is neither. Android and iOS are kept apart
+  // too, so Android figures mean exactly what they always have.
+  for (const pair of ['app: "app"', 'ad: "app-depth"', 'ios: "ios"', 'iosd: "ios-depth"']) {
+    assert.ok(worker.includes(pair), `the Worker maps ${pair}`);
+  }
+  assert.ok(worker.includes("Object.hasOwn(APP_KINDS, type)"), "unknown types are not app rows");
+  assert.ok(worker.includes('const isDepth = kind.endsWith("-depth");'));
   assert.ok(worker.includes("doubles: isDepth ? [0, 0, depth] : [1, 0]"), "a depth row is not a view");
 
 });

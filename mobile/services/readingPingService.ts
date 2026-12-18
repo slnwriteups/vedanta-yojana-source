@@ -47,7 +47,9 @@ export const PING_TYPES = {
 
 /** This build's type codes, or null where the app does not report (web). */
 function pingTypes(): { view: string; depth: string } | null {
-  return Platform.OS === "android" || Platform.OS === "ios" ? PING_TYPES[Platform.OS] : null;
+  if (Platform.OS === "android") return PING_TYPES.android;
+  if (Platform.OS === "ios") return PING_TYPES.ios;
+  return null;
 }
 
 /** Reporting is a side effect of reading, and must never delay or break it. */
