@@ -1,269 +1,312 @@
 # Review: Tiruppāvai Hṛdayam against the 30-day Tiruppāvai series
 
 Internal review report. Evidence stays here and in commit messages, never in
-reader-facing text. Nothing in the series has been edited on the strength of
-this report; every change below awaits the owner's decision.
+reader-facing text.
 
 - Reviewed: 18 December 2026, on branch `claude/relaxed-allen-brczay`.
+  Revised the same day: citations re-derived from the scans, coverage
+  completed, corrections C1–C3 and I1 applied at the owner's direction.
 - Source: `source-material/tiruppavai-hrudayam/` (from draft PR #268, head
   `361e8883`), brought into this branch unchanged.
 - Series compared: `content/library/margazhi-thingalil-tiruppavai/chapters/`
-  as on main `08143c31` (identical on this branch). Days 1–3 are live; Days
-  4–30 are merged and scheduled for 06:30 IST, 19 December to 14 January.
+  as on main `08143c31`. Days 1–3 are live; Days 4–30 are merged and
+  scheduled for 06:30 IST, 19 December to 14 January.
 - Paragraphs are cited as P0, P1, … (the English `body` split on blank lines).
 
 ## 1. Verdict
 
 The book confirms the series. It contains no doctrinal contradiction of
-our approved wording. It identifies **two necessary corrections** (Day 2
-P13 and Day 5 P13) and resolves **one dangling sentence** (Day 25 P14).
-It also gives a fair number of optional gap-fillers. Most of what the book
-says either repeats what we already have or is a separate reading that
-should stay separate.
+our approved wording. It identified **two necessary corrections** (Day 2
+P13 and Day 5 P13) and resolved **one dangling sentence** (Day 25 P14).
+All three, plus one English punctuation fix (Day 5 P7), are now applied on
+this branch and await merge approval. Most of what the book says either
+repeats what we already have or is a separate reading that should stay
+separate.
 
 ## 2. The book and how it was read
 
-- *Tiruppāvai Hṛdayam*, in Kannada, by S. Sampath(?) Iyengar, M.A., retired
-  principal of Sree Siddalingeswara Sanskrit College. Navabharat Press,
-  Bangalore, 1 May 1967. The author's name is only partly legible.
-- The preface (spread 004, right) describes the book as a synthesis of seven
-  commentaries, with Srimad Āṇḍavan's 1965 Dhanurmāsa discourses inserted
-  "here and there".
-  - The book as a whole is **not** Āṇḍavan's. A point found in it may be
-    credited to him only where the page itself marks it as his.
-  - None of the proposals below adds an attribution.
+- *Tiruppāvai Hṛdayam*, in Kannada, by S. Sampath Iyengar
+  (ಎಸ್. ಸಂಪತ್ತೈಯ್ಯಂಗಾರ್), M.A., retired principal of Sree Siddalingeswara
+  Sanskrit College. Navabharat Press, Bangalore, 1 May 1967 (title page,
+  spreads 001–003; signature at the end of the text, spread 177, left,
+  p.298).
+- The subtitle calls it the essence of seven famous commentaries, with the
+  special meanings given by Śrīmad Āṇḍavan.
+  - **Which Āṇḍavan.** The preface (spread 004, right, p.i) names
+    "Āṇḍavan Vedānta Rāmānuja Mahādeśikar", whose 1965 Dhanurmāsa
+    discourses are inserted "here and there". The praśasti (spread 006,
+    right, p.v, dated 20 April 1967) comes from the Śrīraṅgam Āṇḍavan
+    Sannidhi. So the book's Āṇḍavan is the Thirukkuḍandai Āṇḍavan of the
+    Śrīraṅgam Āṇḍavan Āśramam, **not** Srimad Āṇḍavan of Poundarikapuram.
+    The earlier version of this report implied the second; that was wrong.
+  - Nothing from this book may therefore be credited to "Srimad Āṇḍavan" in
+    our posts, which name only Srimad Āṇḍavan of Poundarikapuram. None of
+    the applied corrections adds an attribution.
+  - The seven commentaries are listed on spread 020, pp.xxxii–xxxiii.
 - For each Pāsuram the book gives the verse, then ಅನ್ಯಾಪದೇಶ (the outer
   meaning), then ಸ್ವಾಪದೇಶ (the inner meaning).
-- Page mapping, checked on spreads 029, 033 and 062: on PDF spread *s*, the
-  left page is printed page 2*s* − 56 and the right page is 2*s* − 55.
-  Spread files are `scan-spreads-NNN-NNN.pdf`; for example, spread 037 is in
-  `scan-spreads-033-048.pdf`.
-- **Method.** Each spread was rendered at 85 dpi and read as an image.
-  - Every finding cited below was checked on the scan, not the OCR. The OCR
-    has not been corrected.
-  - The one exception is the Day 20 optional note (spread 134, left), which
-    was located through the OCR. It is marked "OCR only".
+- **Page mapping.** On PDF spread *s*, the left page is printed page
+  2*s* − 56 and the right page is 2*s* − 55. This was confirmed from the
+  printed page numbers on spreads 029, 030, 033, 037, 038, 040, 059, 060,
+  090, 100, 110, 120, 126, 130, 140, 150, 154, 156, 158, 160, 163, 166,
+  168, 170, 172, 174 and 176. Front matter uses Roman numerals.
+  - The first version of this report had the right spreads but many wrong
+    page numbers (spread 040, left, was given as p.20; it is p.24). Every
+    citation below has been re-derived from spread and side.
+  - Spread files are `scan-spreads-NNN-NNN.pdf`; for example, spread 037 is
+    in `scan-spreads-033-048.pdf`.
+- **Method.** Each spread was rendered at 85 dpi (key pages at higher
+  resolution) and read as an image. Every finding below was checked on the
+  scan, not the OCR. The OCR has not been corrected.
 
 ### Coverage record
 
 | Range | Spreads | Status |
 |---|---|---|
-| Front matter | 001–027 | Only the contents and preface (001–005) were read. Not otherwise reviewed. |
-| Pāsurams 1–13 (Days 1–13) | 028–098 | Every spread read visually. |
-| Pāsurams 14–30 (Days 14–30) | 098R–177L | The core spreads for each Pāsuram were read visually: 099–101, 103–112, 114–121, 123–129, 135–137, 139–141, 146–147, 149–158, 160–161, 163, 166–171, 174–177. |
-| Skipped within Pāsurams 14–30 | 102, 113, 122, 130–134, 138, 142–145, 148, 159, 162, 164–165, 172–173 | Not read visually. These are mostly the later inner-meaning sections and Sanskrit quotations. Spread 134 was checked by OCR only. |
-| Ṭippaṇi (end notes) | 177R–186 | Spreads 177–178 were skimmed. 179–186 were not reviewed. |
+| Front matter | 001–027 | Read visually. |
+| Pāsurams 1–30 | 028–177L | Every spread read visually. |
+| Ṭippaṇi (end notes) and errata | 177R–186 | Read visually. |
 
-So this is a full review of Days 1–13 and a substantial but not exhaustive
-review of Days 14–30. The skipped spreads could hold further optional
-material. They are unlikely to change the corrections below, because each
-of those rests on pages that were read in full.
+All 186 spreads have been read. The second pass (front matter, the spreads
+skipped in the first pass, the notes and the errata) changed none of the
+corrections. It added the confirmations marked "second pass" in section 7.
+The errata (spreads 183–186) have no entries for pp.18, 24, 25, 63, 64 or
+252, the pages the corrections rest on.
 
-## 3. Necessary corrections
+## 3. Necessary corrections (applied)
 
-### C1. Day 2, P13: "to dance" is not in the verse; "He" has no antecedent
+### C1. Day 2, P13: "to dance" is not in the verse; "He" had no antecedent
 
-- **Status:** live since 17 December. This would be a post-publication fix.
-- **Current:** "There are six things to be done in this Pāsuram: to dance, to
+- **Status:** live since 17 December. Needs a deploy and OTA after merge.
+- **Was:** "There are six things to be done in this Pāsuram: to dance, to
   sing, to bathe, to give "aiyam", to give "piccai" and to rejoice. He counts
   six things to be given up: ghee, milk, kohl, flowers in the hair, what must
   not be done, and harmful words."
-- **Problems:**
-  1. The Pāsuram contains no dancing. Our own P11 and the verse list singing
-     His feet, bathing, aiyam, piccai, thinking of the way to be saved
-     (*uyyumāṟu eṇṇi*) and rejoicing.
-  2. "He" refers to no one. It was left behind when a commentator's name was
-     removed on 16 December.
-- **Proposed:** "There are six things to be done in this Pāsuram: to sing of
-  His feet, to bathe, to give "aiyam", to give "piccai", to think of the way
-  to be saved and to rejoice. There are six things to be given up: ghee,
-  milk, kohl, flowers in the hair, what must not be done, and harmful words."
+- **Now:** "There are six things to be done in this Pāsuram: to sing of His
+  feet, to bathe, to give "aiyam", to give "piccai", to think of the way to
+  be saved and to rejoice. There are six things to be given up: ghee, milk,
+  kohl, flowers in the hair, what must not be done, and harmful words."
 - **Evidence** (visually verified):
-  - `scan-spreads-033-048.pdf`, spread 037, left, printed p.18 (bottom): the
-    six are listed as 1) paraman aḍi pāḍi, 2) nīrāḍi, 3) aiyam kai kāṭṭi,
-    4) piccai kai kāṭṭi, 5) eṇṇi, 6) ugandu.
-  - Repeated at spread 040, left, p.20.
-- **Category:** 2, a genuine error in our draft.
-- **Effect on the rest of P13:** the five-parts mapping that follows needs no
-  change. It does not use "dance". The book's p.20 mapping of aiyam, piccai
-  and ugandu agrees with ours.
+  - Spread 037, left, p.18 (bottom): the six are 1) paraman aḍi pāḍi,
+    2) nīrāḍi, 3) aiyam kai kāṭṭi, 4) piccai kai kāṭṭi, 5) eṇṇi, 6) ugandu.
+  - Spread 040, left, p.24: the list repeated, with the six parts of
+    Prapatti from Ahirbudhnya Saṃhitā 37.18.
+  - Spread 040, right, p.25 (top): *eṇṇi* is the thought "Your lotus feet
+    alone are my refuge", the act of surrender.
+- **Rest of P13:** unchanged. The five-parts mapping does not use "dance".
+- **Translations:** all four had "dance" (ஆடுதல் / ನರ್ತಿಸುವುದು /
+  नृत्य करना / నాట్యం చేయడం) and are now synchronized. None had the
+  dangling "He".
 
 ### C2. Day 5, P13: which past sins are destroyed at Prapatti
 
-- **Status:** opens 20 December, 06:30 IST, so it is not yet live.
-- **Current:** "The vast store of past sins and the sins already bearing
-  fruit, up to the moment of Prapatti, are burnt away."
-- **Problem:** the sentence says without qualification that sins already
-  bearing fruit (prārabdha) are destroyed.
-  - The book divides prārabdha into two parts. The *abhyupagata* part is
-    what the Prapanna accepts to experience, and it remains until the body
-    falls. The *anabhyupagata* part is destroyed.
-  - It reads *pōya pizai* as the stored karma (sañcita), and *pugudaruvān
-    ninṟanavum* as the anabhyupagata prārabdha together with the karma yet
-    to come (āgāmi). In support it quotes Swami Deshikan's ślōka
-    "prārabdhetara-pūrva-pāpam akhilam … anabhyupagata-prārabdha-khaṇḍam".
-  - As written, our sentence would tell readers that a Prapanna's present
-    karmic experience ends at Prapatti.
-- **Proposed:** "At the moment of Prapatti the vast store of past sins is
-  burnt away, together with whatever part of the sins already bearing fruit
-  would have led to further births. Only what the Prapanna accepts to
-  experience in this body remains, and it ends when the body falls."
+- **Status:** opens 20 December, 06:30 IST. Must merge before then.
+- **Was:** "The vast store of past sins and the sins already bearing fruit,
+  up to the moment of Prapatti, are burnt away."
+- **Now:** "At the moment of Prapatti the vast store of past sins is burnt
+  away, and so is that part of the sins already bearing fruit which would
+  have been experienced in births still to come. Only what is already
+  working itself out in this present body remains, and it ends when this
+  body falls."
 - **Evidence** (visually verified):
-  - `scan-spreads-049-064.pdf`, spread 059, right, printed p.62: the three
-    karmas and the two kinds of prārabdha.
-  - Spread 060, left, p.63 (top): the word-by-word mapping and Deshikan's
-    ślōka.
-- **Category:** 1, resolves an unsupported claim. It is also partly 2, a
-  doctrinal imprecision.
-- **Note:** the proposed text does not name Swami Deshikan. If the owner
-  prefers, "as Swami Deshikan explains" may be added. Deshikan is already
-  named elsewhere in the series.
+  - Spread 059, right, p.63: the three kinds of karma. Prārabdha is of two
+    kinds. *Abhyupagata* prārabdha is what is working in the present birth;
+    it ends when this body falls. *Anabhyupagata* prārabdha is what was due
+    to be experienced in later births; Prapatti destroys it.
+  - Spread 060, left, p.64 (top): *pōya pizai* is the stored karma;
+    *pugudaruvān ninṟanavum* covers the anabhyupagata prārabdha and the
+    karma yet to come. Swami Deshikan's ślōka "prārabdhetara-pūrva-pāpam
+    akhilam … anabhyupagata-prārabdha-khaṇḍam" is quoted in support. The
+    lotus-leaf image (Chāndogya IV.14) on the same page supports the
+    following sentence of P13, which is unchanged.
+- **Nuance kept, nothing added.** An earlier proposal said "what the
+  Prapanna accepts to experience". The scan does not say the Prapanna
+  chooses, so that wording was dropped. The new text keeps only the book's
+  two points: what belongs to later births is destroyed; what is working in
+  this body remains until it falls. No name is added.
 
 ### C3. Day 25, P14: dangling last sentence
 
 - **Status:** opens 9 January.
-- **Current:** "The Āchāryas see the soul's own story in the first two lines:
-  born in the Tirumantram and raised in the Dvayam. One is truly born only
-  on the day one knows oneself to be the Lord's servant. Another inner
-  reading follows the same thread."
-- **Problem:** the last sentence announces a second reading but gives none.
-  It is very likely another leftover from removing an attribution.
-- **Proposed:** replace the last sentence with "Another reading says it more
-  simply: born of a mother's womb, one grows up in the Tirumantram."
-  Deleting the sentence is the alternative.
-- **Evidence** (visually verified): `scan-spreads-145-160.pdf`, spread 154,
-  left, printed p.252 (inner meaning). Both readings are on this page:
+- **Was:** "… One is truly born only on the day one knows oneself to be the
+  Lord's servant. Another inner reading follows the same thread."
+- **Now:** "… One is truly born only on the day one knows oneself to be the
+  Lord's servant. Another reading says it more simply: born of a mother's
+  womb, one grows up in the Tirumantram."
+- **Evidence** (visually verified): spread 154, left, p.252 (inner meaning).
+  Both readings are on this page:
   - (a) born in the Aṣṭākṣarī and raised in the Dvaya, which matches ours;
-  - (b) "athavā": born in a mother's womb, raised in the Tirumantram.
-- **Category:** 1, resolves an ambiguity.
+  - (b) "athavā …" born in a mother's womb, raised in the Tirumantram.
 
-## 4. English-only fix (incidental, not from the book)
+## 4. English-only fix (applied; not from the book)
 
-- **I1. Day 5, P7 (opens 20 December).** The sentence reads "…one who is
-  strong and clever; The newborn was clever enough…". The capital after the
-  semicolon is a leftover. Proposed: "…strong and clever. The newborn was
-  clever enough…". This does not affect the translations.
+- **I1. Day 5, P7.** "…one who is strong and clever; The newborn was clever
+  enough…" is now "…strong and clever. The newborn was clever enough…".
+  Translations unaffected.
 
-## 5. Optional additions (owner's choice; none required)
+## 5. Optional additions (owner's choice; none applied)
 
-The most useful of these, ranked:
+The most useful, ranked:
 
-1. **Structure of the thirty.** Adding this to Day 16, Day 21 or Day 26
-   would give readers a map of the whole series.
-   - Pāsurams 1–5 are surrender, 6–10 the growth of devotion and 11–15 its
-     nurture; 16–20 approach the Lord through those dear to Him (p.160,
-     spread 108, left).
-   - Pāsurams 16–20 expound "Om" of the mūla-mantra, 21–25 "namaḥ", and
-     26–30 "nārāyaṇāya" (p.211, spread 134, left, OCR only; p.252, spread
-     154, left; p.253, spread 154, right).
-   - Day 15: the three names in Pāsuram 15 (vallānai konṟānai; māṭrārai
-     māṭrazikka vallānai; māyanai) close the three groups of five
-     (pp.157–158, spreads 106R–107L).
+1. **Structure of the thirty.** Would give readers a map of the series
+   (Day 16, 21 or 26).
+   - Pāsurams 1–5 surrender, 6–10 growth of devotion, 11–15 its nurture,
+     16–20 the approach through those dear to the Lord (spread 108, left,
+     p.160; also spread 017, left, p.xxvi).
+   - Pāsurams 16–20 expound "Om", 21–25 "namaḥ", 26–30 "nārāyaṇāya"
+     (spread 134, left, p.212, now visually verified; also spread 154,
+     left–right, pp.252–253).
+   - Day 15: the three names in Pāsuram 15 close the three groups of five
+     (spreads 106 right – 107 left, pp.157–158).
 2. **Day 19, P5:** the standing lamps are five: Śruti, Smṛti,
-   Itihāsa-Purāṇa, Pāñcarātra and the words of the earlier Āchāryas (p.191,
-   spread 124, right). This fills out our "light of the Āchārya's teaching".
-3. **Day 2, P13:** the book explains *eṇṇi* (thinking "Your feet alone are
-   my refuge") as the act of surrender itself, and gives six parts of
-   Prapatti from Ahirbudhnya Saṃhitā 37.18 (p.20, spread 040, left). This is
-   useful if C1 is applied.
+   Itihāsa-Purāṇa, Pāñcarātra and the words of the earlier Āchāryas (spread
+   124, right, p.193).
+3. **Day 2, P13:** the six parts of Prapatti from Ahirbudhnya Saṃhitā 37.18
+   (spread 040, left, p.24) and *eṇṇi* as bharasamarpaṇa (spread 040,
+   right, p.25).
 4. **Day 17:** Krishna Himself gave the same three gifts as His father:
-   clothing to Draupadī, water to Bhīṣma and food that satisfied Durvāsa
-   (p.173, spread 114, left).
-5. **Day 22:** Arjuna stood at Krishna's feet at the bedside while Duryodhana
-   sat at His head; the girls likewise come "to the foot of Your bed"
-   (p.223, spread 140, left).
+   clothing to Draupadī, water to Bhīṣma, food that satisfied Durvāsa
+   (spread 114, left, p.172).
+5. **Day 22:** Arjuna stood at Krishna's feet while Duryodhana sat at His
+   head; the girls likewise come "to the foot of Your bed" (spread 140,
+   left, p.224).
 
 Lower value, recorded for completeness:
 
-- **Day 1:** Mārgaśīrṣa read as "head of the path" (p.8).
-- **Day 8:** *śiṟu vīḍu* read as kaivalya (p.88, p.92).
-- **Day 10:** Kumbhakarṇa had urged Rāvaṇa to return Sītā (p.107).
-- **Day 13:** the five daily periods (p.138–140).
-- **Day 14:** the eight flowers of ahiṃsā and the rest (p.146).
-- **Day 18:** the number eighteen (p.186).
-- **Day 23:** Kuchela forgot his request (p.238–239).
-- **Day 24:** the spear as the Āchārya's teaching (p.245).
-- **Day 27:** Sītā's necklace to Hanumān as the "honour" (p.270–271).
-- **Day 28:** the "little names" listed (p.282).
-- **Day 29:** three hours of the morning (p.287–288).
+- **Day 1:** Mārgaśīrṣa as "head of the path" (spread 032, pp.8–9).
+- **Day 8:** *śiṟu vīḍu* as kaivalya (spread 072, left, p.88; spread 074,
+  left, p.92).
+- **Day 10:** Kumbhakarṇa had urged Rāvaṇa to return Sītā (spread 081,
+  right, p.107).
+- **Day 13:** the five daily periods (spreads 097 right – 098 left,
+  pp.139–140).
+- **Day 14:** the eight flowers of ahiṃsā and the rest (spread 101, left,
+  p.146).
+- **Day 18:** the number eighteen (spread 121, right, p.187).
+- **Day 23:** Kuchela forgot his request (spreads 147 right – 148 left,
+  pp.239–240).
+- **Day 24:** the spear as the Āchārya's teaching (spread 150, right,
+  p.245).
+- **Day 27:** Sītā's necklace to Hanumān as the "honour" (spread 163,
+  pp.270–271).
+- **Day 28:** the "little names" listed (spread 167, left, p.278).
+- **Day 29:** three hours of the morning (spread 169, pp.282–283).
 
 ## 6. Distinct readings: keep ours, do not merge
 
 The book gives a different but legitimate reading in each case below. Ours
-come from our earlier commentary sources. Neither side is an error. If any
-of the book's readings is ever added, it must be set out as a separate
-reading, without being merged into ours.
+come from our other supplied sources. Neither side is an error. If any of
+the book's readings is ever added, it must be set out as a separate
+reading.
 
 - **Day 3, P12:** the four teats. Ours: Veda, Smṛti, Sāttvika Purāṇas and
-  Pāsurams. Book: Upaniṣads, Brahma Sūtras, Gītā and Bhagavad-viṣaya (p.35,
-  spread 045, right).
+  Pāsurams. Book: Upaniṣads, Brahma Sūtras, Gītā and Bhagavad-viṣaya
+  (spread 045, right, p.35).
 - **Day 9, P14:** blind, mute and deaf. The book's third term is
-  "napuṃsaka to others' wives" (p.101, spread 079, left).
+  "napuṃsaka to others' wives" (spread 079, left, p.102).
 - **Day 14, P5:** who the ascetics are. The book records three views,
-  naming Embār, Raṅgarāmānuja and Nambiyār (p.141, spread 099, right). Ours
-  stays general.
+  naming Embār, Raṅgarāmānuja and Nambiyār (spread 099, right, p.143).
 - **Day 15, P14:** our likeness of the girl is Tirumaṅgai Āzhwār. The book's
-  is a learned disciple (p.158, spread 107, left).
+  is a learned disciple (spread 107, left, p.158).
 - **Day 21, P6–P7:**
   - The generous cows: ours are Āḷavandār's disciples. The book's are the
-    twelve Āzhwārs, with Nammāzhwār as the one who owns them (pp.215–216,
-    spreads 136R–137L).
-  - *ūṭram*: the book reads it as an unfailing spring (p.213). The book
-    names Uttamur Vīrarāghavācārya on p.217. Do not import the name.
-- **Day 23, P11:** the waking lion. The book reads it as the Lord waking from
-  yoga-nidrā to create (pp.237–238). Ours reads the soul's waking.
-- **Day 26, P9:** the drum and the canopy. The book gives "namaḥ" and clear
-  knowledge (p.260, spread 158, right). Ours: praise and detachment.
-- **Day 27, P4:** "kūḍārai". The book gives five readings (pp.262–266). Ours
-  gives four kinds of people who do not come.
+    twelve Āzhwārs, with Nammāzhwār as their owner (spreads 136 right –
+    137 left, pp.217–218). The book names Uttamūr Vīrarāghavācārya in this
+    section. Do not import the name.
+  - *ūṭram*: the book reads it as an unfailing spring (spread 135, right,
+    p.215).
+- **Day 23, P11:** the waking lion as the Lord waking from yoga-nidrā to
+  create (spreads 146 right – 147 left, pp.237–238). Ours reads the soul's
+  waking.
+- **Day 26, P9:** the drum and the canopy as "namaḥ" and clear knowledge
+  (spread 158, right, p.261). Ours: praise and detachment.
+- **Day 27, P4:** "kūḍārai". The book gives five readings (spread 159,
+  right, p.263, to spread 161, pp.264–267). Ours gives four kinds of people
+  who do not come.
 
 ## 7. Confirmations (selected)
 
-The book supports our text at these points, among many others:
+- **Day 3:** Vāmana clears the spout (spread 042, right, p.29).
+- **Day 5:** the Yamunā (spreads 055 right – 056 left, pp.55–56); *tōnṟum*
+  as appearing rather than being born (spread 056, right, p.57).
+- **Day 12:** "nityāt naimittikaṃ prabalam", Lakshmaṇa, Brahma Sūtra III.4.1
+  (spread 091, left, p.126).
+- **Day 15:** the grades of admitting fault (spread 105, right, p.155;
+  spread 107, right, p.159).
+- **Day 16:** the guard's dialogue about Śūrpaṇakhā and Pūtanā (spread 111,
+  left, p.166).
+- **Day 17 (second pass):** Uṣā and Chitralekhā carried off Aniruddha
+  (spread 113, left, p.170). The facing page (spread 113, right, p.171)
+  notes that neither the Bhārata nor the Bhāgavata says Nandagopa gave
+  clothes.
+- **Day 18:** Nappinnai is Kumbha's daughter (spread 119, left, p.182);
+  Rāmānuja loved this Pāsuram (spread 118, right, p.181).
+- **Day 19:** the five qualities of the bed (spread 124, right, p.193).
+- **Day 20:** the 33 gods (spread 127, left, p.198).
+- **Day 22:** Muṇḍaka II.1.4 (spread 141, right, p.227).
+- **Day 23 (second pass):** the lion as Narasiṃha (spread 144, pp.232–233).
+- **Day 25:** Śrī Jayantī and the four-armed birth (spreads 152 right –
+  153 left, pp.249–250).
+- **Day 26:** Sītā's "one month" against Rāma's "not a moment" (spread 156,
+  right, p.257).
+- **Day 27 (second pass):** in the Kauṣītaki account, apsaras meet the freed
+  soul with garlands, clothes and jewels (spread 164, right, p.273, to
+  spread 165, left, p.274).
+- **Day 29:** the real drums offered and refused (spreads 170 right –
+  171 left, pp.285–286).
+- **Day 30:** the first Pāsuram is the Tirumantram and the last the Dvaya
+  (spread 174, left, p.292). The book glosses *vaṅgam* as ships only (same
+  page); our "both waves and ships" comes from our other sources. No
+  change.
 
-- **Day 3:** Vāmana clears the spout (p.27).
-- **Day 5:** the Yamunā, and *tōnṟum* as appearing rather than being born
-  (pp.57–58).
-- **Day 12:** "nityāt naimittikaṃ prabalam", Lakshmaṇa, and Brahma Sūtra
-  III.4.1 (p.125).
-- **Day 15:** the grades of admitting fault (pp.153, 159).
-- **Day 16:** the guard's dialogue about Śūrpaṇakhā and Pūtanā (p.168).
-- **Day 18:** Nappinnai is Kumbha's daughter, and Rāmānuja loved this
-  Pāsuram (pp.181–182).
-- **Day 19:** the five qualities of the bed (p.191).
-- **Day 20:** the 33 gods (p.198).
-- **Day 22:** Muṇḍaka II.1.4 (p.226).
-- **Day 25:** Śrī Jayantī and the four-armed birth (pp.249–250).
-- **Day 26:** Sītā's "one month" against Rāma's "not a moment" (p.258).
-- **Day 29:** the real drums offered and refused (pp.292–293).
-- **Day 30:** the first Pāsuram is the Tirumantram and the last the Dvaya,
-  and *vaṅgam* means both waves and ships (p.297; p.304).
+## 8. Āzhwār associations and Parāśara Bhaṭṭar (resolved from the supplied sources)
 
-The full working notes, day by day with spread and page, were used to build
-this report.
+The supplied ebooks (listed in `CHATGPT-REVIEW-PROMPT.md`) were read on
+18 December.
 
-## 8. Effect on ta / kn / hi / te
+1. **Two schemes, both from supplied sources.**
+   - Srimad Āṇḍavan (C. G. Balaji ebook): Pāsuram 6 wakes Poygai Āzhwār
+     (PDF p.28) and Pāsuram 7 wakes Bhūtattāzhwār (PDF p.32). These match
+     Day 6 P6 and Day 7 P13, which present it as "another tradition".
+   - Anbil Ramaswamy ebook: 6 Periyāzhwār, 7 Kulaśekhara, 8
+     Toṇḍaraḍippoḍi, 9 Tirumazhisai, 10 Pēy, 11 Bhūtattāzhwār, 12 Poygai,
+     13 Toṇḍaraḍippoḍi, 14 Tiruppāṇ, 15 Tirumaṅgai. These match Days 6–15.
+   - So the Poygai repeat (Days 6 and 12) and the Bhūtattāzhwār repeat
+     (Days 7 and 11) come from the two schemes. The posts already mark
+     Āṇḍavan's as a separate tradition.
+2. **Toṇḍaraḍippoḍi on Day 8 and Day 13.** The Anbil Ramaswamy ebook itself
+   assigns him to both Pāsuram 8 (PDF p.36: "a gOpi who is like
+   ThoNDaraDippoDi Azhwar … like a mukta jivan") and Pāsuram 13 (PDF p.56,
+   on "kaLLam tavirndu"). Our posts follow the source faithfully, and that
+   source names no Āzhwār for Nammāzhwār or Madhurakavi in this series. No
+   change.
+3. **The Hṛdayam gives no scheme.** Its preface says some read Pāsurams
+   6–15 as waking the ten Āzhwārs, but opinions differ, so it leaves the
+   scheme out (spread 005, left, p.ii).
+4. **Day 30, P8: Parāśara Bhaṭṭar.** The V. Sadagopan ebook (printed p.149,
+   PDF p.153, "Parasara Bhattar's Upadesam") attributes to Parāśara Bhaṭṭar
+   both the stuffed-calf saying ("kanRizhantha talai nAkku, thOl kanRai
+   madukka …") and the advice to recite all thirty, or at least
+   "Śiṭram śiṟugālē", or at least remember them. Day 30 P8 matches. Bhaṭṭar
+   is the classical Āchārya who wrote the Sanskrit taniyan (also in the
+   Hṛdayam, spread 024, left, p.xl, and spread 025, left, p.xlii), not a
+   modern commentator, so the 16 December naming rule does not apply. No
+   change.
 
-Settle the English first, then bring each translation into line, following
-`docs/TRANSLATION-GUIDE.md` and the glossaries.
+No unresolved issue remains from these points.
 
-| Fix | ta | kn | hi | te | Notes |
-|---|---|---|---|---|---|
-| C1, Day 2 P13 | yes | yes | yes | yes | All four currently say "dance" (ஆடுதல் / ನರ್ತಿಸುವುದು / नृत्य करना / నాట్యం చేయడం). Check also for the dangling "He". Live post: needs a deploy and OTA. |
-| C2, Day 5 P13 | yes | yes | yes | yes | Must be fixed before 20 December 06:30 IST if it is to land before release. |
-| C3, Day 25 P14 | yes | yes | yes | yes | Check each translation's equivalent of the last sentence. |
-| I1, Day 5 P7 | no | no | no | no | English only. |
+## 9. Translations
 
-- No What's New entry is affected. These are corrections, not reader-visible
-  features.
+Following `docs/TRANSLATION-GUIDE.md` and the glossaries:
+
+| Fix | ta | kn | hi | te |
+|---|---|---|---|---|
+| C1, Day 2 P13 | done | done | done | done |
+| C2, Day 5 P13 | done | done | done | done |
+| C3, Day 25 P14 | done | done | done | done |
+| I1, Day 5 P7 | not applicable | not applicable | not applicable | not applicable |
+
+- No What's New entry is affected. These are corrections.
 - The Day 2 and Day 5 social kits do not quote these sentences.
-
-## 9. Internal notes (not from the book; for the owner)
-
-1. **Āzhwār likenesses.** Day 8 P15 and Day 13 P12 both liken the girl to
-   Toṇḍaraḍippoḍi Āzhwār. Day 6 and Day 12 both name Poygai Āzhwār. The
-   owner should confirm this is deliberate.
-2. **Day 30, P8.** It names Parāśara Bhaṭṭar for the stuffed-calf saying.
-   This is a classical Āchārya, not a modern commentator, so it probably
-   falls outside the commentator-naming rule. Flagged for confirmation only.
-   The saying itself is not in this book.
+- The English drafts `day5.en.txt`, `translations/day5.en.body.txt` and
+  `day25.en.txt` were brought into line.
