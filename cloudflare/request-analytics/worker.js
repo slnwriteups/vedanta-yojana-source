@@ -73,6 +73,18 @@ const COUNTED_PATHS = new Set(["/app-version.json", "/content-manifest.json"]);
 const PING_PATH = "/_ping";
 
 /**
+ * The app's ping types and the row kind each is filed under. Android
+ * keeps the codes its installed builds already send ("app", "ad"); iOS
+ * has its own ("ios", "iosd"). Any other type is not an app row.
+ */
+const APP_KINDS = {
+  app: "app",
+  ad: "app-depth",
+  ios: "ios",
+  iosd: "ios-depth",
+};
+
+/**
  * The geography recorded for every data point: country, then the
  * approximate city and region Cloudflare derives from the connection at
  * the edge. City-level geolocation is coarse (it names the nearest
@@ -159,23 +171,24 @@ export default {
           const geo = geography(request);
           const depth = readDepth(url);
 
-          // The Android app reports the same two things the website
-          // does, from mobile/services/readingPingService.ts. Its rows
-          // are their own kinds ("app", "app-depth") rather than "web",
-          // because a screen route and a page path are different
-          // namespaces and summing them would invent a number that is
-          // neither. Every existing website query is therefore untouched
-          // by the app, and the two are counted side by side.
+          // The Android and iOS apps report the same two things the
+          // website does, from mobile/services/readingPingService.ts.
+          // Their rows are their own kinds rather than "web", because a
+          // screen route and a page path are different namespaces and
+          // summing them would invent a number that is neither; and each
+          // platform has its own kind, so Android figures stay exactly
+          // what they were and the two apps are counted side by side.
           const type = url.searchParams.get("t");
+          const kind = Object.hasOwn(APP_KINDS, type) ? APP_KINDS[type] : null;
 
-          if (type === "app" || type === "ad") {
-            const isDepth = type === "ad";
+          if (kind) {
+            const isDepth = kind.endsWith("-depth");
             // A depth value this site's own screens never send is
             // discarded rather than stored.
             if (!isDepth || depth >= 0) env.REQUEST_STATS.writeDataPoint({
               blobs: [
                 geo.country,
-                isDepth ? "app-depth" : "app",
+                kind,
                 geo.colo,
                 geo.city,
                 geo.region,
