@@ -1118,7 +1118,7 @@ whether the patch is still needed.
   exists; distribution is currently via a GitHub Release
   (`mobile-v1.0.0`) or direct Expo Go / EAS internal-distribution sharing
   (§7.6). *(Superseded: Android ships via GitHub releases with EAS
-  builds; iOS is being prepared for the App Store — see §7.6 updates.)*
+  builds; iOS is on the App Store — see §7.6 updates.)*
 - For genuine offline-first image handling at scale (230+ images),
   `mobile/README.md` identifies `expo-file-system` with on-first-use
   caching as the natural next step, not yet implemented — images are

@@ -13,7 +13,7 @@ on web and Android today.
 |---|---|
 | **Android** | [Download the latest release →](https://github.com/slnwriteups/vedanta-yojana-releases/releases) |
 | **Web** | Live at [vedantayojana.org](https://vedantayojana.org) |
-| **iOS** | Coming soon — being prepared for the App Store |
+| **iOS** | [Download on the App Store →](https://apps.apple.com/app/vedanta-yojana/id6817639347) |
 
 Before installing an Android release, see the
 [APK Verification Guide](docs/APK-VERIFICATION.md) to confirm a
@@ -487,22 +487,19 @@ Everything below reflects what is actually implemented, not planned:
 |---|---|
 | Web (any modern browser) | Live — [vedantayojana.org](https://vedantayojana.org) |
 | Android | Available — see [Latest Release](#latest-release) |
-| iOS | Not yet available — being prepared for the App Store |
+| iOS | Available — [App Store](https://apps.apple.com/app/vedanta-yojana/id6817639347) |
 
 ## Screenshots
 
 Not yet published here. The best current look at the app is to visit
 [vedantayojana.org](https://vedantayojana.org) directly, or install the
-latest Android release.
+latest Android release or the iOS app.
 
 ## Roadmap
 
 **Current**
 - 108 Divya Desams, digital library, offline Pasurams, search,
-  Panchangam, multilingual support — all live today on web and Android
-
-**In Development**
-- iOS release on the App Store
+  Panchangam, multilingual support — all live today on web, Android and iOS
 
 **Future**
 - Additional books added to the digital library
@@ -619,7 +616,7 @@ app updates both require connectivity. See
 |---|---|---|
 | Framework | Next.js (`output: "export"`, fully static) | Expo (React Native) |
 | Status | **co-equal target — full feature parity** | **co-equal target — full feature parity** |
-| Deploy | GitHub Pages, auto-deploys from `main` | Android: [GitHub Releases](#latest-release) (APK) plus over-the-air updates, GitHub only; iOS: App Store (in preparation) |
+| Deploy | GitHub Pages, auto-deploys from `main` | Android: [GitHub Releases](#latest-release) (APK) plus over-the-air updates, GitHub only; iOS: [App Store](https://apps.apple.com/app/vedanta-yojana/id6817639347) plus over-the-air updates |
 | Detail | — | see `mobile/README.md` |
 
 Both runtimes now carry the same feature set: content translation
