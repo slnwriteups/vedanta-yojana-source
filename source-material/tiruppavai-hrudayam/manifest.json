@@ -1,0 +1,93 @@
+{
+  "source_name": "TiruppavaiHrudayam.pdf",
+  "source_bytes": 165936502,
+  "source_sha256": "5395265cec945969841fc3e87a332e74765d9898f0b68d619bf395737144011a",
+  "pdf_spreads": 186,
+  "derivative": "220 dpi grayscale rendered, threshold 185 to 1-bit PNG; original bad text layer omitted. Split into 16-spread parts. Original remains in user Library.",
+  "parts": [
+    {
+      "file": "scan-spreads-001-016.pdf",
+      "first_spread": 1,
+      "last_spread": 16,
+      "bytes": 1515291,
+      "sha256": "a1d930158f1c8f4cf3951648dc92e45d2021249de1d588ef61286c9d59cdc934"
+    },
+    {
+      "file": "scan-spreads-017-032.pdf",
+      "first_spread": 17,
+      "last_spread": 32,
+      "bytes": 1912765,
+      "sha256": "7b0d583b29048ca547413028ca23d5ea605537c8962916775b0c435dc7c21756"
+    },
+    {
+      "file": "scan-spreads-033-048.pdf",
+      "first_spread": 33,
+      "last_spread": 48,
+      "bytes": 1892501,
+      "sha256": "5b349342d16026c764af282b7c9d089ff410f8d6e2c70e9da67d5699f6eff120"
+    },
+    {
+      "file": "scan-spreads-049-064.pdf",
+      "first_spread": 49,
+      "last_spread": 64,
+      "bytes": 1902096,
+      "sha256": "126813a818338db445da2a74eae4e16d9be6ba2248b7e0f903592e87c960a2ef"
+    },
+    {
+      "file": "scan-spreads-065-080.pdf",
+      "first_spread": 65,
+      "last_spread": 80,
+      "bytes": 1928907,
+      "sha256": "132f5852db7b2565014b6c3e5e3be0fae9cef4e818809a49e3c7ca397a01f2a5"
+    },
+    {
+      "file": "scan-spreads-081-096.pdf",
+      "first_spread": 81,
+      "last_spread": 96,
+      "bytes": 1988729,
+      "sha256": "994f6b94f72c9c0c7e22c26063cd4ee92cd0ccc459eafcaca89e0868c3250275"
+    },
+    {
+      "file": "scan-spreads-097-112.pdf",
+      "first_spread": 97,
+      "last_spread": 112,
+      "bytes": 1938710,
+      "sha256": "08fa2cfa67ba1e3f02e5f75436e86f1b7c55f24d70d20db784449cb70c208025"
+    },
+    {
+      "file": "scan-spreads-113-128.pdf",
+      "first_spread": 113,
+      "last_spread": 128,
+      "bytes": 2074916,
+      "sha256": "0fc47c1801c6ccc8946f08faf9aef06720e149d51c0f3215a0aad0a9f4529226"
+    },
+    {
+      "file": "scan-spreads-129-144.pdf",
+      "first_spread": 129,
+      "last_spread": 144,
+      "bytes": 2072255,
+      "sha256": "052251b297c7df173a24b8b823de530b355bd3456a236ce6a315d96c2ce3e80a"
+    },
+    {
+      "file": "scan-spreads-145-160.pdf",
+      "first_spread": 145,
+      "last_spread": 160,
+      "bytes": 1995267,
+      "sha256": "7f277d70cdf58fe2b2f4b9e02802a1f274039a5abacb8ffda1a5de3b863133ac"
+    },
+    {
+      "file": "scan-spreads-161-176.pdf",
+      "first_spread": 161,
+      "last_spread": 176,
+      "bytes": 2171624,
+      "sha256": "e906cc16b5d07de0c2b37f5aad19e1770bfe6613ab0457e277137baabfbf743e"
+    },
+    {
+      "file": "scan-spreads-177-186.pdf",
+      "first_spread": 177,
+      "last_spread": 186,
+      "bytes": 980426,
+      "sha256": "42b6c276b3aae39e5db2aa9f61494cd23d56d6392bc49bf668c34cabb999b1a6"
+    }
+  ]
+}
