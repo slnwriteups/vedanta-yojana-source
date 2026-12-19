@@ -1,6 +1,6 @@
 # Review sheet: Day 11: Kaṟṟu Kaṟavai  (publishAt 2026-12-26T06:30:00+05:30, status published)
 
-Status: incorporated locally in the chapter file on `claude/happy-edison-hcr0zg`. Not committed, pushed or published.
+Status: incorporated in the chapter file on the working branch `claude/happy-edison-hcr0zg`. Not merged, deployed or published.
 
 ## Matters for your approval
 

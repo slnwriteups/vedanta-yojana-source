@@ -35,7 +35,7 @@ varuttamum tīrndu magizndēlōr em pāvāy"
 
 [P13] "Varuttamum tīrndu magizndu", our sorrow will end and we will rejoice. Both are asked for: the end of sorrow and the gaining of joy.
 
-[P14] The Āchāryas see the soul's own story in the first two lines: born in the Tirumantram and raised in the Dvayam. One is truly born only on the day one knows oneself to be the Lord's servant. Another reading says it more simply: born of a mother's womb, one grows up in the Tirumantram.
+[P14] The Āchāryas see the soul's own story in the first two lines: born in the Tirumantram and raised in the Dvayam. One is truly born only on the day one knows oneself to be the Lord's servant. Another inner reading follows the same thread.
 
 [P15] Tomorrow the girls tell Krishna exactly what they need for the vow: conches like His own Pāñchajanya, great drums, singers of His blessing, lamps, a flag and a canopy.
 

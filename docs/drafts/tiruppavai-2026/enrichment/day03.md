@@ -1,6 +1,6 @@
 # Day 3: Ōṅgi Ulagaḷanda  (publishAt 2026-12-18T06:30:00+05:30, status published)
 
-Baseline: `base/day03.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day03.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 

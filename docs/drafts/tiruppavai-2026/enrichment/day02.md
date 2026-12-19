@@ -1,6 +1,6 @@
 # Day 2: Vaiyattu Vāzhvīrgāl  (publishAt 2026-12-17T06:30:00+05:30, status published)
 
-Baseline: `base/day02.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day02.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 
@@ -47,7 +47,7 @@ uyyumāṟeṇṇi ugandēlōr em pāvāy"
 
 [P12] "Uyyumāṟeṇṇi ugandu", thinking of the way to be saved, and rejoicing. Unlike the sacrifice of Indrajit, undertaken to destroy life, this vow is undertaken to be saved.
 
-▶ [P13] There are six things to be done in this Pāsuram: to sing of His feet, to bathe, to give "aiyam", to give "piccai", to think of the way to be saved and to rejoice. There are six things to be given up: ghee, milk, kohl, flowers in the hair, what must not be done, and harmful words. The Āchāryas see in this one verse all five parts of Prapatti. The things the girls resolve to do are the resolve to do what pleases the Lord, Ānukūlya Saṅkalpam. The things they give up are the giving up of what displeases Him, Prātikūlya Varjanam. "Ugandu", rejoicing, is the great faith that the Lord will never abandon those who surrender to Him, Mahāvishvāsam. "Aiyam" is read as the sense of having nothing of one's own to offer, Ākiñchanyam. And "piccai", begging, is the plea to be saved, Goptṛtva Varaṇam. [[In another reading, "aiyam" is the greatness of the Lord and "piccai" the greatness of His devotees, and both are to be shared with others, as far as one has learned them.]]
+▶ [P13] There are six things to be done in this Pāsuram: to dance, to sing, to bathe, to give "aiyam", to give "piccai" and to rejoice. He counts six things to be given up: ghee, milk, kohl, flowers in the hair, what must not be done, and harmful words. The Āchāryas see in this one verse all five parts of Prapatti. The things the girls resolve to do are the resolve to do what pleases the Lord, Ānukūlya Saṅkalpam. The things they give up are the giving up of what displeases Him, Prātikūlya Varjanam. "Ugandu", rejoicing, is the great faith that the Lord will never abandon those who surrender to Him, Mahāvishvāsam. "Aiyam" is read as the sense of having nothing of one's own to offer, Ākiñchanyam. And "piccai", begging, is the plea to be saved, Goptṛtva Varaṇam. [[In another reading, "aiyam" is the greatness of the Lord and "piccai" the greatness of His devotees, and both are to be shared with others, as far as one has learned them.]]
 
 [P14] A thread runs through the opening Pāsurams. In the first, Āṇḍāl celebrates the Tirumantram, Nārāyaṇa as the one Lord, the one refuge and the one goal. In the second she turns to the Dvaya Mantram, surrender at His feet, and to the life that follows it. Tomorrow she will speak of the Lord who measured the worlds.
 
@@ -63,6 +63,6 @@ uyyumāṟeṇṇi ugandēlōr em pāvāy"
 
 ## Notes for the owner
 
-- Day 2 is already published (17 December), and the base is the relaxed-allen text with the Hṛdayam corrections. These additions would change a live post; please say whether you want that.
+- Day 2 is already published (17 December). These additions would change a live post; please say whether you want that.
 - 2-2: the Dīpikai also quotes a Sanskrit line that I could not read cleanly on the scan; it is not used.
 - Not in the report, but on PDF 44: the Dīpikai's own inner reading of kohl as Jñāna Yoga and flowers as Bhakti Yoga, which the girls will not take up as their own means. Not added; tell me if you want it.

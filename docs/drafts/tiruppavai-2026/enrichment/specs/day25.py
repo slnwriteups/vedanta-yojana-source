@@ -22,5 +22,4 @@ LEDGER="""
 | 25-5 | 146–147 / 145–146 | Devakī's wedding journey; Balarāma's transfer; exchange with Yasoda's daughter | Knowledge base | Not in post | — |
 """
 NOTES="""
-- **Separate open item:** the 18 December handoff flags P14's second reading ("born of a mother's womb, one grows up in the Tirumantram") as coming from the paused Hṛdayam. I did not touch P14. The Dīpikai pages for Day 25 (PDF 146–150) have no inner reading of these lines that I could see, so they do not settle it.
 """

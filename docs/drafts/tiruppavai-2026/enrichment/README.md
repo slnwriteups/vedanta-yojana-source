@@ -2,7 +2,7 @@
 
 Internal working folder, not reader-facing. Nothing here is committed or published without the owner's approval.
 
-- `base/dayNN.md`: the English body of each chapter as it stands on `claude/relaxed-allen-brczay` (head ba2b48f), split into numbered paragraphs (P0 = first). This matches the paragraph numbering in the ChatGPT report.
+- `base/dayNN.md`: the English body of each chapter as it stands on main (41b3a89), split into numbered paragraphs (P0 = first). This matches the paragraph numbering in the ChatGPT report.
 - `dayNN.md`: for each day, the incorporation plan, the enriched English draft and the ledger entries.
   - In the draft, `[[ … ]]` marks added or changed wording. `▶` marks a paragraph that is new or changed. `[Pn]` labels keep the baseline numbering; a new paragraph is labelled `[Pn+]`.
   - Strip the markers to get the reader text: `python3 strip.py dayNN.md`.

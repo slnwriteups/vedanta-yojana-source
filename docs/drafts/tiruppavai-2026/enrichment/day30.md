@@ -1,6 +1,6 @@
 # Day 30: Vaṅgak Kaḍal Kaḍainda  (publishAt 2027-01-14T06:30:00+05:30, status published)
 
-Baseline: `base/day30.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day30.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 

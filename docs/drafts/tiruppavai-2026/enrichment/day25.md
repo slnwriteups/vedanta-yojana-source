@@ -1,6 +1,6 @@
 # Day 25: Orutti Maganāy  (publishAt 2027-01-09T06:30:00+05:30, status published)
 
-Baseline: `base/day25.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day25.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 
@@ -49,7 +49,7 @@ varuttamum tīrndu magizndēlōr em pāvāy"
 
 [P13] "Varuttamum tīrndu magizndu", our sorrow will end and we will rejoice. Both are asked for: the end of sorrow and the gaining of joy.
 
-[P14] The Āchāryas see the soul's own story in the first two lines: born in the Tirumantram and raised in the Dvayam. One is truly born only on the day one knows oneself to be the Lord's servant. Another reading says it more simply: born of a mother's womb, one grows up in the Tirumantram.
+[P14] The Āchāryas see the soul's own story in the first two lines: born in the Tirumantram and raised in the Dvayam. One is truly born only on the day one knows oneself to be the Lord's servant. Another inner reading follows the same thread.
 
 [P15] Tomorrow the girls tell Krishna exactly what they need for the vow: conches like His own Pāñchajanya, great drums, singers of His blessing, lamps, a flag and a canopy.
 
@@ -65,4 +65,4 @@ varuttamum tīrndu magizndēlōr em pāvāy"
 
 ## Notes for the owner
 
-- **Separate open item:** the 18 December handoff flags P14's second reading ("born of a mother's womb, one grows up in the Tirumantram") as coming from the paused Hṛdayam. I did not touch P14. The Dīpikai pages for Day 25 (PDF 146–150) have no inner reading of these lines that I could see, so they do not settle it.
+

@@ -1,6 +1,6 @@
 # Day 28: Kaṟavaigaḷ Pin Śenṟu  (publishAt 2027-01-12T06:30:00+05:30, status published)
 
-Baseline: `base/day28.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day28.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 

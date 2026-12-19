@@ -1,6 +1,6 @@
 # Day 27: Kūḍārai Vellum  (publishAt 2027-01-11T06:30:00+05:30, status published)
 
-Baseline: `base/day27.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day27.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 

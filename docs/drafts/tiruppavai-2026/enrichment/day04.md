@@ -1,6 +1,6 @@
 # Day 4: Āzhi Mazhai Kaṇṇā  (publishAt 2026-12-19T06:30:00+05:30, status published)
 
-Baseline: `base/day04.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day04.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 

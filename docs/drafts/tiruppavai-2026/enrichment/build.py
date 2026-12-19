@@ -29,7 +29,7 @@ for P in sorted(paras):
 draft='\n\n'.join(out)
 doc=f"""{title}
 
-Baseline: `base/day{d}.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day{d}.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 

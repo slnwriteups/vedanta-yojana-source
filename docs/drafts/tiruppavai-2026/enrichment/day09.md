@@ -1,6 +1,6 @@
 # Day 9: Tūmaṇi Māḍattu  (publishAt 2026-12-24T06:30:00+05:30, status published)
 
-Baseline: `base/day09.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day09.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 

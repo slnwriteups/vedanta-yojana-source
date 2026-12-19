@@ -10,7 +10,7 @@ def where(op):
     k,P=op[0],op[1]
     return {'end':f'End of P{P}','after':f'P{P}, after "{op[2][:60]}"','new':f'New paragraph after P{P}','replace':f'P{P}, replacing text'}[k]
 L=[f"# Review sheet: {title}","",
-"Status: incorporated locally in the chapter file on `claude/happy-edison-hcr0zg`. Not committed, pushed or published.","",
+"Status: incorporated in the chapter file on the working branch `claude/happy-edison-hcr0zg`. Not merged, deployed or published.","",
 "## Matters for your approval",""]+[f"{i}. {m}" for i,m in enumerate(N['MATTERS'],1)]+["",
 "## Source references","",S['LEDGER'].strip(),"",
 "## Additions in all five languages",""]

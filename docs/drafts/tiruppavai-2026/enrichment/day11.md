@@ -1,6 +1,6 @@
 # Day 11: Kaṟṟu Kaṟavai  (publishAt 2026-12-26T06:30:00+05:30, status published)
 
-Baseline: `base/day11.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day11.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 

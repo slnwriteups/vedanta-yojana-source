@@ -1,6 +1,6 @@
 # Review sheet: Day 12: Kanaittiḷam Kaṟṟerumai  (publishAt 2026-12-27T06:30:00+05:30, status published)
 
-Status: incorporated locally in the chapter file on `claude/happy-edison-hcr0zg`. Not committed, pushed or published.
+Status: incorporated in the chapter file on the working branch `claude/happy-edison-hcr0zg`. Not merged, deployed or published.
 
 ## Matters for your approval
 
@@ -60,7 +60,7 @@ Status: incorporated locally in the chapter file on `claude/happy-edison-hcr0zg`
 
 **Tamil:** இதை இன்னொரு விதமாகவும் கொள்ளலாம். நான்காம் பாசுரத்தில் சிறுமியர் மழைக்குத் தலைவனை மழை பெய்யும்படி பணித்தார்கள்; அவர்கள் கட்டளைப்படியே அவன் பெய்யும் அதே மழை, இவள் வாசலைப் பற்றி நிற்கும் அவர்கள் தலையிலேயே விழுகிறது.
 
-**Kannada:** ಇದನ್ನು ಇನ್ನೊಂದು ರೀತಿಯಲ್ಲೂ ಅರ್ಥೈಸಬಹುದು. ನಾಲ್ಕನೆಯ ಪಾಶುರದಲ್ಲಿ ಹುಡುಗಿಯರು ಮಳೆಯ ಒಡೆಯನಿಗೆ ಮಳೆ ಸುರಿಸುವಂತೆ ಆಜ್ಞಾಪಿಸಿದರು; ಅವರ ಆಜ್ಞೆಯಂತೆ ಅವನು ಸುರಿಸುವ ಅದೇ ಮಳೆ, ಇವಳ ಬಾಗಿಲನ್ನು ಹಿಡಿದು ನಿಂತಿರುವ ಅವರ ತಲೆಯ ಮೇಲೆಯೇ ಬೀಳುತ್ತಿದೆ.
+**Kannada:** ಇದನ್ನು ಇನ್ನೊಂದು ರೀತಿಯಲ್ಲೂ ಅರ್ಥೈಸಬಹುದು. ನಾಲ್ಕನೆಯ ಪಾಸುರದಲ್ಲಿ ಹುಡುಗಿಯರು ಮಳೆಯ ಒಡೆಯನಿಗೆ ಮಳೆ ಸುರಿಸುವಂತೆ ಆಜ್ಞಾಪಿಸಿದರು; ಅವರ ಆಜ್ಞೆಯಂತೆ ಅವನು ಸುರಿಸುವ ಅದೇ ಮಳೆ, ಇವಳ ಬಾಗಿಲನ್ನು ಹಿಡಿದು ನಿಂತಿರುವ ಅವರ ತಲೆಯ ಮೇಲೆಯೇ ಬೀಳುತ್ತಿದೆ.
 
 **Hindi:** इसे एक और ढंग से भी समझा जा सकता है। चौथे पासुरम् में कन्याओं ने वर्षा के स्वामी को बरसने की आज्ञा दी थी; अब उन्हीं की आज्ञा मानकर वही वर्षा उसके द्वार को थामे खड़ी कन्याओं के सिर पर गिर रही है।
 

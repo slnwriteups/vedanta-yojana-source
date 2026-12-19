@@ -1,6 +1,6 @@
 # Day 22: Aṅgaṇ Mā Ñālattaraśar  (publishAt 2027-01-06T06:30:00+05:30, status published)
 
-Baseline: `base/day22.md` (claude/relaxed-allen-brczay @ ba2b48f). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
+Baseline: `base/day22.md` (main @ 41b3a89). Markers: `[[…]]` added wording, `▶` changed or new paragraph.
 
 ## Incorporation plan
 

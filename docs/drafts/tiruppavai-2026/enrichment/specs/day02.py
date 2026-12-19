@@ -24,7 +24,7 @@ LEDGER="""
 | 2-5 | 44 / 43 | "ஐயமாவது-பகவத் வைபவம்; பிச்சையாவது-பாகவத வைபவம்; இவையிரண்டையும் தானறிந்த வளவும் பிறர்க்கு உபதேசிக்கவேண்டு மென்கிறது" | Distinct inner reading | End of P13 | Giving widened to sharing knowledge of the Lord and His devotees |
 """
 NOTES="""
-- Day 2 is already published (17 December), and the base is the relaxed-allen text with the Hṛdayam corrections. These additions would change a live post; please say whether you want that.
+- Day 2 is already published (17 December). These additions would change a live post; please say whether you want that.
 - 2-2: the Dīpikai also quotes a Sanskrit line that I could not read cleanly on the scan; it is not used.
 - Not in the report, but on PDF 44: the Dīpikai's own inner reading of kohl as Jñāna Yoga and flowers as Bhakti Yoga, which the girls will not take up as their own means. Not added; tell me if you want it.
 """
