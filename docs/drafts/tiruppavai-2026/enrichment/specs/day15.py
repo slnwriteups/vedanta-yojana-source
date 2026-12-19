@@ -1,6 +1,6 @@
 OPS=[
-('end',0,"In the nine verses before this, the replies of the girls inside are not in the Pāsuram; the commentators supply them. Here Āṇḍāl gives both voices herself: the first line belongs to the girls outside, the second to the girl within, and so on in turn. An old commentary pairs this verse with the twenty-ninth: that one shows how to stand before the Lord, and this one how to live among His devotees."),
-('after',11,"\"Pōndār pōndeṇṇikkoḻ\", they have; come out and count them.","The girls have a reason of their own for asking. If she counts them, each one of them will be seen by her, called by her name, touched by her finger as she counts, and kept close to her until all five lakh girls of the village have been counted."),
+('end',0,"In the nine verses before this, the replies of the girls inside are not in the Pāsuram; the commentators supply them. Here Āṇḍāl gives both voices herself: the first line belongs to the girls outside, the second to the girl within, and so on in turn, until the girls outside close the song. An old commentary pairs this verse with the twenty-ninth: that one shows how to stand before the Lord, and this one how to live among His devotees."),
+('after',11,"\"Pōndār pōndeṇṇikkoḻ\", they have; come out and count them.","The girls have reasons of their own for asking. If she counts them, each one will be seen by her, called by name, touched by her finger as she counts, and will enjoy her company, never parted from her, until all five lakh girls of the village have been counted."),
 ]
 PLAN="""
 | Item | Decision | Placement |

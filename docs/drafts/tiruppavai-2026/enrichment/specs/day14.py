@@ -1,7 +1,7 @@
 OPS=[
-('end',4,"Standing outside, they cannot see into her garden; they know what has happened in her pond from what they have seen in all the others. And they say \"your\" garden, not the fond \"our garden\" they would usually say: a small sign that they are cross with her."),
+('end',4,"Standing outside, they cannot see into her garden; they know what has happened in her pond from what they have seen in all the others. And they say \"your\" garden, not the fond \"our garden\" they would use as close friends: a small sign that they are cross with her."),
 ('after',5,"it is the hour when those in the monastic order bathe and begin their worship.","She has an answer to that too: devotees wholly given to the Lord are at His worship at every hour, so their going to worship proves nothing about the dawn."),
-('end',10,"Yet at His birth Devakī, afraid, begged Him to hide the conch and discus in a world full of asuras, and He did. How, then, do the girls see them in His hands? He hid them only from those who hated Him; from those who love Him He hides nothing. So Yasoda, in Periyāzhwār's verses, calls the women of the village to come and see her child's palms, where the discus and conch shine."),
+('end',10,"Yet at His birth Devakī, afraid, begged Him to hide the conch and discus in a world full of asuras, and He did. How, then, can the girls sing of Him as holding them? He hid them only from those who hated Him; to those who love Him they still appear. So Yasoda, in a verse of Periyāzhwār, calls the women of the village to come and see her child's palms, where the discus and conch shine."),
 ]
 PLAN="""
 | Item | Decision | Placement |
