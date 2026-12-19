@@ -189,6 +189,9 @@ Nityasūri = ನಿತ್ಯಸೂರಿ
 Vaibhavam = ವೈಭವಂ (book/part titles)
 Mudal Āzhwārs = ಮುದಲಾಳ್ವಾರರು
 Tirumazhisai Āzhwār = ತಿರುಮೞಿಸೈ ಆಳ್ವಾರ್
+Tirumazhisai Pirān = ತಿರುಮೞಿಸೈ ಪಿರಾನ್
+Emperumānār (Sri Rāmānuja) = ಎಂಪೆರುಮಾನಾರ್
+aruḷmāri (Tirumangai Āzhwār, "rain of grace") = ಅರುಳ್ಮಾರಿ
 Tondaraḍippoḍi Āzhwār = ತೊಂಡರಡಿಪ್ಪೊಡಿ ಆಳ್ವಾರ್
 Periyāzhwār = ಪೆರಿಯಾಳ್ವಾರ್
 Nam Āzhwār / Madhurakavi Āzhwār = ನಮ್ಮಾಳ್ವಾರ್ / ಮಧುರಕವಿ ಆಳ್ವಾರ್
@@ -635,3 +638,11 @@ Tamil Saṅgam = ತಮಿಳು ಸಂಗಮ
 Pañchavaṭī = ಪಂಚವಟಿ
 Pongal pānai = ಪೊಂಗಲ್ ಪಾನೈ
 Kaṇuppiḍi = ಕಣುಪ್ಪಿಡಿ
+
+# Tiruppāvai enrichment (Dīpikai additions), December 2026
+Śatrughna = ಶತ್ರುಘ್ನ
+Siddhāśrama (Vāmana's hermitage) = ಸಿದ್ಧಾಶ್ರಮ
+Tamas = ತಮಸ್ಸು
+Ananta (Ādiśeṣa, one of the eternally free) = ಅನಂತ
+Tolaivillimaṅgalam = ತೊಲೈವಿಲ್ಲಿಮಂಗಲ
+the liberated / the eternally free = ಮುಕ್ತರು / ನಿತ್ಯಮುಕ್ತರು

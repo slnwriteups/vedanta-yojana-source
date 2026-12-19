@@ -194,6 +194,9 @@ Nityasūri = नित्यसूरि
 Vaibhavam = वैभवम्
 Mudal Āzhwārs = मुदल् आळ्वार्
 Tirumazhisai Āzhwār = तिरुमऴिसै आळ्वार्
+Tirumazhisai Pirān = तिरुमऴिसै पिरान्
+Emperumānār (Sri Rāmānuja) = एम्पेरुमानार्
+aruḷmāri (Tirumangai Āzhwār, "rain of grace") = अरुळ्मारि
 Tondaraḍippoḍi Āzhwār = तोण्डरडिप्पोडि आळ्वार्
 Periyāzhwār = पेरियाळ्वार्
 Nam Āzhwār / Madhurakavi Āzhwār = नम्माळ्वार् / मधुरकवि आळ्वार्
@@ -685,3 +688,11 @@ Tamil Saṅgam = तमिऴ् संगम
 Pañchavaṭī = पंचवटी
 Pongal pānai = पोंगल पानै
 Kaṇuppiḍi = कणुप्पिडि
+
+# Tiruppāvai enrichment (Dīpikai additions), December 2026
+Śatrughna = शत्रुघ्न
+Siddhāśrama (Vāmana's hermitage) = सिद्धाश्रम
+Tamas = तमस्
+Ananta (Ādiśeṣa, one of the eternally free) = अनन्त
+Tolaivillimaṅgalam = तोलैविल्लिमंगलम्
+the liberated / the eternally free = मुक्त / नित्यमुक्त

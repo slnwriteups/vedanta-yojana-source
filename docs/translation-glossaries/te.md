@@ -184,6 +184,9 @@ Nityasūri = నిత్యసూరి (pl. నిత్యసూరులు)
 Vaibhavam = వైభవం
 Mudal Āzhwārs = ముదల్ ఆళ్వార్లు
 Tirumazhisai Āzhwār = తిరుమళిశై ఆళ్వార్
+Tirumazhisai Pirān = తిరుమళిశై పిరాన్
+Emperumānār (Sri Rāmānuja) = ఎంపెరుమానార్
+aruḷmāri (Tirumangai Āzhwār, "rain of grace") = అరుళ్మారి
 Tondaraḍippoḍi Āzhwār = తొండరడిప్పొడి ఆళ్వార్
 Periyāzhwār = పెరియాళ్వార్
 Nam Āzhwār / Madhurakavi Āzhwār = నమ్ ఆళ్వార్ / మధురకవి ఆళ్వార్
@@ -564,3 +567,11 @@ Tamil Saṅgam = తమిళ సంగమం
 Pañchavaṭī = పంచవటి
 Pongal pānai = పొంగల్ పానై
 Kaṇuppiḍi = కణుప్పిడి
+
+# Tiruppāvai enrichment (Dīpikai additions), December 2026
+Śatrughna = శత్రుఘ్నుడు
+Siddhāśrama (Vāmana's hermitage) = సిద్ధాశ్రమం
+Tamas = తమస్సు
+Ananta (Ādiśeṣa, one of the eternally free) = అనంతుడు
+Tolaivillimaṅgalam = తొలైవిల్లిమంగళం
+the liberated / the eternally free = ముక్తులు / నిత్యముక్తులు

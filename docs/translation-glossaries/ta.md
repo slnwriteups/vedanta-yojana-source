@@ -220,6 +220,9 @@ Poigai Āzhwār = பொய்கை ஆழ்வார்
 Bhūthath Āzhwār = பூதத்தாழ்வார்
 Pey Āzhwār = பேயாழ்வார்
 Tirumazhisai Āzhwār = திருமழிசை ஆழ்வார்
+Tirumazhisai Pirān = திருமழிசைப் பிரான்
+Emperumānār (Sri Rāmānuja) = எம்பெருமானார்
+aruḷmāri (Tirumangai Āzhwār, "rain of grace") = அருள்மாரி
 Tondaraḍippoḍi Āzhwār = தொண்டரடிப்பொடி ஆழ்வார்
 Vipra Nārāyaṇa = விப்ர நாராயணர்
 Tiruppāṇ Āzhwār = திருப்பாணாழ்வார்
@@ -670,3 +673,11 @@ Tamil Saṅgam = தமிழ்ச் சங்க
 Pañchavaṭī = பஞ்சவடி
 Pongal pānai = பொங்கல் பானை
 Kaṇuppiḍi = கணுப்பிடி
+
+# Tiruppāvai enrichment (Dīpikai additions), December 2026
+Śatrughna = சத்ருக்னன்
+Siddhāśrama (Vāmana's hermitage) = சித்தாசிரமம்
+Tamas = தமஸ்
+Ananta (Ādiśeṣa, one of the eternally free) = அனந்தன்
+Tolaivillimaṅgalam = தொலைவில்லிமங்கலம்
+the liberated / the eternally free = முக்தர்கள் / நித்யமுக்தர்கள்
