@@ -11,3 +11,10 @@ Internal working folder, not reader-facing. Nothing here is committed or publish
 Source: Sri P. B. Aṇṇaṅgarāchāriar Swami, *Tiruppāvai Divyārtha Dīpikai* (Madras, 1915), scan as uploaded (171 PDF pages). Every Tamil anchor in the ledger was read on the rendered scan, not taken from OCR.
 
 Attribution: per the owner's directions of 16 and 18 December 2026, additions from the Dīpikai are written as unattributed paraphrase. The source is named only in this folder.
+
+## Owner direction, 19 December 2026: live versions are the base
+
+The live Day 4 (merged from PR #269) is the base, and replaces this folder's
+Day 4 draft; `check.py 4` no longer applies. Before working on any day, check
+`origin/main`: if that day's enrichment is already merged there, it is the
+base, and only further Dīpikai additions go on top of it.
