@@ -20,11 +20,13 @@ import { releasedOnly } from "../../content-lib/release.ts";
 // Sitemap
 // ---------------------------------------------------------------------------
 
-test("sitemap includes exactly the expected public-route counts: 6 static + 107 Divya Desams + 5 books and 4 blogs + 449 chapters and posts (plus the Tiruppāvai posts already open) + 1 Knowledge", () => {
+test("sitemap includes exactly the expected public-route counts: 6 static + 107 Divya Desams + 5 books and 5 blogs + 449 chapters and posts (plus the Tiruppāvai and Gītā posts already open) + 1 Knowledge", () => {
   const entries = buildSitemapEntries();
   // Mārgazhi Thingalil Tiruppāvai posts open one a day (publishAt); the sitemap lists only open ones.
   const tiruppavaiOpen = releasedOnly(loadChapters("margazhi-thingalil-tiruppavai"), Date.now()).length;
-  assert.equal(entries.length, 6 + 107 + (5 + 4) + (66 + 75 + 33 + 70 + (38 + 15 + 7 + 6 + 12 + 11) + 116 + tiruppavaiOpen) + 1);
+  // Srimad Bhagavad Gītā blog: its Gītā Jayantī post opens on 20 December 2026 (publishAt).
+  const gitaOpen = releasedOnly(loadChapters("srimad-bhagavad-gita"), Date.now()).length;
+  assert.equal(entries.length, 6 + 107 + (5 + 5) + (66 + 75 + 33 + 70 + (38 + 15 + 7 + 6 + 12 + 11) + 116 + tiruppavaiOpen + gitaOpen) + 1);
 });
 
 test("sitemap excludes Page150, known gaps, and arbitrary search-query URLs", () => {

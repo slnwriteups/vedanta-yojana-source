@@ -1,0 +1,17 @@
+{
+  "slug": "srimad-bhagavad-gita",
+  "title": "Srimad Bhagavad Gītā",
+  "author": "Vishnu Sreenivas",
+  "description": "The Bhagavad Gītā as our Āchāryas teach it: Swami Āḷavandār, Swami Rāmānuja and Swami Deshikan.",
+  "kind": "blog",
+  "status": "published",
+  "migration": {
+    "sourcePageId": "upload:srimad-bhagavad-gita",
+    "extractionConfidence": "high",
+    "needsReview": false
+  },
+  "chapterOrder": [
+    "gita-jayanti"
+  ],
+  "resources": []
+}

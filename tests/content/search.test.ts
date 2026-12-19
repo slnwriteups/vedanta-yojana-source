@@ -34,6 +34,7 @@ const corpus = buildSearchCorpus();
 // Mārgazhi Thingalil Tiruppāvai posts open one a day (publishAt), and the
 // corpus holds only those already open, so this count grows through the month.
 const tiruppavaiOpen = releasedOnly(loadChapters("margazhi-thingalil-tiruppavai"), Date.now()).length;
+const gitaOpen = releasedOnly(loadChapters("srimad-bhagavad-gita"), Date.now()).length;
 
 // ---------------------------------------------------------------------------
 // CORPUS (1-7)
@@ -47,7 +48,7 @@ test("2: the Book is searchable", () => {
   // Library entries are all "book" documents: the 4 books plus the 3 blog
   // series (Book.kind "blog"), which are searched the same way.
   const books = corpus.filter((d) => d.type === "book");
-  assert.equal(books.length, 5 + 4);
+  assert.equal(books.length, 5 + 5);
   assert.ok(books.some((b) => b.title === "Sri Vishnu Sahasranaama Anubhavam"));
   assert.ok(books.some((b) => b.title === "Nityasūri Vaibhavam"));
   assert.ok(books.some((b) => b.title === "Āzhwār Vaibhavam"));
@@ -86,7 +87,7 @@ test("4: the Knowledge record is searchable", () => {
 });
 
 test("5: Page150 is not included -- exact corpus size, no href/title referencing it", () => {
-  assert.equal(corpus.length, 107 + (5 + 4) + (66 + 75 + 33 + 70 + (38 + 15 + 7 + 6 + 12 + 11) + 116 + tiruppavaiOpen) + 1);
+  assert.equal(corpus.length, 107 + (5 + 5) + (66 + 75 + 33 + 70 + (38 + 15 + 7 + 6 + 12 + 11) + 116 + tiruppavaiOpen + gitaOpen) + 1);
   for (const doc of corpus) {
     assert.ok(!doc.href.includes("Page150"));
     // The excluded Page150 was a Hayagriva page; Sri Vishnu Sahasranaama
