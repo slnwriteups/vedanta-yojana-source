@@ -45,7 +45,6 @@ const LANG = {
     readFree: (final) => (final ? "Read the final post, free" : "Read today's post, free"),
     imageCta: (final) => `<b>${final ? "Read the final post" : "Read today's post"}</b> in the Vedanta Yojana app or at vedantayojana.org`,
     app: "Or in the Vedanta Yojana app",
-    forward: "Forward this to someone keeping the Mārgazhi vow.",
     igCta: (final) => `${final ? "Read the final post" : "Read today's post"} in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).`,
   },
   kn: {
@@ -55,7 +54,6 @@ const LANG = {
     readFree: (final) => (final ? "ಕೊನೆಯ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ" : "ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ"),
     imageCta: (final) => `<b>${final ? "ಕೊನೆಯ ಬರಹವನ್ನು" : "ಇಂದಿನ ಬರಹವನ್ನು"}</b> ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ`,
     app: "ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲೂ ಓದಬಹುದು",
-    forward: "ಮಾರ್ಗೞಿ ವ್ರತ ಆಚರಿಸುವವರಿಗೆ ಇದನ್ನು ಕಳುಹಿಸಿ.",
     igCta: (final) => `${final ? "ಕೊನೆಯ ಬರಹವನ್ನು" : "ಇಂದಿನ ಬರಹವನ್ನು"} iPhone ಮತ್ತು Android ನಲ್ಲಿರುವ ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ (ಲಿಂಕ್ ಬಯೋದಲ್ಲಿದೆ).`,
   },
 };
@@ -197,8 +195,11 @@ function copyMd(d) {
   const L = d.L;
   const status = `🪔 ${d.series} · ${L.day(d.n)}\n${d.name}\n\n${d.summary}\n\n${d.hook}\n\n${L.read(d.final)}: ${d.url}`;
   const caption = `${L.read(d.final)}: ${d.url}`;
-  const message = `*${d.series}*\n*${L.day(d.n)}: ${d.name}*\n\n_${d.verse.join("_\n_")}_\n\n${d.summary}\n\n*${d.hook}*\n\n📖 ${L.readFree(d.final)}:\n${d.url}\n\n📱 ${L.app}:\niPhone: ${APP_STORE_URL}\nAndroid: ${ANDROID_URL}\n\n🙏 ${L.forward}`;
+  const message = `*${d.series}*\n*${L.day(d.n)}: ${d.name}*\n\n_${d.verse.join("_\n_")}_\n\n${d.summary}\n\n*${d.hook}*\n\n📖 ${L.readFree(d.final)}:\n${d.url}\n\n📱 ${L.app}:\niPhone: ${APP_STORE_URL}\nAndroid: ${ANDROID_URL}`;
   const ig = `${d.series} · ${L.day(d.n)}: ${d.name}\n\n${verse}\n\n${d.meaning}\n\n${d.summary}\n\n${d.hook}\n${L.igCta(d.final)}\n\n${HASHTAGS}`;
+  // Owner direction, 17 Dec 2026: no "forward this" / "share this" appeals in any kit text.
+  for (const [label, text] of [["status", status], ["message", message], ["caption", caption], ["Instagram caption", ig]])
+    if (/forward this|share this|ಇದನ್ನು ಕಳುಹಿಸಿ|ಹಂಚಿಕೊಳ್ಳಿ|🙏/i.test(text)) throw new Error(`Day ${d.n}: ${label} asks readers to forward or share`);
   if (status.length > WA_STATUS_LIMIT) throw new Error(`Day ${d.n}: WhatsApp status is ${status.length} > ${WA_STATUS_LIMIT}`);
   if (ig.length > IG_CAPTION_LIMIT) throw new Error(`Day ${d.n}: Instagram caption is ${ig.length} > ${IG_CAPTION_LIMIT}`);
   return [
