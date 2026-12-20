@@ -8,21 +8,29 @@ and checks as the Mārgazhi kit (`docs/social/margazhi-2026/README.md`).
 | `image.png` / `image-kn.png` | One 1080×1350 (4:5) image per language for WhatsApp Status, WhatsApp messages, the Instagram feed and the Instagram story |
 | `copy.md` / `copy-kn.md` | WhatsApp status caption and text status, forwardable WhatsApp message, Instagram caption, story link |
 
+Every reading link opens the series in the Library, with all four parts:
+https://vedantayojana.org/library/srimad-bhagavad-gita/
+
+The English parts take approximately 10–12 minutes each. The kit promotes
+the complete four-part read, including the Charama Shlokam in Part 4.
+
 ## Where the words come from
 
 - The Charama Shlokam (18.66) in Devanagari, its transliteration (IAST, or the
-  Kannada script) and its meaning: the published post and its Kannada
-  translation.
-- Summary: the post's owner-approved What's New entry.
+  Kannada script) and its meaning: Part 4 and its Kannada translation.
+  The generator reads all four parts in their Library order.
+- Summary: the complete article's scope, updated to describe four short
+  reads rather than one long post. It is kept in the generator so the
+  historical What's New announcement does not need to change.
 - Hook line: `hooks.json`, drawn from the post's own point that the Gītā
   opens with Arjuna's grief and closes with "mā śucaḥ", and that the two
   griefs differ (Swami Deshikan's question). **Awaiting the owner's approval.**
   Edit it there and rerun the script.
-- Fixed lines ("Read the post", the app line) follow the Mārgazhi kit's
-  approved wording. The forwarding line ("Forward this to someone who loves
-  the Gītā.") is new and also awaits approval.
+- Calls to action now say "Read all four parts" and direct readers to the
+  Library series. The forwarding line ("Forward this to someone who loves
+  the Gītā.") is unchanged and still awaits approval.
 
-No commentator is named and no source line is added.
+The summary names the article's three Āchāryas; no source line is added.
 
 ## Posting (about 5 minutes)
 
