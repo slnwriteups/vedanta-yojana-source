@@ -22,6 +22,7 @@ const bookCovers: Record<string, string> = {
   "temples-and-festivals": `${BASE_PATH}/book-covers/temples-and-festivals.jpg`,
   "sri-vishnu-sahasranaama-anubhavam": `${BASE_PATH}/book-covers/sri-vishnu-sahasranaama-anubhavam.jpg`,
   "margazhi-thingalil-tiruppavai": `${BASE_PATH}/book-covers/margazhi-thingalil-tiruppavai.jpg`,
+  "srimad-bhagavad-gita": `${BASE_PATH}/book-covers/srimad-bhagavad-gita.jpg`,
 };
 
 export function bookCoverAsset(slug: string): string | null {
