@@ -219,7 +219,7 @@ For a whole book, use the scripted session workflow in [`TRANSLATION-WORKFLOW.md
 npm run test:content      # schemas, typography, sections, verse layout, file counts
 npm run typecheck
 npm run test:translations   # parity, script leaks, digits, gloss echo on changed files
-npm run test:translations:all   # the whole library, as CI runs it: must report 0 errors (§12)
+npm run test:translations:all   # the whole library, as CI runs it: must report 0 errors and 0 warnings (§12)
 ```
 
 Quick content checks for one language (`LANG=ta|kn|hi|te`). Run them on the chapters you changed:
@@ -279,7 +279,7 @@ Fix every line it prints. CI fails on any error anywhere in the library (§12), 
 
 ## 12. Zero-error rule
 
-Owner direction, 20 December 2026: the library carries **no translation errors**. `npm run test:translations:all` runs `scripts/test-translation-quality.ts --all` and the engine's `check --all` over every content file, and CI (`ci.yml`) fails on a single error, in a file the pull request touched or not. Warnings are allowed but should shrink, not grow. The engine's `baseline.json` only shrinks: prune fixed entries with `node tools/translation-engine/cli.ts baseline --prune` and never add new ones.
+Owner direction, 20 December 2026: the library carries **no translation errors**. `npm run test:translations:all` runs `scripts/test-translation-quality.ts --all` and the engine's `check --all` over every content file, and CI (`ci.yml`) fails on a single error, in a file the pull request touched or not. Its quality check runs with `--strict`, so warnings fail CI too: a Hindi Perso-Arabic word (write `सहस्र` for हज़ार, `आरंभ` for शुरू) or a Divya Desam `sthalaPuranam` whose paragraphs don't match the English. The engine's `baseline.json` only shrinks: prune fixed entries with `node tools/translation-engine/cli.ts baseline --prune` and never add new ones.
 
 These are the mistakes that produced the 101 errors cleared that day. Each one fails CI now:
 
