@@ -61,6 +61,12 @@ read `docs/TRANSLATION-GUIDE.md` and follow it, together with that
 language's glossary in `docs/translation-glossaries/`. To translate a whole
 book, use the scripted workflow in `docs/TRANSLATION-WORKFLOW.md`.
 
+Zero-error rule (owner direction, 20 December 2026): before every commit
+that touches content, run `npm run test:translations:all`. It must report 0
+errors across the whole library, and CI fails otherwise. The rules behind it
+are in `docs/TRANSLATION-GUIDE.md` §12. Fix an error at its cause. Never
+silence it, and never add an entry to the engine's `baseline.json`.
+
 ## No source statements in reader-facing content
 
 Owner direction, 14 December 2026: leave source statements out of
