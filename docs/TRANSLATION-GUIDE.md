@@ -219,6 +219,7 @@ For a whole book, use the scripted session workflow in [`TRANSLATION-WORKFLOW.md
 npm run test:content      # schemas, typography, sections, verse layout, file counts
 npm run typecheck
 npm run test:translations   # parity, script leaks, digits, gloss echo on changed files
+npm run test:translations:all   # the whole library, as CI runs it: must report 0 errors (§12)
 ```
 
 Quick content checks for one language (`LANG=ta|kn|hi|te`). Run them on the chapters you changed:
@@ -240,7 +241,7 @@ for (const f of files) {
 }'
 ```
 
-Fix every line it prints, or explain it in the commit message. Some older chapters predate the paragraph rule.
+Fix every line it prints. CI fails on any error anywhere in the library (§12), so an error cannot be explained away in a commit message.
 
 ---
 
@@ -273,3 +274,22 @@ Fix every line it prints, or explain it in the commit message. Some older chapte
 - **Book and part titles:** `content/library/azhwar-vaibhavam/book.json`.
 - **Terms:** `docs/translation-glossaries/{ta,kn,hi,te}.md`.
 - **History and past decisions:** `DOCUMENTATION.md` §9 and `docs/BLOG-TRANSLATION-PROGRESS.md`.
+
+---
+
+## 12. Zero-error rule
+
+Owner direction, 20 December 2026: the library carries **no translation errors**. `npm run test:translations:all` runs `scripts/test-translation-quality.ts --all` and the engine's `check --all` over every content file, and CI (`ci.yml`) fails on a single error, in a file the pull request touched or not. Warnings are allowed but should shrink, not grow. The engine's `baseline.json` only shrinks: prune fixed entries with `node tools/translation-engine/cli.ts baseline --prune` and never add new ones.
+
+These are the mistakes that produced the 101 errors cleared that day. Each one fails CI now:
+
+1. **No title paragraph the English lacks.** The title lives in `translations.<lang>.title`. Don't repeat it as the first body paragraph unless the English body also opens with its title.
+2. **Keep the English line and paragraph structure.** One paragraph for each English paragraph, and, within a verse or a list paragraph, one line for each English line (§4). Don't merge two English paragraphs or split one.
+3. **Devanagari verse blocks are copied verbatim** from the English in all four languages, character for character (§5.1), avagraha `ऽ` included. Hindi gives each verse once, with no romanised couplet.
+4. **The avagraha follows the script.** Write `ಽ` in Kannada and `ఽ` in Telugu transliterations, and drop it in Tamil (`விஷமேபி`). Inside a kept Devanagari block it stays `ऽ`.
+5. **No letters from another script.** Write no Devanagari inside Tamil, Kannada or Telugu prose, no Telugu letter in Kannada (`ಭరత` → `ಭರತ`) and no Kannada letter in Telugu. Write the visarga in the target script (`நமஃ`, not `நமः`).
+6. **No gloss echo.** Never write the same word inside and before the brackets, as in `अयोध्या (अयोध्या)` (§4).
+7. **When the English is rewritten, re-translate every language.** A translation of an older English draft fails parity. Translate the current English in full, in the order hi → ta → kn → te.
+8. **Follow the glossary's forbidden forms.** In Hindi, for example, write `पेरुमाल`, never `पेरुमाळ्`. The engine blocks every form the glossaries forbid.
+9. **English verse source keeps the §5.1 layout:** the Devanagari couplet, a blank line, then the transliteration, ending with `|` / `||`. Otherwise the verse is sent to translators as prose.
+

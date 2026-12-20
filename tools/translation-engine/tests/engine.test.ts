@@ -24,7 +24,23 @@ const MODEL_REL = "content/library/nityasuri-vaibhavam/chapters/the-sudarsana-as
 const MODEL = path.join(ROOT, MODEL_REL);
 const modelBytes = fs.readFileSync(MODEL);
 const modelHash = crypto.createHash("sha256").update(modelBytes).digest("hex");
-const model = () => JSON.parse(modelBytes.toString("utf8"));
+/**
+ * The two defects this suite was written around (ta ¶22 Devanagari avagraha left in Tamil prose,
+ * kn ¶21 Kannada avagraha inside the kept Devanagari) were fixed in the live file on 20 Dec 2026.
+ * They are put back in memory so the tests keep exercising those rules; the file on disk stays clean.
+ */
+const withKnownDefects = (r: any) => {
+  const set = (lang: string, n: number, from: string, to: string) => {
+    const p = r.translations[lang].body.split(/\n\s*\n/);
+    if (!p[n - 1].includes(from)) throw new Error(`fixture changed: ${lang} ¶${n} lacks ${from}`);
+    p[n - 1] = p[n - 1].replace(from, to);
+    r.translations[lang].body = p.join("\n\n");
+  };
+  set("ta", 22, "விஷமேபி", "விஷமேऽபி");
+  set("kn", 21, "विषमेऽपि", "विषमेಽपि");
+  return r;
+};
+const model = () => withKnownDefects(JSON.parse(modelBytes.toString("utf8")));
 const LANGS: LanguageCode[] = ["ta", "kn", "hi", "te"];
 const opts = { file: MODEL_REL, book: "nityasuri-vaibhavam", kind: "chapter" as const };
 
@@ -216,12 +232,13 @@ test("the gate: check exits 1 on a blocking error, certify refuses and records n
   const passed = run("check", `--file=${MODEL}`, `--english=${MODEL}`, "--langs=hi,te");
   assert.equal(passed.status, 0, passed.stdout + passed.stderr);
 
-  const ledger = path.join(ROOT, "translation-work/nityasuri-vaibhavam/certification.json");
-  const existed = fs.existsSync(ledger);
-  const refused = run("certify", "--book=nityasuri-vaibhavam", "--chapter=the-sudarsana-ashtakam");
+  const ledger = path.join(ROOT, "translation-work/a-brief-insight-to-visishtadvaita-philosophy/certification.json");
+  const ledgerBefore = fs.existsSync(ledger) ? fs.readFileSync(ledger, "utf8") : null;
+  // certify reads the live file, so it is pointed at a chapter that still has historical blocking defects.
+  const refused = run("certify", "--book=a-brief-insight-to-visishtadvaita-philosophy", "--chapter=varaha-charama-shlokam");
   assert.equal(refused.status, 1);
-  assert.match(refused.stdout, /Not certified: 2 blocking error/);
-  assert.equal(fs.existsSync(ledger), existed, "no ledger written on refusal");
+  assert.match(refused.stdout, /Not certified: \d+ blocking error/);
+  assert.equal(fs.existsSync(ledger) ? fs.readFileSync(ledger, "utf8") : null, ledgerBefore, "no ledger written on refusal");
   fs.rmSync(dir, { recursive: true });
 });
 

@@ -51,6 +51,13 @@ jobs:
       - name: Content tests
         run: npm run test:content
 
+      # The whole library, not only the files a pull request touches
+      # (translation-check.yml does that): a translation error anywhere
+      # fails CI, so errors cannot pile up in files nobody is editing.
+      # Rules: docs/TRANSLATION-GUIDE.md §12.
+      - name: Translation quality (whole library)
+        run: npm run test:translations:all
+
       - name: Application tests
         run: npm run test:app
 

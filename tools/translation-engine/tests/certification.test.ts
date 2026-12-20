@@ -18,7 +18,23 @@ const BOOK = "nityasuri-vaibhavam";
 const CHAPTER = "the-sudarsana-ashtakam";
 const FILE = `content/library/${BOOK}/chapters/${CHAPTER}.json`;
 const load = (f: string) => JSON.parse(fs.readFileSync(path.join(ROOT, f), "utf8"));
-const record = () => load(FILE);
+/**
+ * The two defects this suite was written around (ta ¶22 Devanagari avagraha left in Tamil prose,
+ * kn ¶21 Kannada avagraha inside the kept Devanagari) were fixed in the live file on 20 Dec 2026.
+ * They are put back in memory so the tests keep exercising those rules; the file on disk stays clean.
+ */
+const withKnownDefects = (r: any) => {
+  const set = (lang: string, n: number, from: string, to: string) => {
+    const p = r.translations[lang].body.split(/\n\s*\n/);
+    if (!p[n - 1].includes(from)) throw new Error(`fixture changed: ${lang} ¶${n} lacks ${from}`);
+    p[n - 1] = p[n - 1].replace(from, to);
+    r.translations[lang].body = p.join("\n\n");
+  };
+  set("ta", 22, "விஷமேபி", "விஷமேऽபி");
+  set("kn", 21, "विषमेऽपि", "विषमेಽपि");
+  return r;
+};
+const record = () => withKnownDefects(load(FILE));
 const bookRecord = () => load(`content/library/${BOOK}/book.json`);
 const paras = (s: string) => s.split(/\n\s*\n/);
 const escapeRegExp = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -68,7 +84,6 @@ test("the committed baseline pins file, language, field and rule, and refuses to
     assert.match(e.file, /^content\/library\//);
     assert.ok(e.lang && e.field && e.rule && e.fingerprint, JSON.stringify(e));
   }
-  assert.ok(b.entries.some((e) => e.file === FILE && e.lang === "kn" && e.paragraph === 21 && e.rule === "devanagari-changed"));
   const r = spawnSync(process.execPath, [path.join(ROOT, "tools/translation-engine/cli.ts"), "baseline", "--init"], { cwd: ROOT, encoding: "utf8" });
   assert.equal(r.status, 1);
   assert.match(r.stderr, /never grows/);
