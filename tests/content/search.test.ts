@@ -76,8 +76,8 @@ test("3: all chapters across every book are searchable", () => {
   // (Āshāḍha Ekādashi) since unpublished at the owner's request: 15 + 7).
   // The Sri Rangam Adhyayana Utsavam added 6 and the Tiruchanur Kārtika Brahmotsavam 12.
   // Then Sri Vishnu Sahasranaama Anubhavam's 116 chapters (88 + the 28-chapter birth-star appendix).
-  // Plus the Mārgazhi Thingalil Tiruppāvai posts already open (timed release).
-  assert.equal(corpus.filter((d) => d.type === "chapter").length, 66 + 75 + 33 + 70 + (38 + 15 + 7 + 6 + 12 + 11) + 116 + tiruppavaiOpen);
+  // Plus the Mārgazhi Thingalil Tiruppāvai and Srimad Bhagavad Gītā posts already open (timed release).
+  assert.equal(corpus.filter((d) => d.type === "chapter").length, 66 + 75 + 33 + 70 + (38 + 15 + 7 + 6 + 12 + 11) + 116 + tiruppavaiOpen + gitaOpen);
 });
 
 test("4: the Knowledge record is searchable", () => {
