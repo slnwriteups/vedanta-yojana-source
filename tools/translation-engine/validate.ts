@@ -225,6 +225,18 @@ export function checkBody(en: string, tr: string, lang: LanguageCode, opts: Chec
     });
     return issues;
   }
+  // Hindi leaves out the romanised couplet under each Devanagari block (Guide
+  // §5.1): pair the remaining English paragraphs with the Hindi ones.
+  const kept = enParas.map((_, i) => i).filter((i) => kinds[i] !== "roman");
+  if (lang === "hi" && kept.length === trParas.length) {
+    kept.forEach((i, j) => {
+      const p = enParas[i];
+      const t = trParas[j];
+      const found = kinds[i] === "prose" ? proseFindings(p, t, lang, opts.book) : verseFindings(kinds[i], p, enParas[i - 1], t, lang);
+      for (const f of found) issues.push({ ...at(i + 1), ...f });
+    });
+    return issues;
+  }
   // Paragraphs were merged or split, so pairing by position would compare the
   // wrong paragraphs. Report the structure, then only what holds regardless:
   // Latin text (exceptions judged against the whole English), script faults,

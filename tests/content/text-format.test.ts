@@ -481,3 +481,26 @@ test("Q: a special note with no following content has a span of zero", () => {
   const paragraphs = paragraphsForReading("*A standalone note with nothing after it.");
   assert.equal(specialNoteListItemSpan(paragraphs, 0), 0);
 });
+
+test("O: in Hindi text, Devanagari prose is not a verse line; its shlokas still are", () => {
+  // Reported from review: the plain "contains Devanagari" verse test made
+  // every paragraph of every Hindi body bold, since Hindi prose is
+  // Devanagari too. Hindi prose also ends sentences with "।", but a verse
+  // closes with "॥" (or "||").
+  const text =
+    "दसवें अध्याय में भगवान कहते हैं:\n\nबृहत्साम तथा साम्नां गायत्री छन्दसामहम् ।\nमासानां मार्गशीर्षोऽहमृतूनां कुसुमाकरः ॥\n\n\"सामों में मैं बृहत्साम हूँ\" (10.35).\n\nमार्गऴि को देवताओं का प्रभात माना जाता है। इस मास में ही आण्डाळ् ने तिरुप्पावै गाया।\n\nयह छोटा वाक्य है।\n\nश्रीमान् वेङ्कटनाथार्यः कवितार्किककेसरी |\nवेदान्ताचार्यवर्यो मे सन्निधत्तां सदा हृदि || 1 ||";
+  const paragraphs = paragraphsForReading(text);
+  const verseLines = [
+    paragraphs.findIndex((p) => p.startsWith("बृहत्साम")),
+    paragraphs.findIndex((p) => p.startsWith("मासानां")),
+    paragraphs.findIndex((p) => p.startsWith("श्रीमान्")),
+    paragraphs.findIndex((p) => p.startsWith("वेदान्ताचार्य")),
+  ];
+  for (const index of verseLines) {
+    assert.ok(index >= 0);
+    assert.equal(isVerseLine(paragraphs, index, text), true, paragraphs[index]);
+  }
+  paragraphs.forEach((p, index) => {
+    if (!verseLines.includes(index)) assert.equal(isVerseLine(paragraphs, index, text), false, p);
+  });
+});

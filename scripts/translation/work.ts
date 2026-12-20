@@ -260,6 +260,8 @@ export function assembleBody(ch: Chapter, store: Store, lang: LanguageCode): { b
       const t = s && s.en === hash(p) ? s[lang] : undefined;
       if (t) out.push(t);
       else missing.push(`${ch.slug}.${i}`);
+    } else if (kind === "roman" && lang === "hi") {
+      // Hindi readers read the Devanagari block directly above; repeating it would add nothing.
     } else out.push(generate(kind, p, ch.paragraphs[i - 1], lang)!);
   });
   return missing.length ? { missing } : { body: out.join("\n\n"), missing };

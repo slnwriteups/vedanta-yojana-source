@@ -12,7 +12,7 @@ Read the whole guide before starting. Then read, for your language, `docs/transl
 2. **Never edit the English fields while translating.** Translations live only under `translations.<lang>`. Slugs, `chapterOrder`, `order`, `migration`, `images` and `resources` are never changed by a translation.
 3. **Verses are transliterated, never translated.** This covers Sanskrit shlokas, mantras, Upanishad passages and Tamil pasurams. Only the English prose that explains a verse is translated (see [§5](#5-verses-shlokas-pasurams-mantras)).
 4. **The glossaries are binding.** A term that is in `docs/translation-glossaries/<lang>.md` is always written exactly that way. New terms are added to the glossary in the same commit that first uses them.
-5. **Keep the structure one-for-one.** Each English paragraph becomes exactly one translated paragraph, in the same order, with the same blank lines between them (see [§4](#4-structure-and-formatting)).
+5. **Keep the structure one-for-one.** Each English paragraph becomes exactly one translated paragraph, in the same order, with the same blank lines between them (see [§4](#4-structure-and-formatting)). The one exception: Hindi leaves out the romanised couplet under a Devanagari verse ([§5.1](#51-the-verse-block)).
 6. **Dignified, natural prose.** The benchmark is the Divya Desam translations. Translations are faithful, clear and readable, in a dignified, traditional, scholarly and devotional register (the literary register of the Vadakalai Sri Vaishnava sampradāya, faithful to Viśiṣṭādvaita), natural and accessible to educated general readers. They have no unnecessary ornamentation, artificial archaism, colloquialism, embellishment or invented explanations. This clarifies Standard §4 ("neither ornate nor literary"), as the owner directed on 2026-10-31: "literary" there means ornamented, not the traditional register. The fidelity rules above are unchanged and always come first.
 7. **Announcements need the owner's approval.** Finishing a translation is a change readers notice. Follow `CLAUDE.md`: propose the exact What's New title and body and wait for approval. Never add one on your own.
 
@@ -108,7 +108,7 @@ In the English, a Sanskrit verse is printed as a **Devanagari couplet, a blank l
 
 - **Keep the Devanagari lines exactly as they are**, character for character, with `।` and `॥ १ ॥`.
 - **Replace the romanised lines with the same verse written in your script.** End the first half with ` |` and the end of the verse with ` ||` or ` || 1 ||` (ASCII bars and Western digits, as in the live content).
-- **Hindi:** Devanagari is already Hindi's script, so the live content repeats the Devanagari couplet in place of the romanised one, using ASCII ` |` and ` ||` and Western digits. Follow that.
+- **Hindi:** Devanagari is already Hindi's script, so **leave the romanised couplet out**: the Hindi body has the Devanagari couplet only, and one paragraph fewer than the English for each such verse (`npm run test:translations` allows this). Owner direction, 20 December 2026. Older Hindi content repeats the Devanagari couplet in place of the romanised one; that is still accepted, but don't do it in new work.
 - **Keep the line layout.** Each transliterated line sits exactly two lines below its Devanagari line. The app recognises a verse by that shape. A four-pada verse printed as two lines stays two lines.
 
 Example, from `the-sudarsana-ashtakam.json`, Tamil:
