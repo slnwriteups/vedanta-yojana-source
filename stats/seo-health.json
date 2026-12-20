@@ -2448,6 +2448,27 @@
           "warnings": 1
         }
       }
+    },
+    {
+      "checkedAt": "2026-12-20T03:17:51.794Z",
+      "trigger": "deploy",
+      "pages": 580,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
     }
   ]
 }
