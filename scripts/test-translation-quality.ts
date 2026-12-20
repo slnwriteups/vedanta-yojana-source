@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import type { LanguageCode } from "../content-lib/schemas/language.ts";
 import { paragraphCount, scriptFindings, type Finding } from "./translation/checks.ts";
-import { LANGS } from "./translation/mechanical.ts";
+import { classify, LANGS, splitParagraphs } from "./translation/mechanical.ts";
 import { args, readJson, ROOT } from "./translation/work.ts";
 
 /**
@@ -74,7 +74,10 @@ for (const file of files) {
     if (typeof r.body === "string" && typeof t?.body === "string") {
       const en = paragraphCount(r.body);
       const tr = paragraphCount(t.body);
-      if (en !== tr) results.push({ file, lang, finding: { level: "error", rule: "paragraph-parity", detail: `${en} English paragraphs, ${tr} in ${lang}` } });
+      // Hindi may leave out the romanised couplet under a Devanagari verse
+      // (TRANSLATION-GUIDE §5.1); older Hindi content repeats the Devanagari there instead.
+      const enWithoutRoman = lang === "hi" ? en - classify(splitParagraphs(r.body)).filter((k) => k === "roman").length : en;
+      if (tr !== en && tr !== enWithoutRoman) results.push({ file, lang, finding: { level: "error", rule: "paragraph-parity", detail: `${en} English paragraphs, ${tr} in ${lang}` } });
     }
     if (typeof r.sthalaPuranam === "string" && typeof t?.sthalaPuranam === "string") {
       const en = paragraphCount(r.sthalaPuranam);

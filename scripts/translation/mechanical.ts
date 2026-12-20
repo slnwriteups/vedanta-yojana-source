@@ -12,7 +12,9 @@ import type { LanguageCode } from "../../content-lib/schemas/language.ts";
  *            language.
  * - "roman"  The romanised couplet printed under a Devanagari block. Replaced
  *            by the verse in the target script, derived from the Devanagari
- *            above it (exact, no IAST guesswork). Hindi repeats the Devanagari.
+ *            above it (exact, no IAST guesswork). Hindi has no such paragraph:
+ *            the Devanagari above it is already the Hindi reader's script
+ *            (assembleBody() leaves it out; see TRANSLATION-GUIDE §5.1).
  * - "roman-alone" A romanised verse with no Devanagari above it. Converted
  *            from IAST.
  * - "name"   A Sahasranaama name line, `N. <IAST> · <Devanagari>`.

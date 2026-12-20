@@ -150,7 +150,62 @@ const DEVANAGARI_SCRIPT = /[ऀ-ॿ]/;
  * below (and findNamedSections()) can both build on the same detection.
  */
 export function isVerseTransliterationLine(paragraphs: string[], index: number): boolean {
-  return index >= 2 && DEVANAGARI_SCRIPT.test(paragraphs[index - 2]);
+  if (index < 2) return false;
+  // In Hindi text Devanagari is the prose script too, so "Devanagari two
+  // paragraphs back" says nothing: it must be a verse line, and the line
+  // itself must not be Devanagari (a Hindi line is prose or its own verse).
+  if (devanagariIsProse(paragraphs)) {
+    return !DEVANAGARI_SCRIPT.test(paragraphs[index]) && isDevanagariVerseLine(paragraphs, index - 2);
+  }
+  return DEVANAGARI_SCRIPT.test(paragraphs[index - 2]);
+}
+
+/** A verse's closing line: "॥" or "||", optionally numbered ("॥ १ ॥", "|| 1 ||"). */
+const DEVANAGARI_VERSE_CLOSE = /(॥|\|\|)(\s*[\d०-९.]+\s*(॥|\|\|))?\s*$/;
+/** Prose punctuation a verse line never ends with. */
+const PROSE_LINE_END = /[:.,?!;"'”’)\]]\s*$/;
+const MAX_DEVANAGARI_VERSE_LINE_LENGTH = 110;
+
+const devanagariProseCache = new WeakMap<string[], boolean>();
+
+/**
+ * True when Devanagari is this text's prose script (a Hindi body), not just
+ * the script of the shlokas quoted in it. Most paragraphs then contain
+ * Devanagari. Reported from review: the plain "contains Devanagari" verse
+ * test made every paragraph of every Hindi text bold.
+ */
+export function devanagariIsProse(paragraphs: string[]): boolean {
+  const cached = devanagariProseCache.get(paragraphs);
+  if (cached !== undefined) return cached;
+  const withDevanagari = paragraphs.filter((p) => DEVANAGARI_SCRIPT.test(p)).length;
+  const result = paragraphs.length > 0 && withDevanagari * 2 > paragraphs.length;
+  devanagariProseCache.set(paragraphs, result);
+  return result;
+}
+
+function couldBeDevanagariVerseLine(paragraph: string | undefined): boolean {
+  if (paragraph === undefined) return false;
+  const trimmed = paragraph.trim();
+  return (
+    DEVANAGARI_SCRIPT.test(trimmed) &&
+    trimmed.length <= MAX_DEVANAGARI_VERSE_LINE_LENGTH &&
+    !PROSE_LINE_END.test(trimmed)
+  );
+}
+
+/**
+ * True when `paragraphs[index]` is a line of a Devanagari verse by shape,
+ * not merely by script: a short Devanagari line, not ending in prose
+ * punctuation, in a run of such lines (up to four padas) that closes with
+ * "॥" or "||". Hindi prose ends its sentences with "।" too, but never with
+ * "॥", and is not followed within a few short lines by a closing "॥".
+ */
+export function isDevanagariVerseLine(paragraphs: string[], index: number): boolean {
+  for (let j = index; j < index + 4; j++) {
+    if (!couldBeDevanagariVerseLine(paragraphs[j])) return false;
+    if (DEVANAGARI_VERSE_CLOSE.test(paragraphs[j].trim())) return true;
+  }
+  return false;
 }
 
 /**
@@ -169,10 +224,52 @@ export function isVerseTransliterationLine(paragraphs: string[], index: number):
  */
 export function isVerseLine(paragraphs: string[], index: number, text?: string): boolean {
   return (
-    DEVANAGARI_SCRIPT.test(paragraphs[index]) ||
+    (devanagariIsProse(paragraphs)
+      ? text !== undefined
+        ? devanagariVerseParagraphIndexes(text).has(index)
+        : isDevanagariVerseLine(paragraphs, index)
+      : DEVANAGARI_SCRIPT.test(paragraphs[index])) ||
     isVerseTransliterationLine(paragraphs, index) ||
     (text !== undefined && iastVerseParagraphIndexes(text).has(index))
   );
+}
+
+let cachedDevanagariText: string | null = null;
+let cachedDevanagariTargetLength = 0;
+let cachedDevanagariIndexes: Set<number> = new Set();
+
+/**
+ * Indexes (into paragraphsForReading(text)) of every line of a Devanagari
+ * verse, read from the raw text's blank-line blocks, for text whose prose
+ * is itself Devanagari (Hindi). A block is a verse when every line is a
+ * short Devanagari line not ending in prose punctuation and its last line
+ * closes with "॥" or "||". A prose sentence, even a short one ending in
+ * "।", is its own block and never closes with "॥". Memoized like
+ * iastVerseParagraphIndexes() below.
+ */
+export function devanagariVerseParagraphIndexes(text: string, targetLength: number = DEFAULT_TARGET_LENGTH): Set<number> {
+  if (text === cachedDevanagariText && targetLength === cachedDevanagariTargetLength) return cachedDevanagariIndexes;
+  const indexes = new Set<number>();
+  let index = 0;
+  for (const block of text.split(/\n\s*\n/)) {
+    const lines = block
+      .split(/\n/)
+      .map((line) => line.trim())
+      .filter((line) => line.length > 0);
+    const isVerse =
+      lines.length > 0 &&
+      lines.every((line) => couldBeDevanagariVerseLine(line)) &&
+      DEVANAGARI_VERSE_CLOSE.test(lines[lines.length - 1]);
+    for (const line of lines) {
+      const count = splitIntoReadableParagraphs(line, targetLength).length;
+      if (isVerse) for (let i = 0; i < count; i++) indexes.add(index + i);
+      index += count;
+    }
+  }
+  cachedDevanagariText = text;
+  cachedDevanagariTargetLength = targetLength;
+  cachedDevanagariIndexes = indexes;
+  return indexes;
 }
 
 /** A verse line is a single pada or half-verse -- well under a prose paragraph. */
@@ -397,7 +494,9 @@ export function findNamedSections(text: string, title: string): NamedSection[] {
     // Devanagari script, this one is the tail end of that same verse
     // block, not a standalone heading -- Devanagari appears nowhere
     // else in the corpus today.
-    if (isVerseTransliterationLine(paragraphs, index)) return;
+    // (The plain script test, not isVerseTransliterationLine(): this check
+    // predates Hindi-aware verse detection and is kept exactly as it was.)
+    if (index >= 2 && DEVANAGARI_SCRIPT.test(paragraphs[index - 2])) return;
 
     // The closing line of any other quoted verse: a multi-line quotation
     // (a Tamil pāsuram printed in quotation marks) ends in its only `"`,
