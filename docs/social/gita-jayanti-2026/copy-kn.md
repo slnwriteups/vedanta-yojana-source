@@ -1,8 +1,8 @@
 # Gītā Jayantī social kit (Kannada)
 
-The post opened on 20 December 2026 at 06:30 IST, so the link works now.
+All four parts are available. Every reading link below opens the Srimad Bhagavad Gītā series in the Library.
 
-Link: https://vedantayojana.org/library/srimad-bhagavad-gita/gita-jayanti/
+Link: https://vedantayojana.org/library/srimad-bhagavad-gita/
 
 One image, `image-kn.png` (1080×1350), for every channel below.
 
@@ -11,25 +11,25 @@ One image, `image-kn.png` (1080×1350), for every channel below.
 Post `image-kn.png` with this caption (the link is tappable in the caption, not in the image):
 
 ```text
-ಲೇಖನವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ: https://vedantayojana.org/library/srimad-bhagavad-gita/gita-jayanti/
+ನಾಲ್ಕೂ ಭಾಗಗಳನ್ನು ಉಚಿತವಾಗಿ ಓದಿ: https://vedantayojana.org/library/srimad-bhagavad-gita/
 ```
 
-Text-only status instead (402 / 700 characters):
+Text-only status instead (436 / 700 characters):
 
 ```text
 🪔 ಗೀತಾ ಜಯಂತಿ · ವೈಕುಂಠ ಏಕಾದಶಿ
 ಚರಮ ಶ್ಲೋಕ · 18.66
 
-ಸ್ವಾಮಿ ಆಳವಂದಾರ್, ಸ್ವಾಮಿ ರಾಮಾನುಜರು ಮತ್ತು ಸ್ವಾಮಿ ದೇಶಿಕನ್ ಬೋಧಿಸಿದಂತೆ ಭಗವದ್ ಗೀತೆಯ ಹದಿನೆಂಟು ಅಧ್ಯಾಯಗಳನ್ನೂ ವಿವರಿಸಿ, ಚರಮ ಶ್ಲೋಕದೊಡನೆ ಮುಗಿಯುವ ಹೊಸ ಲೇಖನ.
+ಸ್ವಾಮಿ ಆಳವಂದಾರ್, ಸ್ವಾಮಿ ರಾಮಾನುಜರು ಮತ್ತು ಸ್ವಾಮಿ ದೇಶಿಕನ್ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಭಗವದ್ ಗೀತೆಯ ಹದಿನೆಂಟು ಅಧ್ಯಾಯಗಳನ್ನೂ ಚರಮ ಶ್ಲೋಕವನ್ನೂ ಪರಿಚಯಿಸುವ ನಾಲ್ಕು ಭಾಗಗಳು. ಪ್ರತಿ ಭಾಗಕ್ಕೂ ಸುಮಾರು 10–12 ನಿಮಿಷಗಳು.
 
 ಗೀತೆ ಅರ್ಜುನನ ದುಃಖದಿಂದ ಆರಂಭವಾಗಿ "ಮಾ ಶುಚಃ", "ದುಃಖಿಸಬೇಡ" ಎಂದು ಮುಗಿಯುತ್ತದೆ. ಆರಂಭದಲ್ಲೂ ಕೊನೆಯಲ್ಲೂ ಇರುವುದು ಒಂದೇ ದುಃಖ ಏಕಲ್ಲ?
 
-ಲೇಖನವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ: https://vedantayojana.org/library/srimad-bhagavad-gita/gita-jayanti/
+ನಾಲ್ಕೂ ಭಾಗಗಳನ್ನು ಉಚಿತವಾಗಿ ಓದಿ: https://vedantayojana.org/library/srimad-bhagavad-gita/
 ```
 
 ## 2. WhatsApp message (groups and broadcast lists)
 
-Send `image-kn.png`, then this message (906 characters):
+Send `image-kn.png`, then this message (940 characters):
 
 ```text
 *ಗೀತಾ ಜಯಂತಿ*
@@ -43,12 +43,12 @@ _ಅಹಂ ತ್ವಾ ಸರ್ವಪಾಪೇಭ್ಯೋ ಮೋಕ್ಷಯ�
 
 "ಎಲ್ಲ ಧರ್ಮಗಳನ್ನೂ ಬಿಟ್ಟು, ನನ್ನನ್ನೇ ಶರಣು ಹೊಂದು. ನಿನ್ನನ್ನು ಎಲ್ಲ ಪಾಪಗಳಿಂದಲೂ ಬಿಡುಗಡೆ ಮಾಡುತ್ತೇನೆ. ದುಃಖಿಸಬೇಡ" (18.66).
 
-ಸ್ವಾಮಿ ಆಳವಂದಾರ್, ಸ್ವಾಮಿ ರಾಮಾನುಜರು ಮತ್ತು ಸ್ವಾಮಿ ದೇಶಿಕನ್ ಬೋಧಿಸಿದಂತೆ ಭಗವದ್ ಗೀತೆಯ ಹದಿನೆಂಟು ಅಧ್ಯಾಯಗಳನ್ನೂ ವಿವರಿಸಿ, ಚರಮ ಶ್ಲೋಕದೊಡನೆ ಮುಗಿಯುವ ಹೊಸ ಲೇಖನ.
+ಸ್ವಾಮಿ ಆಳವಂದಾರ್, ಸ್ವಾಮಿ ರಾಮಾನುಜರು ಮತ್ತು ಸ್ವಾಮಿ ದೇಶಿಕನ್ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಭಗವದ್ ಗೀತೆಯ ಹದಿನೆಂಟು ಅಧ್ಯಾಯಗಳನ್ನೂ ಚರಮ ಶ್ಲೋಕವನ್ನೂ ಪರಿಚಯಿಸುವ ನಾಲ್ಕು ಭಾಗಗಳು. ಪ್ರತಿ ಭಾಗಕ್ಕೂ ಸುಮಾರು 10–12 ನಿಮಿಷಗಳು.
 
 *ಗೀತೆ ಅರ್ಜುನನ ದುಃಖದಿಂದ ಆರಂಭವಾಗಿ "ಮಾ ಶುಚಃ", "ದುಃಖಿಸಬೇಡ" ಎಂದು ಮುಗಿಯುತ್ತದೆ. ಆರಂಭದಲ್ಲೂ ಕೊನೆಯಲ್ಲೂ ಇರುವುದು ಒಂದೇ ದುಃಖ ಏಕಲ್ಲ?*
 
-📖 ಲೇಖನವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ:
-https://vedantayojana.org/library/srimad-bhagavad-gita/gita-jayanti/
+📖 ನಾಲ್ಕೂ ಭಾಗಗಳನ್ನು ಉಚಿತವಾಗಿ ಓದಿ:
+https://vedantayojana.org/library/srimad-bhagavad-gita/
 
 📱 ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲೂ ಓದಬಹುದು:
 iPhone: https://apps.apple.com/app/vedanta-yojana/id6817639347
@@ -59,7 +59,7 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 ## 3. Instagram post
 
-`image-kn.png` with this caption (768 / 2200 characters, 5 hashtags):
+`image-kn.png` with this caption (823 / 2200 characters, 5 hashtags):
 
 ```text
 ಗೀತಾ ಜಯಂತಿ · ಚರಮ ಶ್ಲೋಕ · 18.66
@@ -72,10 +72,10 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 
 "ಎಲ್ಲ ಧರ್ಮಗಳನ್ನೂ ಬಿಟ್ಟು, ನನ್ನನ್ನೇ ಶರಣು ಹೊಂದು. ನಿನ್ನನ್ನು ಎಲ್ಲ ಪಾಪಗಳಿಂದಲೂ ಬಿಡುಗಡೆ ಮಾಡುತ್ತೇನೆ. ದುಃಖಿಸಬೇಡ" (18.66).
 
-ಸ್ವಾಮಿ ಆಳವಂದಾರ್, ಸ್ವಾಮಿ ರಾಮಾನುಜರು ಮತ್ತು ಸ್ವಾಮಿ ದೇಶಿಕನ್ ಬೋಧಿಸಿದಂತೆ ಭಗವದ್ ಗೀತೆಯ ಹದಿನೆಂಟು ಅಧ್ಯಾಯಗಳನ್ನೂ ವಿವರಿಸಿ, ಚರಮ ಶ್ಲೋಕದೊಡನೆ ಮುಗಿಯುವ ಹೊಸ ಲೇಖನ.
+ಸ್ವಾಮಿ ಆಳವಂದಾರ್, ಸ್ವಾಮಿ ರಾಮಾನುಜರು ಮತ್ತು ಸ್ವಾಮಿ ದೇಶಿಕನ್ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಭಗವದ್ ಗೀತೆಯ ಹದಿನೆಂಟು ಅಧ್ಯಾಯಗಳನ್ನೂ ಚರಮ ಶ್ಲೋಕವನ್ನೂ ಪರಿಚಯಿಸುವ ನಾಲ್ಕು ಭಾಗಗಳು. ಪ್ರತಿ ಭಾಗಕ್ಕೂ ಸುಮಾರು 10–12 ನಿಮಿಷಗಳು.
 
 ಗೀತೆ ಅರ್ಜುನನ ದುಃಖದಿಂದ ಆರಂಭವಾಗಿ "ಮಾ ಶುಚಃ", "ದುಃಖಿಸಬೇಡ" ಎಂದು ಮುಗಿಯುತ್ತದೆ. ಆರಂಭದಲ್ಲೂ ಕೊನೆಯಲ್ಲೂ ಇರುವುದು ಒಂದೇ ದುಃಖ ಏಕಲ್ಲ?
-ಲೇಖನವನ್ನು iPhone ಮತ್ತು Android ನಲ್ಲಿರುವ ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ (ಲಿಂಕ್ ಬಯೋದಲ್ಲಿದೆ).
+ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಶ್ರೀಮದ್ ಭಗವದ್ ಗೀತೆ ಸರಣಿಯನ್ನು ತೆರೆಯಿರಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ನಾಲ್ಕೂ ಭಾಗಗಳನ್ನು ಓದಿ (ಲಿಂಕ್ ಬಯೋದಲ್ಲಿದೆ).
 
 #GitaJayanti #BhagavadGita #SriVaishnavam #Ramanuja #VedantaYojana
 ```
@@ -85,5 +85,5 @@ Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 Share `image-kn.png` to the story (or the feed post itself), then add a Link sticker below the image pointing to:
 
 ```text
-https://vedantayojana.org/library/srimad-bhagavad-gita/gita-jayanti/
+https://vedantayojana.org/library/srimad-bhagavad-gita/
 ```

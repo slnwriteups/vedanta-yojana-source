@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Social media kit for the Gītā Jayantī 2026 post (English and Kannada).
+// Social media kit for the four-part Gītā Jayantī read (English and Kannada).
 //
 //   node scripts/social/gita-jayanti.mjs
 //
@@ -9,8 +9,8 @@
 // Mārgazhi kit (docs/social/margazhi-2026/README.md).
 //
 // Wording: the Charama Shlokam (18.66) and its meaning from the published post
-// (its Kannada translation for Kannada), the summary from the post's
-// owner-approved What's New entry, the hook line from hooks.json, drawn from
+// (its Kannada translation for Kannada), a summary of the four-part read,
+// and the hook line from hooks.json, drawn from
 // the post's own explanation of "mā śucaḥ".
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
@@ -23,7 +23,7 @@ const BOOK = "srimad-bhagavad-gita";
 const SLUG = "gita-jayanti";
 const OUT = join(ROOT, "docs/social/gita-jayanti-2026");
 const SITE = "https://vedantayojana.org";
-const URL = `${SITE}/library/${BOOK}/${SLUG}/`;
+const URL = `${SITE}/library/${BOOK}/`;
 const APP_STORE_URL = "https://apps.apple.com/app/vedanta-yojana/id6817639347";
 const ANDROID_URL = "https://github.com/slnwriteups/vedanta-yojana-releases/releases";
 const HASHTAGS = "#GitaJayanti #BhagavadGita #SriVaishnavam #Ramanuja #VedantaYojana"; // Instagram: max 5
@@ -39,48 +39,48 @@ const LANG = {
   en: {
     suffix: "", locale: "en-GB", font: "'VY Latin', 'VY Deva', serif",
     title: "Gītā Jayantī", ekadasi: "Vaikuṇṭha Ekādaśī", shlokam: "The Charama Shlokam · 18.66",
-    read: "Read the post", readFree: "Read the post, free",
-    imageCta: "<b>Read the post</b> in the Vedanta Yojana app or at vedantayojana.org",
+    read: "Read all four parts", readFree: "Read all four parts, free",
+    summary: "An overview of all eighteen chapters of the Bhagavad Gītā and the Charama Shlokam, guided by Swami Āḷavandār, Swami Rāmānuja and Swami Deshikan. Four short reads, around 10–12 minutes each.",
+    imageCta: "<b>Read all four parts</b> in the Vedanta Yojana app or at vedantayojana.org",
     app: "Or in the Vedanta Yojana app",
     forward: "Forward this to someone who loves the Gītā.",
-    igCta: "Read the post in the Vedanta Yojana app on iPhone and Android, or at vedantayojana.org (link in bio).",
+    igCta: "Open Library → Srimad Bhagavad Gītā in the Vedanta Yojana app, or read all four parts at vedantayojana.org (link in bio).",
   },
   kn: {
     suffix: "-kn", locale: "kn-IN", font: "'VY Kannada', 'VY Latin', 'VY Deva', serif",
     title: "ಗೀತಾ ಜಯಂತಿ", ekadasi: "ವೈಕುಂಠ ಏಕಾದಶಿ", shlokam: "ಚರಮ ಶ್ಲೋಕ · 18.66",
-    read: "ಲೇಖನವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ", readFree: "ಲೇಖನವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ",
-    imageCta: "<b>ಲೇಖನವನ್ನು</b> ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ",
+    read: "ನಾಲ್ಕೂ ಭಾಗಗಳನ್ನು ಉಚಿತವಾಗಿ ಓದಿ", readFree: "ನಾಲ್ಕೂ ಭಾಗಗಳನ್ನು ಉಚಿತವಾಗಿ ಓದಿ",
+    summary: "ಸ್ವಾಮಿ ಆಳವಂದಾರ್, ಸ್ವಾಮಿ ರಾಮಾನುಜರು ಮತ್ತು ಸ್ವಾಮಿ ದೇಶಿಕನ್ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಭಗವದ್ ಗೀತೆಯ ಹದಿನೆಂಟು ಅಧ್ಯಾಯಗಳನ್ನೂ ಚರಮ ಶ್ಲೋಕವನ್ನೂ ಪರಿಚಯಿಸುವ ನಾಲ್ಕು ಭಾಗಗಳು. ಪ್ರತಿ ಭಾಗಕ್ಕೂ ಸುಮಾರು 10–12 ನಿಮಿಷಗಳು.",
+    imageCta: "<b>ನಾಲ್ಕೂ ಭಾಗಗಳನ್ನು</b> ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ",
     app: "ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲೂ ಓದಬಹುದು",
     forward: "ಗೀತೆಯನ್ನು ಪ್ರೀತಿಸುವವರಿಗೆ ಇದನ್ನು ಕಳುಹಿಸಿ.",
-    igCta: "ಲೇಖನವನ್ನು iPhone ಮತ್ತು Android ನಲ್ಲಿರುವ ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ಓದಿ (ಲಿಂಕ್ ಬಯೋದಲ್ಲಿದೆ).",
+    igCta: "ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲಿ ಶ್ರೀಮದ್ ಭಗವದ್ ಗೀತೆ ಸರಣಿಯನ್ನು ತೆರೆಯಿರಿ ಅಥವಾ vedantayojana.org ನಲ್ಲಿ ನಾಲ್ಕೂ ಭಾಗಗಳನ್ನು ಓದಿ (ಲಿಂಕ್ ಬಯೋದಲ್ಲಿದೆ).",
   },
 };
 
 function load(lang) {
   const L = LANG[lang];
-  const ch = readJson(`content/library/${BOOK}/chapters/${SLUG}.json`);
   const book = readJson(`content/library/${BOOK}/book.json`);
-  const all = readJson("content/announcements.json");
-  const wn = (all.announcements ?? all).find((a) => a.id === "2026-12-20-gita-jayanti-post");
-  if (!wn) throw new Error("No What's New entry for the post");
-  if (`${SITE}${wn.link.href}/` !== URL) throw new Error(`What's New links to ${wn.link.href}, kit links to ${URL}`);
+  const slugs = book.chapterOrder.filter((slug) => /^gita-jayanti(?:-[234])?$/.test(slug));
+  if (slugs.length !== 4 || slugs[0] !== SLUG) throw new Error("Expected all four Gītā Jayantī parts in reading order");
+  const chapters = slugs.map((slug) => readJson(`content/library/${BOOK}/chapters/${slug}.json`));
   const hook = readJson("docs/social/gita-jayanti-2026/hooks.json")[lang];
 
-  const en = ch.body.split("\n\n");
-  const paras = lang === "en" ? en : ch.translations[lang].body.split("\n\n");
+  // Search the whole four-part read: the Charama Shlokam now lives in Part 4.
+  const en = chapters.flatMap((chapter) => chapter.body.split("\n\n"));
+  const paras = lang === "en" ? en : chapters.flatMap((chapter) => chapter.translations[lang].body.split("\n\n"));
   if (paras.length !== en.length) throw new Error(`${lang}: paragraphs do not line up with the English`);
   // The Devanagari of 18.66, its transliteration (IAST, or the Kannada script) and its meaning follow it.
   const di = en.findIndex((p) => p.startsWith("सर्वधर्मान्परित्यज्य"));
   if (di < 0 || paras[di] !== en[di]) throw new Error(`${lang}: Charama Shlokam not found or altered`);
   const lines = (p) => p.split("\n").map((l) => l.trim());
-  const w = lang === "en" ? wn : { ...wn, ...wn.translations[lang] };
   return {
     lang, L, hook,
     deva: lines(paras[di]), roman: lines(paras[di + 1]),
     meaning: paras[di + 2].trim(),
     series: lang === "en" ? book.title : book.translations[lang].title,
-    date: new Date(ch.publishAt).toLocaleDateString(L.locale, { weekday: "long", day: "numeric", month: "long", timeZone: "Asia/Kolkata" }),
-    summary: w.body,
+    date: new Date(chapters[0].publishAt).toLocaleDateString(L.locale, { weekday: "long", day: "numeric", month: "long", timeZone: "Asia/Kolkata" }),
+    summary: L.summary,
   };
 }
 
@@ -173,7 +173,7 @@ function copyMd(d) {
   const img = `image${L.suffix}.png`;
   return [
     `# Gītā Jayantī social kit (${d.lang === "en" ? "English" : "Kannada"})`, "",
-    "The post opened on 20 December 2026 at 06:30 IST, so the link works now.", "",
+    "All four parts are available. Every reading link below opens the Srimad Bhagavad Gītā series in the Library.", "",
     `Link: ${URL}`, "",
     `One image, \`${img}\` (1080×1350), for every channel below.`, "",
     "## 1. WhatsApp Status", "",
