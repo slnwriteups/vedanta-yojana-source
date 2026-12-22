@@ -4,6 +4,7 @@ import Ionicons from "@expo/vector-icons/Ionicons";
 import { useEffect, useMemo, useRef, useState, type ComponentRef } from "react";
 import {
   AccessibilityInfo,
+  ActivityIndicator,
   PanResponder,
   Pressable,
   ScrollView,
@@ -33,7 +34,7 @@ import { reportDepth } from "../../../../services/readingPingService.ts";
 import { useBookmarks } from "../../../../bookmarks-context.ts";
 import { chapterOpensLabel, chapterPositionLabel, minReadLabel, nowReadingAnnouncement, useT } from "../../../../ui-strings.ts";
 import { isReleased, releasedOnly } from "../../../../../content-lib/release.ts";
-import { getOfflineBookImageUri, isBookAvailable, loadOfflineBook } from "../../../../services/bookOfflineService.ts";
+import { downloadBook, getOfflineBookImageUri, isBookAvailable, loadOfflineBook } from "../../../../services/bookOfflineService.ts";
 import { getLibraryCatalogEntry } from "../../../../services/libraryCatalogService.ts";
 import type { MobileChapter as Chapter } from "../../../../../content-lib/mobile-content.ts";
 import { CHAPTER_END_THRESHOLD } from "../../../../../content-lib/reading-progress.ts";
@@ -132,7 +133,27 @@ export default function LibraryChapterScreen() {
   // bookSlug change if the reader deletes the book while this exact
   // chapter is open (an edge case handled by offlineBook simply becoming
   // null on the next chapter switch, not by watching for it live here).
-  const offlineBook = useMemo(() => (isBookAvailable(bookSlug) ? loadOfflineBook(bookSlug) : null), [bookSlug]);
+  // A chapter opened directly (What's New, a notification, a site link, a
+  // bookmark) may belong to a book that isn't on this device yet: download
+  // it here and show the text, rather than send the reader to a Download
+  // button (owner direction, 22 December 2026). downloadVersion re-reads
+  // the book once that download finishes.
+  const [downloadVersion, setDownloadVersion] = useState(0);
+  const [downloadFailed, setDownloadFailed] = useState(false);
+  const offlineBook = useMemo(() => (isBookAvailable(bookSlug) ? loadOfflineBook(bookSlug) : null), [bookSlug, downloadVersion]);
+  useEffect(() => {
+    if (offlineBook) return;
+    if (downloadFailed) return;
+    let cancelled = false;
+    downloadBook(bookSlug).then((result) => {
+      if (cancelled) return;
+      if (result.success) setDownloadVersion((v) => v + 1);
+      else setDownloadFailed(true);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [bookSlug, offlineBook, downloadFailed]);
   const foundChapter = offlineBook?.chapters.find((c) => c.slug === chapterSlug) ?? null;
   // Timed release (content-lib/release.ts): a chapter that is not out yet is not shown.
   const pendingPublishAt = foundChapter && !isReleased(foundChapter.publishAt, Date.now()) ? foundChapter.publishAt ?? null : null;
@@ -226,22 +247,29 @@ export default function LibraryChapterScreen() {
   }, [markBookFinished, bookSlug, chapterSlug]);
 
   if (!offlineBook) {
-    // The book itself hasn't been downloaded (or was deleted since this
-    // link was saved/bookmarked) -- send the reader to the book screen's
-    // download control rather than showing a bare "not found", since
-    // there IS real content here, just not on this device yet.
     return (
       <View style={[styles.container, { backgroundColor: theme.colors.background }]}>
         <Stack.Screen options={{ title: book?.title ?? t("notFoundTitle") }} />
         <View style={styles.notDownloaded}>
-          <Text style={[styles.empty, { color: theme.colors.muted }]}>{t("bookDownloadToRead")}</Text>
-          <Pressable
-            onPress={() => router.replace(`/library/${bookSlug}` as never)}
-            accessibilityRole="button"
-            style={[styles.downloadLinkButton, { backgroundColor: theme.colors.accent }]}
-          >
-            <Text style={styles.downloadLinkButtonText}>{t("bookDownloadButton")}</Text>
-          </Pressable>
+          {downloadFailed ? (
+            <>
+              <Text style={[styles.empty, { color: theme.colors.muted }]}>{t("bookDownloadFailed")}</Text>
+              <Pressable
+                onPress={() => setDownloadFailed(false)}
+                accessibilityRole="button"
+                style={[styles.downloadLinkButton, { backgroundColor: theme.colors.accent }]}
+              >
+                <Text style={styles.downloadLinkButtonText}>{t("bookTryAgain")}</Text>
+              </Pressable>
+            </>
+          ) : (
+            <View style={styles.downloadingRow}>
+              <ActivityIndicator color={theme.colors.accent} />
+              <Text accessibilityLiveRegion="polite" style={[styles.empty, { color: theme.colors.muted }]}>
+                {t("bookDownloading")}
+              </Text>
+            </View>
+          )}
         </View>
       </View>
     );
@@ -448,6 +476,11 @@ const styles = StyleSheet.create({
     padding: layout.screenPadding,
     gap: spacing.md,
     alignItems: "flex-start",
+  },
+  downloadingRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: spacing.sm,
   },
   downloadLinkButton: {
     minHeight: layout.minTouchTarget,
