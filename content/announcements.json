@@ -852,6 +852,18 @@
       }
     },
     {
+      "id": "2026-12-22-website-links-open-in-app",
+      "date": "2026-12-22",
+      "platforms": [
+        "app"
+      ],
+      "mobilePlatforms": [
+        "android"
+      ],
+      "title": "Website links now open in the app",
+      "body": "Tap a vedantayojana.org link to a book, Divya Desam or What's New, and it opens right here in the app. On Android, install version 1.3.0 (build 20) when the app offers it."
+    },
+    {
       "id": "2026-12-22-tiruppavai-day-7",
       "date": "2026-12-22",
       "publishAt": "2026-12-22T06:30:00+05:30",

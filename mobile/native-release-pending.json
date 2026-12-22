@@ -1,6 +1,0 @@
-{
-  "reason": "App links: opens vedantayojana.org links in the app (iOS associated domains, Android verified intent filters). Remove this file when android-v20 is published and public/app-version.json points at it.",
-  "androidVersionCode": 20,
-  "publishedAndroidVersionCode": 19,
-  "version": "1.3.0"
-}

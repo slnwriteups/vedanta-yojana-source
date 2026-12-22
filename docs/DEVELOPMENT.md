@@ -235,6 +235,34 @@ the workflow is ever narrowed to one:
   lack its native module, show a button that opens it in the device's
   player instead (`mobile/components/AnnouncementMedia.tsx`;
   `mobile/tests/announcement-video.test.ts` keeps the import guarded).
+- **APK update prompt and versionCode:** an update replaces the
+  JavaScript bundle and, with it, `Constants.expoConfig`: after an update
+  launches, expo-constants returns the update manifest's
+  `extra.expoClient`, which is `mobile/app.json` as it stood when the
+  update was published. Android's runtime follows `expo.version`, so APKs
+  with different versionCodes (v18 and v19 both run 1.3.0) share every
+  update, and the versionCode bump for a new APK reaches all of them by
+  OTA as soon as it lands on `main`. So nothing in JavaScript knows which
+  APK is installed. Rules:
+  1. `mobile/services/updateCheckService.ts` reads the installed
+     versionCode from the APK, through expo-application's native module
+     (`ExpoApplication.nativeBuildVersion`, from Android's
+     PackageManager). Never from `Constants.expoConfig`, `app.json` or a
+     constant in the bundle: from v18 to this fix, v18 installs running
+     updates published after the bump to 19 read 19 and were never
+     offered v19.
+  2. expo-application is not a direct dependency: expo-notifications
+     brings it in (58.1.2 since v18), and autolinking compiles it into
+     every Android and iOS build. `mobile/tests/update-check-version.test.ts`
+     fails if it leaves `mobile/package-lock.json` or changes version;
+     changing it is a native change that needs new builds and a passing
+     `check-ios-links.mjs`.
+  3. Bumping `versionCode` in `mobile/app.json` on `main` before the APK
+     exists is safe. `public/app-version.json` advertises a versionCode
+     only once that signed APK is published as `android-v<versionCode>`
+     in the releases repository; until then `mobile/native-release-pending.json`
+     records the staged release (`tests/app/app-version-manifest.test.ts`
+     enforces both).
 - **Baseline:** v16 is the first OTA-enabled build (EAS build
   `1f5e3c13-39f7-4766-82ba-57712d373153`, production-signed). v15 and
   earlier have OTA disabled and must be upgraded to v16 by installing

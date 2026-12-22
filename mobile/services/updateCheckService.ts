@@ -1,4 +1,4 @@
-import Constants from "expo-constants";
+import { requireOptionalNativeModule } from "expo";
 import { Platform } from "react-native";
 import { isTrustedApkUrl } from "./apkUrlPolicy.ts";
 
@@ -16,12 +16,20 @@ import { isTrustedApkUrl } from "./apkUrlPolicy.ts";
  * has that -- so "check and prompt" is the real ceiling here, not a
  * missing feature.
  *
- * `Constants.expoConfig.android.versionCode` (not the deprecated
- * `Constants.nativeBuildVersion`, and not `expo-application`, which
- * isn't a dependency) is reliable for this: expo-updates OTA updates
- * only replace the JS bundle for the same runtimeVersion (= app version),
- * and versionCode is native-only, so this value always matches the
- * installed native build.
+ * The installed versionCode must come from the APK itself, never from
+ * JavaScript. The bundle and `Constants.expoConfig` both arrive by OTA:
+ * after an update launches, expo-constants returns that update's
+ * manifest `extra.expoClient`, which is mobile/app.json as it stood when
+ * the update was published. Android's runtime follows `expo.version`, so
+ * every APK on runtime 1.3.0 gets the same updates; once a versionCode
+ * bump reached main, an older APK running that update believed it was
+ * the new build and never saw the prompt (v18 installs read 19 that way).
+ *
+ * expo-application's native module reads PackageManager's versionCode.
+ * It is not a direct dependency, but expo-notifications depends on it,
+ * so autolinking has compiled it into every APK on runtime 1.3.0 (v18 on)
+ * and every iOS build; mobile/tests/update-check-version.test.ts keeps it
+ * linked. Using it adds no native code.
  */
 
 const VERSION_MANIFEST_URL = "https://vedantayojana.org/app-version.json";
@@ -52,24 +60,30 @@ function isValidManifest(value: unknown): value is VersionManifest {
 }
 
 /**
+ * The versionCode of the APK installed on this phone, or null if the
+ * build somehow lacks expo-application's native module. Null means no
+ * prompt: guessing from JavaScript is exactly the bug described above.
+ */
+export function installedVersionCode(): number | null {
+  const application = requireOptionalNativeModule<{ nativeBuildVersion?: string }>("ExpoApplication");
+  const versionCode = Number(application?.nativeBuildVersion);
+  return Number.isInteger(versionCode) && versionCode > 0 ? versionCode : null;
+}
+
+/**
  * Returns update details if a newer build is published, or null if
  * not on Android, already current, unreachable, or the manifest is malformed -- never
  * throws, and never fabricates an update that isn't real. The caller
  * fires this fire-and-forget on mount; it must never block app
  * startup or be treated as an error when it resolves to null.
  */
-export const BUILD_VERSION_CODE = 20;
-
 export async function checkForUpdate(): Promise<UpdateInfo | null> {
   // iOS installs come from the App Store, which delivers native updates
   // itself; pointing an iPhone at an APK download would be meaningless
   // (and is grounds for App Store rejection under guideline 2.5.2).
   if (Platform.OS !== "android") return null;
-  const currentVersionCode =
-    typeof Constants.expoConfig?.android?.versionCode === "number"
-      ? Constants.expoConfig.android.versionCode
-      : BUILD_VERSION_CODE;
-  if (typeof currentVersionCode !== "number") return null;
+  const currentVersionCode = installedVersionCode();
+  if (currentVersionCode === null) return null;
 
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
