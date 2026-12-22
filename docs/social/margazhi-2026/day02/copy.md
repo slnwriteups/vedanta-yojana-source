@@ -29,7 +29,7 @@ Read today's post: https://vedantayojana.org/library/margazhi-thingalil-tiruppav
 
 ## 2. WhatsApp message (groups and broadcast lists)
 
-Send `image.png`, then this message (962 characters):
+Send `image.png`, then this message (738 characters):
 
 ```text
 *Mārgazhi Thingalil Tiruppāvai*
@@ -50,12 +50,6 @@ What the vow asks: sing of the Lord on the Ocean of Milk; give up ghee, milk, ko
 
 📖 Read today's post, free:
 https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-2-vaiyattu-vazhvirgal/
-
-📱 Or in the Vedanta Yojana app:
-iPhone: https://apps.apple.com/app/vedanta-yojana/id6817639347
-Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
-
-🙏 Forward this to someone keeping the Mārgazhi vow.
 ```
 
 ## 3. Instagram post

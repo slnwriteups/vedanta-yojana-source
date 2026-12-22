@@ -29,7 +29,7 @@ Read today's post: https://vedantayojana.org/library/margazhi-thingalil-tiruppav
 
 ## 2. WhatsApp message (groups and broadcast lists)
 
-Send `image.png`, then this message (895 characters):
+Send `image.png`, then this message (725 characters):
 
 ```text
 *Mārgazhi Thingalil Tiruppāvai*
@@ -50,10 +50,6 @@ The last of the waking Pāsurams. The girls call on the Lord who frees the Devas
 
 📖 Read today's post, free:
 https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-20-muppattu-muvar/
-
-📱 Or in the Vedanta Yojana app:
-iPhone: https://apps.apple.com/app/vedanta-yojana/id6817639347
-Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
 ```
 
 ## 3. Instagram post

@@ -28,11 +28,18 @@ the full post in the app or on the website. Day 30 says "Read the final post"
   rerun the script for that day. Kannada hooks are in `hooks.kn.json`,
   translated from the approved English using each post's own Kannada wording
   and the Kannada glossary.
-- Fixed lines ("Read today's post", the app line) were approved by the owner
+- Fixed lines ("Read today's post") were approved by the owner
   on 17 December 2026. The owner removed the forwarding line from the
   WhatsApp message and the sharing line from the Instagram caption that day.
 - Never add a line asking readers to forward or share (in any language).
   The generator refuses to write one.
+- Owner direction, 22 December 2026: no App Store, Play Store or GitHub
+  download links in any kit text, in any language. Use only the day's own
+  vedantayojana.org link: it opens in the app when a supporting version is
+  installed (iPhone 1.3.4 or later, Android 1.3.0 build 20 or later) and on
+  the website otherwise. The WhatsApp message ends at the day's link. The
+  generator stops with an error if the status, caption, message or
+  Instagram caption contains apps.apple.com, play.google.com or github.com.
 
 No commentator is named and no source line is added.
 

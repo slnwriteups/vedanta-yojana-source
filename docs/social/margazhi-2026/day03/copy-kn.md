@@ -29,7 +29,7 @@ Text-only status instead (409 / 700 characters):
 
 ## 2. WhatsApp message (groups and broadcast lists)
 
-Send `image-kn.png`, then this message (958 characters):
+Send `image-kn.png`, then this message (738 characters):
 
 ```text
 *ಮಾರ್ಗೞಿ ತಿಂಗಳಿಲ್ ತಿರುಪ್ಪಾವೈ*
@@ -50,12 +50,6 @@ _ನೀಂಗಾದ ಶೆಲ್ವಂ ನಿಱೈಂದೇಲೋರ್ ಎಂ 
 
 📖 ಇಂದಿನ ಬರಹವನ್ನು ಉಚಿತವಾಗಿ ಓದಿ:
 https://vedantayojana.org/library/margazhi-thingalil-tiruppavai/day-3-ongi-ulagalanda/
-
-📱 ವೇದಾಂತ ಯೋಜನೆ ಆ್ಯಪ್‌ನಲ್ಲೂ ಓದಬಹುದು:
-iPhone: https://apps.apple.com/app/vedanta-yojana/id6817639347
-Android: https://github.com/slnwriteups/vedanta-yojana-releases/releases
-
-🙏 ಮಾರ್ಗೞಿ ವ್ರತ ಆಚರಿಸುವವರಿಗೆ ಇದನ್ನು ಕಳುಹಿಸಿ.
 ```
 
 ## 3. Instagram post
