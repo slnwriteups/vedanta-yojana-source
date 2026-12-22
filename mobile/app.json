@@ -18,7 +18,7 @@
       "associatedDomains": ["applinks:vedantayojana.org"],
       "version": "1.3.4",
       "runtimeVersion": "1.3.0",
-      "buildNumber": "32",
+      "buildNumber": "33",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "NSLocationWhenInUseUsageDescription": "Vedanta Yojana uses your approximate location to show today's Panchangam (tithi, nakshatram, Ekadashi) for where you are."
