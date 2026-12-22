@@ -10,7 +10,8 @@ import { fileURLToPath } from "node:url";
  *
  * Why this exists: the manifest is hand-maintained -- no build script
  * generates it -- and mobile/services/updateCheckService.ts offers an
- * update only when `manifest.versionCode > installedVersionCode`. So a
+ * update only when `manifest.versionCode > installedVersionCode` (read from
+ * the APK itself; see mobile/tests/update-check-version.test.ts). So a
  * manifest left behind after a release does not fail loudly; it silently
  * tells every user they are already current. That is exactly what
  * happened between android-v10 and android-v13: the app shipped as
@@ -64,17 +65,6 @@ test("the download manifest matches the shipped build or an explicitly staged na
     publishedManifest().versionCode,
     expoConfig().android.versionCode,
     "public/app-version.json is behind mobile/app.json -- installed users will never be offered the newer build",
-  );
-});
-
-test("updateCheckService BUILD_VERSION_CODE matches mobile/app.json versionCode", () => {
-  const fileContent = fs.readFileSync(path.join(REPO_ROOT, "mobile/services/updateCheckService.ts"), "utf8");
-  const match = fileContent.match(/export const BUILD_VERSION_CODE = (\d+);/);
-  assert.ok(match, "BUILD_VERSION_CODE constant must exist in updateCheckService.ts");
-  assert.equal(
-    Number(match[1]),
-    expoConfig().android.versionCode,
-    "BUILD_VERSION_CODE in mobile/services/updateCheckService.ts must match mobile/app.json",
   );
 });
 
