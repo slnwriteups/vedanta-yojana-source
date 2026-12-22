@@ -2238,6 +2238,426 @@
           "warnings": 1
         }
       }
+    },
+    {
+      "checkedAt": "2026-12-19T18:43:36.427Z",
+      "trigger": "deploy",
+      "pages": 577,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-19T19:31:31.774Z",
+      "trigger": "deploy",
+      "pages": 578,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-19T19:39:46.997Z",
+      "trigger": "deploy",
+      "pages": 578,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-19T19:52:28.555Z",
+      "trigger": "deploy",
+      "pages": 578,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T00:03:15.703Z",
+      "trigger": "deploy",
+      "pages": 578,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T01:21:50.611Z",
+      "trigger": "deploy",
+      "pages": 580,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T01:35:58.854Z",
+      "trigger": "deploy",
+      "pages": 580,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T02:25:09.194Z",
+      "trigger": "deploy",
+      "pages": 580,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T02:48:21.786Z",
+      "trigger": "deploy",
+      "pages": 580,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T03:06:31.382Z",
+      "trigger": "deploy",
+      "pages": 580,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T03:17:51.794Z",
+      "trigger": "deploy",
+      "pages": 580,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T03:41:51.091Z",
+      "trigger": "deploy",
+      "pages": 580,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T03:49:54.334Z",
+      "trigger": "deploy",
+      "pages": 580,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T04:05:05.022Z",
+      "trigger": "deploy",
+      "pages": 583,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T07:13:47.581Z",
+      "trigger": "deploy",
+      "pages": 583,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T07:39:37.899Z",
+      "trigger": "deploy",
+      "pages": 583,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-20T16:59:38.110Z",
+      "trigger": "deploy",
+      "pages": 583,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-21T00:36:47.882Z",
+      "trigger": "deploy",
+      "pages": 583,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-21T10:39:34.986Z",
+      "trigger": "weekly",
+      "pages": 583,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
+    },
+    {
+      "checkedAt": "2026-12-21T18:11:42.922Z",
+      "trigger": "deploy",
+      "pages": 584,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
     }
   ]
 }

@@ -109,7 +109,7 @@ Generation follows the live conventions:
 - Verses are derived from the Devanagari already in the English, never from the romanisation.
 - Kannada and Telugu write a class nasal before its own class as anusvara (ವೇಂಕಟ, వేంకట).
 - Tamil uses the Grantha rules of the guide (§5.2): ś → ஶ, dental n is ந at the start of a word and before த/ந, and ன elsewhere.
-- Hindi repeats the Devanagari, with ASCII bars and Western digits.
+- Hindi leaves out the romanised couplet: the Devanagari block above it is already in Hindi's script (TRANSLATION-GUIDE §5.1).
 
 Hand-placed word breaks inside compounds, as in some older Tamil verses, cannot be generated. Polish them by hand if wanted; merge never overwrites them.
 

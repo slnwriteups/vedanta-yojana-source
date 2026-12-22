@@ -86,12 +86,23 @@ test(".nvmrc and package.json engines agree on the Node major version", () => {
   assert.ok(pkg.engines?.node.includes(nvmrc));
 });
 
-test("package.json's ci script runs the same four checks in the same order as the workflow", () => {
+test("package.json's ci script runs the same checks in the same order as the workflow", () => {
   const pkg = JSON.parse(read("package.json"));
   assert.equal(
     pkg.scripts.ci,
-    "npm run test:content && npm run test:app && npm run typecheck && npm run build"
+    "npm run test:content && npm run test:translations:all && npm run test:app && npm run typecheck && npm run build"
   );
+});
+
+test("the CI workflow fails on any translation error in the whole library (zero-error rule)", () => {
+  const source = read(WORKFLOW_PATH);
+  const contentIdx = source.indexOf("npm run test:content");
+  const translationsIdx = source.indexOf("npm run test:translations:all");
+  assert.ok(translationsIdx !== -1, "expected the whole-library translation check");
+  assert.ok(contentIdx < translationsIdx && translationsIdx < source.indexOf("npm run test:app"));
+  const pkg = JSON.parse(read("package.json"));
+  assert.match(pkg.scripts["test:translations:all"], /test-translation-quality\.ts --all --strict/);
+  assert.match(pkg.scripts["test:translations:all"], /translation-engine\/cli\.ts check --all/);
 });
 
 test(".gitignore still excludes generated artifacts and still does NOT exclude content/content-extraction/images", () => {

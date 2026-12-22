@@ -39,7 +39,7 @@ test("A: the default content loader resolves the real repository /content direct
   // 5 books plus the 3 blog series (kind "blog") published from the old blogs.
   assert.equal(loadBooks().filter((b) => b.kind === "book").length, 5);
   // ...and the Mārgazhi Thingalil Tiruppāvai series.
-  assert.equal(loadBooks().filter((b) => b.kind === "blog").length, 4);
+  assert.equal(loadBooks().filter((b) => b.kind === "blog").length, 5);
   assert.equal(loadKnowledge().length, 1);
 });
 

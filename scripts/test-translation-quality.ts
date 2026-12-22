@@ -3,20 +3,21 @@ import fs from "node:fs";
 import path from "node:path";
 import type { LanguageCode } from "../content-lib/schemas/language.ts";
 import { paragraphCount, scriptFindings, type Finding } from "./translation/checks.ts";
-import { LANGS } from "./translation/mechanical.ts";
+import { classify, LANGS, splitParagraphs } from "./translation/mechanical.ts";
 import { args, readJson, ROOT } from "./translation/work.ts";
 
 /**
  * Quality gate for translations (docs/TRANSLATION-GUIDE.md §3, §4, §9).
- * Exits 1 if any error is found.
+ * Exits 1 if any error is found, or, with --strict, any warning.
  *
- *   node scripts/test-translation-quality.ts [--changed[=<base ref>]] [--all] [--files=a.json,b.json]
+ *   node scripts/test-translation-quality.ts [--changed[=<base ref>]] [--all] [--files=a.json,b.json] [--strict]
  *
  * --changed  content files changed against a base ref (default origin/main),
  *            plus uncommitted changes. This is what the pull-request check runs.
- * --all      every content file (older chapters predate some rules; expect
- *            a few findings).
+ * --all      every content file. Since 20 Dec 2026 the library has no errors
+ *            and no warnings; CI runs `--all --strict` (TRANSLATION-GUIDE §12).
  * --files    an explicit list.
+ * --strict   treat warnings as failures too.
  *
  * Errors: paragraph-count parity with the English body, Kannada/Telugu (and
  * other) script leaks, native digits outside verse lines, gloss echo
@@ -74,7 +75,10 @@ for (const file of files) {
     if (typeof r.body === "string" && typeof t?.body === "string") {
       const en = paragraphCount(r.body);
       const tr = paragraphCount(t.body);
-      if (en !== tr) results.push({ file, lang, finding: { level: "error", rule: "paragraph-parity", detail: `${en} English paragraphs, ${tr} in ${lang}` } });
+      // Hindi may leave out the romanised couplet under a Devanagari verse
+      // (TRANSLATION-GUIDE §5.1); older Hindi content repeats the Devanagari there instead.
+      const enWithoutRoman = lang === "hi" ? en - classify(splitParagraphs(r.body)).filter((k) => k === "roman").length : en;
+      if (tr !== en && tr !== enWithoutRoman) results.push({ file, lang, finding: { level: "error", rule: "paragraph-parity", detail: `${en} English paragraphs, ${tr} in ${lang}` } });
     }
     if (typeof r.sthalaPuranam === "string" && typeof t?.sthalaPuranam === "string") {
       const en = paragraphCount(r.sthalaPuranam);
@@ -92,4 +96,4 @@ const errors = results.filter((r) => r.finding.level === "error");
 const warnings = results.length - errors.length;
 for (const r of results) console.log(`${r.finding.level === "error" ? "ERROR  " : "warning"} ${r.file} [${r.lang}] ${r.finding.rule}: ${r.finding.detail}`);
 console.log(`\nChecked ${files.length} content file(s): ${errors.length} error(s), ${warnings} warning(s).`);
-if (errors.length) process.exit(1);
+if (errors.length || (a.strict && warnings)) process.exit(1);

@@ -12,7 +12,7 @@ Read the whole guide before starting. Then read, for your language, `docs/transl
 2. **Never edit the English fields while translating.** Translations live only under `translations.<lang>`. Slugs, `chapterOrder`, `order`, `migration`, `images` and `resources` are never changed by a translation.
 3. **Verses are transliterated, never translated.** This covers Sanskrit shlokas, mantras, Upanishad passages and Tamil pasurams. Only the English prose that explains a verse is translated (see [§5](#5-verses-shlokas-pasurams-mantras)).
 4. **The glossaries are binding.** A term that is in `docs/translation-glossaries/<lang>.md` is always written exactly that way. New terms are added to the glossary in the same commit that first uses them.
-5. **Keep the structure one-for-one.** Each English paragraph becomes exactly one translated paragraph, in the same order, with the same blank lines between them (see [§4](#4-structure-and-formatting)).
+5. **Keep the structure one-for-one.** Each English paragraph becomes exactly one translated paragraph, in the same order, with the same blank lines between them (see [§4](#4-structure-and-formatting)). The one exception: Hindi leaves out the romanised couplet under a Devanagari verse ([§5.1](#51-the-verse-block)).
 6. **Dignified, natural prose.** The benchmark is the Divya Desam translations. Translations are faithful, clear and readable, in a dignified, traditional, scholarly and devotional register (the literary register of the Vadakalai Sri Vaishnava sampradāya, faithful to Viśiṣṭādvaita), natural and accessible to educated general readers. They have no unnecessary ornamentation, artificial archaism, colloquialism, embellishment or invented explanations. This clarifies Standard §4 ("neither ornate nor literary"), as the owner directed on 2026-10-31: "literary" there means ornamented, not the traditional register. The fidelity rules above are unchanged and always come first.
 7. **Announcements need the owner's approval.** Finishing a translation is a change readers notice. Follow `CLAUDE.md`: propose the exact What's New title and body and wait for approval. Never add one on your own.
 
@@ -108,7 +108,7 @@ In the English, a Sanskrit verse is printed as a **Devanagari couplet, a blank l
 
 - **Keep the Devanagari lines exactly as they are**, character for character, with `।` and `॥ १ ॥`.
 - **Replace the romanised lines with the same verse written in your script.** End the first half with ` |` and the end of the verse with ` ||` or ` || 1 ||` (ASCII bars and Western digits, as in the live content).
-- **Hindi:** Devanagari is already Hindi's script, so the live content repeats the Devanagari couplet in place of the romanised one, using ASCII ` |` and ` ||` and Western digits. Follow that.
+- **Hindi:** Devanagari is already Hindi's script, so **leave the romanised couplet out**: the Hindi body has the Devanagari couplet only, and one paragraph fewer than the English for each such verse (`npm run test:translations` allows this). Owner direction, 20 December 2026. Older Hindi content repeats the Devanagari couplet in place of the romanised one; that is still accepted, but don't do it in new work.
 - **Keep the line layout.** Each transliterated line sits exactly two lines below its Devanagari line. The app recognises a verse by that shape. A four-pada verse printed as two lines stays two lines.
 
 Example, from `the-sudarsana-ashtakam.json`, Tamil:
@@ -219,6 +219,7 @@ For a whole book, use the scripted session workflow in [`TRANSLATION-WORKFLOW.md
 npm run test:content      # schemas, typography, sections, verse layout, file counts
 npm run typecheck
 npm run test:translations   # parity, script leaks, digits, gloss echo on changed files
+npm run test:translations:all   # the whole library, as CI runs it: must report 0 errors and 0 warnings (§12)
 ```
 
 Quick content checks for one language (`LANG=ta|kn|hi|te`). Run them on the chapters you changed:
@@ -240,7 +241,7 @@ for (const f of files) {
 }'
 ```
 
-Fix every line it prints, or explain it in the commit message. Some older chapters predate the paragraph rule.
+Fix every line it prints. CI fails on any error anywhere in the library (§12), so an error cannot be explained away in a commit message.
 
 ---
 
@@ -273,3 +274,22 @@ Fix every line it prints, or explain it in the commit message. Some older chapte
 - **Book and part titles:** `content/library/azhwar-vaibhavam/book.json`.
 - **Terms:** `docs/translation-glossaries/{ta,kn,hi,te}.md`.
 - **History and past decisions:** `DOCUMENTATION.md` §9 and `docs/BLOG-TRANSLATION-PROGRESS.md`.
+
+---
+
+## 12. Zero-error rule
+
+Owner direction, 20 December 2026: the library carries **no translation errors**. `npm run test:translations:all` runs `scripts/test-translation-quality.ts --all` and the engine's `check --all` over every content file, and CI (`ci.yml`) fails on a single error, in a file the pull request touched or not. Its quality check runs with `--strict`, so warnings fail CI too: a Hindi Perso-Arabic word (write `सहस्र` for हज़ार, `आरंभ` for शुरू) or a Divya Desam `sthalaPuranam` whose paragraphs don't match the English. The engine's `baseline.json` only shrinks: prune fixed entries with `node tools/translation-engine/cli.ts baseline --prune` and never add new ones.
+
+These are the mistakes that produced the 101 errors cleared that day. Each one fails CI now:
+
+1. **No title paragraph the English lacks.** The title lives in `translations.<lang>.title`. Don't repeat it as the first body paragraph unless the English body also opens with its title.
+2. **Keep the English line and paragraph structure.** One paragraph for each English paragraph, and, within a verse or a list paragraph, one line for each English line (§4). Don't merge two English paragraphs or split one.
+3. **Devanagari verse blocks are copied verbatim** from the English in all four languages, character for character (§5.1), avagraha `ऽ` included. Hindi gives each verse once, with no romanised couplet.
+4. **The avagraha follows the script.** Write `ಽ` in Kannada and `ఽ` in Telugu transliterations, and drop it in Tamil (`விஷமேபி`). Inside a kept Devanagari block it stays `ऽ`.
+5. **No letters from another script.** Write no Devanagari inside Tamil, Kannada or Telugu prose, no Telugu letter in Kannada (`ಭరత` → `ಭರತ`) and no Kannada letter in Telugu. Write the visarga in the target script (`நமஃ`, not `நமः`).
+6. **No gloss echo.** Never write the same word inside and before the brackets, as in `अयोध्या (अयोध्या)` (§4).
+7. **When the English is rewritten, re-translate every language.** A translation of an older English draft fails parity. Translate the current English in full, in the order hi → ta → kn → te.
+8. **Follow the glossary's forbidden forms.** In Hindi, for example, write `पेरुमाल`, never `पेरुमाळ्`. The engine blocks every form the glossaries forbid.
+9. **English verse source keeps the §5.1 layout:** the Devanagari couplet, a blank line, then the transliteration, ending with `|` / `||`. Otherwise the verse is sent to translators as prose.
+
