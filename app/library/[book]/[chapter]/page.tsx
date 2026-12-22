@@ -11,6 +11,7 @@ import { LocalizedChapterBody } from "@/components/library/LocalizedChapterBody"
 import { ReadingPositionTracker } from "@/components/library/ReadingPositionTracker";
 import { BookFinishedTracker } from "@/components/library/BookFinishedTracker";
 import { BookmarkButton } from "@/components/library/BookmarkButton";
+import { OpenInAppButton } from "@/components/library/OpenInAppButton";
 import { ChapterNotYetOpen, ReleaseGate } from "@/components/library/ReleaseGate";
 import { isReleased } from "@/content-lib/release.ts";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -126,6 +127,8 @@ export default async function LibraryChapterPage({
       />
 
       <ReadingPositionTracker bookSlug={book.slug} chapterSlug={chapter.slug} />
+
+      <OpenInAppButton bookSlug={book.slug} chapterSlug={chapter.slug} />
 
       <ReleaseGate
         publishAt={chapter.publishAt}
