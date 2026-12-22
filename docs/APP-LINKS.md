@@ -21,14 +21,14 @@ app directly when it is installed.
   matching `docs/APK-VERIFICATION.md`). If the app is also on Google Play
   with Play App Signing, add the Play app-signing certificate's SHA-256 from
   the Play Console to the same list.
-- iOS: `public/.well-known/apple-app-site-association` (no file extension):
+- iOS: `public/.well-known/apple-app-site-association` (no file extension), Team ID `LT35SU8J8M`:
 
   ```json
   {
     "applinks": {
       "details": [
         {
-          "appIDs": ["<TEAM_ID>.com.slnwriteups.vedantayojana"],
+          "appIDs": ["LT35SU8J8M.com.slnwriteups.vedantayojana"],
           "components": [
             { "/": "/library/*" },
             { "/": "/divya-desams/*" },
@@ -40,8 +40,7 @@ app directly when it is installed.
   }
   ```
 
-  `<TEAM_ID>` is the Apple Developer Team ID (Apple Developer account,
-  Membership details).
+  The Team ID is on the Apple Developer account, Membership details.
 - App: `mobile/app.json` declares `ios.associatedDomains`
   (`applinks:vedantayojana.org`) and an Android `intentFilters` entry with
   `autoVerify` for `/library`, `/divya-desams` and `/whats-new`. These are

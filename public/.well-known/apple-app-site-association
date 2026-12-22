@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["LT35SU8J8M.com.slnwriteups.vedantayojana"],
+        "components": [
+          { "/": "/library/*" },
+          { "/": "/divya-desams/*" },
+          { "/": "/whats-new*" }
+        ]
+      }
+    ]
+  }
+}
