@@ -1,6 +1,9 @@
 import { Linking, Platform } from "react-native";
 import { File, Paths } from "expo-file-system";
-import * as FileSystem from "expo-file-system";
+// The old-style functions live in the legacy entry; through the bare
+// entry they are stubs that throw in expo-file-system 58, which sent every
+// update tap to the browser (mobile/tests/file-system-imports.test.ts).
+import * as FileSystem from "expo-file-system/legacy";
 import * as IntentLauncher from "expo-intent-launcher";
 import { isTrustedApkUrl } from "./apkUrlPolicy.ts";
 
