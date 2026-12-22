@@ -852,6 +852,18 @@
       }
     },
     {
+      "id": "2026-12-22-update-android-app",
+      "date": "2026-12-22",
+      "platforms": [
+        "app"
+      ],
+      "mobilePlatforms": [
+        "android"
+      ],
+      "title": "Please update the Android app",
+      "body": "Version 1.3.0 (build 20) is ready. Tap \"Update available\" at the top of the home screen to install it; your bookmarks and settings are kept. After updating, vedantayojana.org links open straight in the app."
+    },
+    {
       "id": "2026-12-22-tiruppavai-day-7",
       "date": "2026-12-22",
       "publishAt": "2026-12-22T06:30:00+05:30",

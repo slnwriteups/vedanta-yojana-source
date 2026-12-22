@@ -1,8 +1,8 @@
 {
   "android": {
-    "versionCode": 19,
+    "versionCode": 20,
     "version": "1.3.0",
-    "url": "https://github.com/slnwriteups/vedanta-yojana-releases/releases/download/android-v19/vedanta-yojana.apk",
-    "notes": "Install Android v1.3.0 (build 19) to watch What's New videos inside the app. Your existing bookmarks and settings are preserved when updating over the current app."
+    "url": "https://github.com/slnwriteups/vedanta-yojana-releases/releases/download/android-v20/vedanta-yojana.apk",
+    "notes": "Install Android v1.3.0 (build 20) so vedantayojana.org links to books, Divya Desams and What's New open straight in the app. Your existing bookmarks and settings are preserved when updating over the current app."
   }
 }
