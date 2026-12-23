@@ -2,7 +2,19 @@
 
 Owner direction, 16 December 2026: in the posts, only Srimad Āṇḍavan of Poundarikapuram and the 44th Azhagiya Singar are named as commentary authorities. Explanations from other scholars are given as unattributed paraphrase. This file keeps, for internal reference only, the attributed English wording as it stood before that change (commit 47a2da0c), post by post and paragraph by paragraph. It is not reader-facing.
 
-All commentary comes from the Tiruppāvai ebooks at sadagopan.org (Srimad Āṇḍavan of Poundarikapuram, Anbil Ramaswamy, V. Sadagopan, and the Āchāryas quoted there).
+## Allowed sources
+
+Owner direction, 23 December 2026: these are the only sources for the series, its translations and its social kits.
+
+1. Sri P. B. Aṇṇaṅgarāchāriar Swami, *Tiruppāvai Divyārtha Dīpikai* (Madras, 1915), the owner-supplied 171-page scan: commentary.
+2. The Tiruppāvai ebooks at sadagopan.org (V. Sadagopan; C. G. Balaji's translation of Srimad Āṇḍavan of Poundarikapuram; Anbil Ramaswamy; the Tamil PRT volume): commentary, including the Āchāryas quoted in them.
+3. prapatti.com: Pāsuram text and transliteration.
+
+Do not use the Tiruppāvai Hṛdayam or any other book, recording or website. This supersedes the additional institutional sources (Ahobila Mutt and Srirangam Āṇḍavan recordings and books) proposed on 18 December 2026.
+
+## Record of attributions
+
+The commentary recorded below comes from the Tiruppāvai ebooks at sadagopan.org (Srimad Āṇḍavan of Poundarikapuram, Anbil Ramaswamy, V. Sadagopan, and the Āchāryas quoted there).
 
 ## The Taniyans (`taniyans`)
 
