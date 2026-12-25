@@ -1,7 +1,8 @@
 OPS=[
-('end',9,"One old commentary sees in its fine workmanship everything in both His realms, living and non-living, each set in its place."),
-('after',10,"and He promised to give them what they asked.","He even asks their pardon: \"It was for Me to come to you where you live and look after you. If I could not come before your trouble began, I could at least have come when it did. I did not; I stayed where I was, and you had to come to Me in your distress to tell Me of it. Forgive Me this fault.\""),
-('end',10,"Yet they still do not say what it is. Told now, they fear, it might slip the mind of this free and sovereign Lord; they will wait until the time is close. They say it at last in the twenty-ninth Pāsuram."),
+('end', 9, 'One old commentary sees in its fine workmanship everything in both His realms, moving and unmoving, each set in its place.'),
+('after', 10, 'and He promised to give them what they asked.', 'Another commentary has Him even ask their pardon: "Was it not My duty to seek you out where you live and look after you? You know My nature. When anyone caught by enemies comes to Me in distress, I say, trembling, \'I should have come before your trouble began, or at least the moment it did. Even that I failed to do: I was taken up with other things, and you had to come and tell Me of your trouble yourselves. Forgive Me this fault.\' So I ask your pardon for making you suffer so much."'),
+('end', 10, 'Another commentary explains why their request remains unspoken: they fear that, if they tell Him at the outset, this free and sovereign Lord might forget. They will come a little closer before making it. They reveal it in the twenty-ninth Pāsuram.'),
+('replace', 10, '"We want only Your grace," they reply. "With that, everything is won. Anything else gives only passing riches."', 'In Srimad Āṇḍavan\'s account, their reply is: "We want only Your grace. With that, everything is won. Anything else gives only passing riches."'),
 ]
 PLAN="""
 | Item | Decision | Placement |

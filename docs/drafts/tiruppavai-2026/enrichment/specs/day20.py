@@ -1,7 +1,7 @@
 OPS=[
-('after',5,"frees them from trembling, wake from sleep!","He goes \"mun\", before them, in time more than in place: He reaches them before the harm does. \"Kappam\" is trembling; it can also be heard as the tribute Rāvaṇa forced the gods to pay, which the Lord brought to an end."),
-('end',6,"There is a second side to it. People are of every kind, and few of them are the same in thought, word and deed. The Lord is straight with all of them by making their way His way, meeting each one where they are."),
-('end',11,"The fan and the mirror stand for everything else the vow needs: the girls name two things and mean them all. In a few days they will name the rest."),
+('after', 5, 'frees them from trembling, wake from sleep!', 'He goes "mun", before them, in time, not in place: He reaches them before the harm does. "Kappam" is trembling; it can also be heard as the tribute Rāvaṇa forced the gods to pay, which the Lord brought to an end.'),
+('end', 6, 'Another reading concerns His dealings with people of many kinds, whose thought, word and deed do not agree. He deals straightforwardly with them, making their way His own.'),
+('end', 11, 'The fan and the mirror stand for everything else the vow needs: the girls name two things and mean them all. In the twenty-sixth Pāsuram they will ask for conches, drums, singers, lamps, flags and a canopy.'),
 ]
 PLAN="""
 | Item | Decision | Placement |

@@ -1,8 +1,8 @@
 OPS=[
-('after',4,"like a physician with a different medicine for each patient.","An old commentary puts it this way: those who come to Him He wins by His gentle goodness, and those who keep away, by His valour. An arrow wounds only the skin, and medicine can heal it; the wound of His goodness and beauty goes to the very soul, and never heals."),
-('after',7,"the honour we will receive by singing of You and taking the drum will be such that the whole land praises it.","For a long time they have been looked down on by everyone. Now they want an honour so public that the old humiliation is forgotten, and the whole village says: see what these girls have won by keeping their vow for Krishna!"),
-('end',9,"And not clothes and jewels they put on themselves: they want Him to put the jewels on them with His own hands, and to dress them Himself."),
-('after',10,"The girls gave up ghee and milk at the start of the vow, in the second Pāsuram.","And while they went without, Krishna ate nothing either, so the milk and ghee have piled up."),
+('after', 4, 'like a physician with a different medicine for each patient.', 'An old commentary puts it this way: those who come to Him He wins by His gentle goodness, those who keep away by His valour. An arrow goes only skin-deep, and medicine can heal its wound; His goodness and beauty go on wounding, and His beauty strikes at the very life.'),
+('after', 7, 'the honour we will receive by singing of You and taking the drum will be such that the whole land praises it.', "For a long time they have suffered humiliation at everyone's hands. Now they ask Him to honour them so that the old humiliation is forgotten, and everyone celebrates them, saying: see what these girls have won by keeping their vow for Krishna!"),
+('end', 9, 'Not clothes and jewels they put on for themselves: they want Him to put the jewels on them with His own hands, and to dress them Himself.'),
+('after', 10, 'The girls gave up ghee and milk at the start of the vow, in the second Pāsuram.', 'And Krishna, thinking how the cowherd girls had gone without food all this while, ate nothing either; so milk and ghee now lie in plenty throughout the village.'),
 ]
 PLAN="""
 | Item | Decision | Placement |

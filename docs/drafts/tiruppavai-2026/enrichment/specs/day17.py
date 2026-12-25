@@ -1,8 +1,8 @@
 OPS=[
-('after',5,"Nandagopa, our master, who gives clothing, water and food in charity, wake up!","Notice the \"ē\" after each word: ambaramē, taṇṇīrē, śōṟē. It says that each gift is complete in itself. When he gives clothing you would think he gives nothing but clothing, and when he gives water, nothing but water. A great scholar is like that: when he speaks on logic you would think it the only subject he ever studied, and when he speaks on grammar you would think the same of grammar."),
-('end',6,"And they ask nothing more of her than that. Once Yasoda knows, the girls are sure they will lack nothing."),
-('after',7,"Lord of the Devas, who grew through the sky and measured the worlds, do not sleep; wake up!","The word \"ambaram\" returns here: in the first line it meant clothing; now it means the sky."),
-('end',9,"There is a playful reason too. Balarāma is Ādishesha, the bed on which the Lord rests, and Krishna, in their love, is the girls' own place of rest. Who ever saw a bed fall asleep? You are His bed, they say, and He is ours; neither of you may sleep."),
+('after', 5, 'Nandagopa, our master, who gives clothing, water and food in charity, wake up!', 'Notice the "ē" after each word: ambaramē, taṇṇīrē, śōṟē. It says that each gift is complete in itself. When he gives clothing you would think he gives nothing but clothing, and when he gives water, nothing but water. A great scholar is like that: when he speaks on logic you would think it the only subject he ever studied, and when he speaks on grammar you would think the same of grammar.'),
+('end', 6, 'And they ask nothing more of her than to wake and know. Once Yasoda knows, the girls are sure they will lack nothing.'),
+('after', 7, 'Lord of the Devas, who grew through the sky and measured the worlds, do not sleep; wake up!', 'The word "ambaram" returns here: in the first line it meant clothing; now it means the sky.'),
+('end', 9, "Another commentary offers a playful reading. Balarāma is Ādishesha, the bed on which the Lord rests, and Krishna, in their love, is the girls' own place of rest. Who ever saw a bed fall asleep? You are His bed, they say, and He is ours; neither of you may sleep."),
 ]
 PLAN="""
 | Item | Decision | Placement |

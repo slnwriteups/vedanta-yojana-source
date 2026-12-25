@@ -1,8 +1,14 @@
 OPS=[
-('after',4,"that is why He is Mādhava, the Lord of Śrī.","Why do the girls recall the churning at the very end? The old story tells how Indra, proud on his elephant, let a sacred garland given him by the sage Durvāsas be trampled underfoot; the sage's curse sank all the wealth of the gods into the sea, and they went to the Lord for refuge. He took two forms, stood on both sides, with the gods and with the asuras, and churned with them. For the gods, who wanted something other than Himself, He worked until His body ached; will He not fulfil the longing of those who want nothing but Him? And the refuge they have taken in Krishna comes to its fruit through Pirāṭṭi, whom He won by that churning."),
-('after',4,"captivated by His beautiful hair as He churns.","The name has another sense too: Keshava, the One who rules even Brahmā and Rudra."),
-('after',6,"and Bhaṭṭar Pirān is Periyāzhwār.","Why \"aṇi\", beautiful, or jewelled? Because Srivilliputtūr holds Āṇḍāl, Periyāzhwār and the Lord of its great temple together, like an ornament made of gold, pearl and ruby."),
-('end',7,"\"Tappāmē\", without missing one: in a single-strand necklace of flawless gems, even one missing gem is a great loss."),
+('after', 4, 'that is why He is Mādhava, the Lord of Śrī.', "Why do the girls recall the churning at the very end? The old story tells how the sage Durvāsas gave Indra a sacred garland, and Indra, riding in state on his elephant, set it on the elephant's neck; the beast pulled it down with its trunk and trampled it. The sage cursed that all the wealth Indra was so proud of should vanish into the sea, and the gods lost everything; they went to the Lord for refuge. He took two forms, stood on both sides, with the gods and with the asuras, and churned with them. The girls recall it because Krishna is their refuge, and that refuge comes to its fruit through Pirāṭṭi, whom He won by that churning. Or again: for the gods, who wanted something other than Himself, He worked until His body ached; will He not fulfil the longing of those who want nothing but Him?"),
+('after', 4, 'captivated by His beautiful hair as He churns.', 'Another way to read the name: Keshava, the One who rules even Brahmā and Rudra.'),
+('after', 6, 'and Bhaṭṭar Pirān is Periyāzhwār.', 'Why "aṇi", beautiful, or jewelled? Because Srivilliputtūr holds Āṇḍāl, Periyāzhwār and the Lord of its great temple together, like an ornament made of gold, pearl and ruby.'),
+('end', 7, '"Tappāmē", without missing one: not one of the thirty songs should slip away. If even one gem slips from a single-strand necklace of priceless gems, is that not a great loss?'),
+('replace', 8, 'remember the joy of having once recited and heard them.', 'remember how Bhaṭṭar himself was absorbed in reciting these songs.'),
+('new', 10, 'Godā Kalyāṇam'),
+('new', 10, "Āṇḍāl's devotion held one resolve: she would marry only the Lord and accept no mortal bridegroom. Periyāzhwār gave his daughter Godā in marriage to Ranganātha."),
+('new', 10, 'As we complete her thirty songs, we remember that devotion alongside the prayer she has taught us: to remain bound to the Lord and to serve Him alone, for all time. The honours, ornaments and shared meal of the twenty-seventh Pāsuram lead us to the explicit prayer of the twenty-ninth: "unakkē nām āṭ ceyvōm", we will serve You alone.'),
+('new', 10, 'Sri Āṇḍāl Tiruvaḍigaḷē Sharaṇam.'),
+('new', 10, 'Periyāzhwār Tiruvaḍigaḷē Sharaṇam.'),
 ]
 PLAN="""
 | Item | Decision | Placement |

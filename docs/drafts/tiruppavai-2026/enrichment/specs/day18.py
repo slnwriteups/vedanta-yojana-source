@@ -1,8 +1,8 @@
 OPS=[
-('end',4,"Fire needs water to cool it; water needs nothing but itself."),
-('after',6,"the scent tells them she is there.","She has not answered their call, but her fragrance has answered for her."),
-('end',7,"Tirumaṅgai Āzhwār, singing as a girl in love, grieved at the cock's crow, for it meant the night with her beloved was ending. Nappinnai, who is never parted from Krishna, has no cause to dread it."),
-('end',11,"\"Open it yourselves,\" she might say; \"I have a way for you to work the latch.\" They answer that they have not come to get in by their own effort; whatever they gain, they gain through her. The bangles mean something too. In the poems of separation, a girl parted from her beloved grows so thin that her bangles slip from her wrists; Nappinnai, never parted from Krishna, wears hers still. Let them ring, so that Krishna wakes at the sound and the girls come to life. And \"magizndu\", gladly: they do not want the door opened as a weary favour, only to stop their calling, but with joy on her face."),
+('end', 4, 'Another commentary illustrates this with an image: fire needs water to cool it; water needs nothing but itself.'),
+('after', 6, 'the scent tells them she is there.', 'She has not answered their call, but her fragrance has answered for her.'),
+('end', 7, "Tirumaṅgai Āzhwār, singing as a girl in love, grieved at the cock's crow, for it meant the night with her beloved was ending. Nappinnai, who is never parted from Krishna, has no cause to grieve at it."),
+('end', 11, '"Open it yourselves," she might say; "I have a way for you to work the latch." They answer that they have not come to get in by their own effort; whatever they gain, they gain through her. The bangles mean something too. In the poems of separation, a girl parted from her beloved finds her bangles slipping from her wrists; Nappinnai, never parted from Krishna, wears hers still. Let them ring, so that Krishna wakes at the sound and the girls come to life. And "magizndu", gladly: they do not want the door opened as a grudging favour, only to stop their calling, but with joy on her face.'),
 ]
 PLAN="""
 | Item | Decision | Placement |

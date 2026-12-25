@@ -1,8 +1,8 @@
 OPS=[
-('after',4,"instead we have come to You.","Listen, too, to how the words grow: not just \"kālai\", morning, nor \"śiṟugālai\", early morning, but \"śiṭram śiṟugālai\", the smallest of small hours. Girls of our age would shrink from leaving the house for the cold even after the sun is up. That we came in this hour, without a thought for the cold, shows how great our longing is; You know everything, so see it for Yourself."),
-('end',7,"And there is an argument in it. You left Your seat among the eternal ones, where You rule all the worlds, and came to be born in this cowherd clan; must that birth not have a purpose? If You do not take our service, would this birth of Yours not be in vain?"),
-('end',9,"The Āchāryas also read \"ēzēz piṟavikkum\" as the Lord's own births. Of Pirāṭṭi it is said that when He comes as a god she is a goddess, and when He comes as a man she is a woman. So the girls ask to be born alongside Him in every birth He takes, as she is, and to serve Him there."),
-('end',12,"Nammāzhwār made the same prayer in Tiruvāymozhi: \"ozhivil kālamellām uḍanāy manni vazhuvilā aḍimai śeyya vēṇḍum nām\", for all time without a break, staying close to You, we must do faultless service."),
+('after', 4, 'instead we have come to You.', 'The words themselves say more: not just "kālai", morning, nor "śiṟugālai", early morning, but "śiṭram śiṟugālai", the smallest of small hours. What the girls mean by it is this: at our age, one would think we would not leave our homes for fear of the cold even six hours after daybreak; yet we have come at this hour without a thought for the cold. You know all things; judge for Yourself how great a longing must have brought us.'),
+('end', 7, 'And the girls press an argument here: You left Your seat among the eternal ones, where You rule all the worlds, and came to be born in this cowherd clan; must that birth not have a purpose? If You do not take our service, would this birth of Yours not be in vain?'),
+('end', 9, 'Another commentary reads "ēzēz piṟavikkum" as the Lord\'s own births. Of Pirāṭṭi it is said that when He comes as a god she is a goddess, and when He comes as a man she is a woman; in every birth of His, she is born with Him. Like her, the girls mean to be born with Him in every birth He takes, and to serve Him there.'),
+('end', 12, 'Nammāzhwār made the same prayer in Tiruvāymozhi: "ozhivil kālamellām uḍanāy manni vazhuvilā aḍimai śeyya vēṇḍum nām", for all time without a break, staying close to You, we must do faultless service.'),
 ]
 PLAN="""
 | Item | Decision | Placement |

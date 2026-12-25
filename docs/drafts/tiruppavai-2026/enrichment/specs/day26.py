@@ -1,8 +1,9 @@
 OPS=[
-('end',5,"Krishna presses them: the wise do many things for the good of the world; will you do all of them? No, they say, only what this vow needs and what does not go against what we are, His servants."),
-('end',7,"The words that follow, \"pōy ppāḍuḍaiyanavē\", can also be read with the conches: conches of great renown. Āṇḍāl's love for the conch overflows in her Nāchiyār Tirumozhi, where she sings of it drinking the nectar of His lips."),
-('end',8,"Together they make a procession. The conches wake the Lord, the drums sound as He sets out, and the Araiyars walk before Him singing \"Pallāṇḍu\". The lamps let everyone see one another's faces as they go, and the flags, seen from far off, call people out to see the procession pass."),
-('end',10,"In another telling Krishna answers them in kind: for \"Pallāṇḍu\" you have Periyāzhwār, and Nammāzhwār too, who blessed Me with \"poliga, poliga, poliga\"; for a lamp, take Nappinnai, who lights up both of us."),
+('end', 5, 'Krishna presses them: for the good of the world the wise do many things; surely you cannot do them all as they do? They answer that they ask only for what this vow needs and what does not go against their own nature.'),
+('end', 7, 'The words that follow, "pōy ppāḍuḍaiyanavē", can also be read with the conches: conches of great renown. Āṇḍāl\'s Nāchiyār Tirumozhi sings of that renown, praising the conch that day after day drinks the nectar of His lips and sleeps in His hand.'),
+('end', 8, 'Together they make a procession. The conches are for waking the Lord and the drums for setting out; as the drums beat, the Araiyars stand before them and sing "Pallāṇḍu". The lamps let the singers and the girls see each other\'s faces as they go, and the flags, carried in front, let people far off see the throng and rejoice.'),
+('end', 10, 'Another commentary gives Krishna this reply: for "Pallāṇḍu" you have Periyāzhwār, who blessed you and Me together; take Nammāzhwār along too, who blesses you alone with "poliga, poliga, poliga"; for a lamp, take Nappinnai, who lights up both sides.'),
+('replace', 10, 'Krishna protests: "I don\'t have all these.', 'In Srimad Āṇḍavan\'s account, Krishna protests: "I don\'t have all these.'),
 ]
 PLAN="""
 | Item | Decision | Placement |
