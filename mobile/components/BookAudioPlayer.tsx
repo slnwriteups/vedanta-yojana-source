@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { ActivityIndicator, Pressable, StyleSheet, Text, View } from "react-native";
+import { ActivityIndicator, Linking, Pressable, StyleSheet, Text, View } from "react-native";
 import { setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus } from "expo-audio";
 import { layout, spacing, typography, useTheme } from "../theme";
 import { useT } from "../ui-strings.ts";
@@ -15,7 +15,8 @@ const SKIP_SECONDS = 15;
  * pressed (the player starts with no source), so opening the book costs
  * no data. Plays in the foreground only: the app declares no background
  * audio (see tests/ios-review-config.test.ts), so the recording stops
- * when the screen unmounts, which releases the player.
+ * when the screen unmounts, which releases the player. To listen with the
+ * screen off, a reader opens the recording in the phone's browser.
  */
 export function BookAudioPlayer({ url }: { url: string }) {
   const theme = useTheme();
@@ -45,6 +46,12 @@ export function BookAudioPlayer({ url }: { url: string }) {
     if (!loaded.current) return;
     const target = Math.max(0, Math.min(status.currentTime + seconds, status.duration || status.currentTime + seconds));
     void player.seekTo(target);
+  }
+
+  // Paused first: the app resumes its own audio when the reader returns to it.
+  function openInBrowser() {
+    player.pause();
+    void Linking.openURL(url);
   }
 
   const waiting = loaded.current && (status.isBuffering || !status.isLoaded) && !status.playing;
@@ -78,6 +85,10 @@ export function BookAudioPlayer({ url }: { url: string }) {
           ? t("audioLoading")
           : `${formatPlaybackTime(status.currentTime)}${status.duration > 0 ? ` / ${formatPlaybackTime(status.duration)}` : ""}`}
       </Text>
+      <Pressable accessibilityRole="link" accessibilityHint={t("audioScreenOffHint")} onPress={openInBrowser} style={styles.button}>
+        <Text style={[styles.skip, { color }]}>{t("audioScreenOff")} ↗</Text>
+      </Pressable>
+      <Text style={[styles.hint, { color: theme.colors.muted }]}>{t("audioScreenOffHint")}</Text>
     </View>
   );
 }
@@ -120,5 +131,9 @@ const styles = StyleSheet.create({
   time: {
     fontSize: typography.small,
     fontVariant: ["tabular-nums"],
+  },
+  hint: {
+    fontSize: typography.small,
+    textAlign: "center",
   },
 });
