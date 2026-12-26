@@ -1,5 +1,5 @@
 MATTERS=[
-"**English corrected against the Dīpikai (applied locally, please confirm):** (a) \"the wealth of one who never leaves Krishna's side even for a moment\" (கொடிப்பொழுதும் = நொடிப்பொழுதும்); (b) \"told the lord of the rain to pour\" → \"bade the lord of the rain pour\" (நியமித்தார்கள்).",
+"**English corrected against the Dīpikai (applied locally, please confirm):** (a) \"the wealth of one who never leaves Krishna's side even for a moment\" (நொடிப்பொழுதும், verified on the scan, PDF 88 / printed 87); (b) \"told the lord of the rain to pour\" → \"bade the lord of the rain pour\" (நியமித்தார்கள்).",
 "**Scope choices:** the Dīpikai also likens the unceasing milk to waterfalls on a holy hill, and calls those who speak unasked \"the learned\" (கற்றுணர்ந்த ரஸிகர்); both are left out, as in the approved English. Add either?",
 "Day 12 opens 27 December at 06:30 IST. Nothing reaches readers until you approve a commit and deploy.",
 ]

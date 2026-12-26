@@ -4,7 +4,7 @@ Status: incorporated in the chapter file on the working branch `claude/happy-edi
 
 ## Matters for your approval
 
-1. **English corrected against the Dīpikai (applied locally, please confirm):** (a) "the wealth of one who never leaves Krishna's side even for a moment" (கொடிப்பொழுதும் = நொடிப்பொழுதும்); (b) "told the lord of the rain to pour" → "bade the lord of the rain pour" (நியமித்தார்கள்).
+1. **English corrected against the Dīpikai (applied locally, please confirm):** (a) "the wealth of one who never leaves Krishna's side even for a moment" (நொடிப்பொழுதும், verified on the scan, PDF 88 / printed 87); (b) "told the lord of the rain to pour" → "bade the lord of the rain pour" (நியமித்தார்கள்).
 2. **Scope choices:** the Dīpikai also likens the unceasing milk to waterfalls on a holy hill, and calls those who speak unasked "the learned" (கற்றுணர்ந்த ரஸிகர்); both are left out, as in the approved English. Add either?
 3. Day 12 opens 27 December at 06:30 IST. Nothing reaches readers until you approve a commit and deploy.
 
@@ -13,8 +13,8 @@ Status: incorporated in the chapter file on the working branch `claude/happy-edi
 | Item | Source (PDF / printed) | Tamil anchor (read on scan) | Type | Placement | Reader gain |
 |---|---|---|---|---|---|
 | 12-1 | 88 / 87 | "முகில் மழைபொழிய நினைத்தால் கடலிற்புக்கு நீரை முகந்துகொண்டு வந்து பின்பு பொழிய வேணும்; இக்கறவைகட்கு அவ்வருத்தமில்லை"; "'பகவத் விஷயப் பொருள் கூறவேணும்' என்று ஒருவர் கேளாதொழியினும் … தாமே பகவத் விஷயார்த்தங்களை எடுத்துரைக்குமாறு போல, அர்ஜுநன் கேளாதேயிருக்க கண்ணபிரான் … 'பூய ஏவ மஹாபாஹோ ச்ருணு மே பரமம் வச:'" | New contrast and scriptural link | End of P4 | Compassion that teaches before it is asked |
-| 12-2 | 88 / 87 | "கண்ணபிரானை கொடிப்பொழுதும் பிரியமாட்டாதவனுடைய செல்வமாதலால் இளையபெருமாளுடைய செல்வம்போலச் சீரியதாயிருக்கும்"; "உன் உடன்பிறந்தவன் ரக்ஷ்யவர்க்கங்களை நோக்கினானன்றோ நீ ரக்ஷ்ய வர்க்கங்களை நோக்கப்போகிறாய்; ஆனபின்பு காக்கவேண்டியவர்களைக் காற்கடைக்கொள்ளுதல் உனக்கு ஜந்மஸித்தங்காண்" | New nuance; report's translation corrected | P6 | Explains "good" wealth; the family address becomes affectionate banter that ties back to the brother's choice |
-| 12-3 | 88 / 87 | "கீழ் 'ஆழிமழைக்கண்ணா!' என்ற பாட்டில் பர்ஜந்ய தேவதைக்கு அருளிப்பாடிட்டு மழைபெய்ய நியமித்தார்களாதலால், அக்கட்டளையின்படி அவன் பெய்யும் மழை தலையிலே விழுமாறு இவளது வீட்டுவாசற்கடையத்தை அவலம்பித்துக் கொண்டு நிற்குமாற்றை" | Cross-day continuity | End of P7 | Links Day 4 and Day 12 for daily readers |
+| 12-2 | 88 / 87 | "கண்ணபிரானை நொடிப்பொழுதும் பிரியமாட்டாதவனுடைய செல்வமாதலால் இளையபெருமாளுடைய செல்வம்போலச் சீரியதாயிருக்கும்"; "உன் உடன்பிறந்தவன் ரக்ஷ்யவர்க்கங்களை நோக்கினாலன்றோ நீ ரக்ஷ்ய வர்க்கங்களை நோக்கப்போகிறாய்; ஆனபின்பு காக்கவேண்டியவர்களைக் காற்கடைக்கொள்ளுதல் உனக்கு ஜந்மஸித்தங்காண்" | New nuance; report's translation corrected | P6 | Explains "good" wealth; the family address becomes affectionate banter that ties back to the brother's choice |
+| 12-3 | 88 / 87 | "கீழ் 'ஆழிமழைக்கண்ணா!' என்ற பாட்டில் பர்ஜந்ய தேவதைக்கு அருளிப்பாடிட்டு மழைபெய்ய நியமித்தார்களாதலால், அக்கட்டளையின்படி அவன் பெய்யும் மழை தலையிலே விழுமாறு இவளது வீட்டுவாசற்கணையத்தை அவலம்பித்துக் கொண்டு நிற்குமாற்றை" | Cross-day continuity | End of P7 | Links Day 4 and Day 12 for daily readers |
 
 ## Additions in all five languages
 
