@@ -1,7 +1,8 @@
 import { PushNotificationsBridge } from "../components/PushNotificationsBridge";
 import { useEffect, useRef, useState } from "react";
 import { AppState, View } from "react-native";
-import { Stack, usePathname } from "expo-router";
+import { Stack, usePathname, useRootNavigationState, useRouter } from "expo-router";
+import * as Linking from "expo-linking";
 import { StatusBar } from "expo-status-bar";
 import * as ScreenOrientation from "expo-screen-orientation";
 import * as Updates from "expo-updates";
@@ -26,6 +27,7 @@ import { askForLocationUpFront } from "../services/panchangamService.ts";
 import { autoEnableNotifications } from "../services/pushNotifications.ts";
 import { READING_FONT_ASSETS } from "../reading-font.ts";
 import { useEkadasiReminders } from "../services/ekadasiReminderService.ts";
+import { createAppLinkHolder, type AppLinkHolder } from "../services/appLinks.ts";
 
 /**
  * Phase 6C -- the root layout hosts the ThemeProvider and a single Stack
@@ -73,6 +75,9 @@ function RootStack() {
   const { language } = useLanguage();
   // One finish per setup, however many times the button is tapped while the location prompt is up.
   const finishingSetup = useRef(false);
+  // A vedantayojana.org link that opened the app while the welcome or setup
+  // screen is showing; see useHeldAppLink.
+  const heldLink = useHeldAppLink(!seenWelcome || onboarded !== true);
 
   useEffect(() => {
     let cancelled = false;
@@ -145,11 +150,64 @@ function RootStack() {
     <>
     <PushNotificationsBridge />
     <EkadasiReminders />
+    <AppLinkReplay held={heldLink} />
     <Stack screenOptions={{ contentStyle: { backgroundColor: theme.colors.background } }}>
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
     </Stack>
     </>
   );
+}
+
+/**
+ * Holds on to a vedantayojana.org link (Universal Link / App Link) that
+ * arrives while the welcome or first-launch setup screen is showing.
+ * Until RootStack renders its Stack there is no navigator, and expo-router
+ * drops a link event that comes in then (fork/useLinking.native.js returns
+ * early when the root state has no route names). The link that cold-started
+ * the app is kept too, as a safety net; AppLinkReplay opens it only if the
+ * app is not already there.
+ */
+function useHeldAppLink(gated: boolean): AppLinkHolder {
+  const holder = useRef<AppLinkHolder | null>(null);
+  if (holder.current === null) holder.current = createAppLinkHolder();
+  const gatedRef = useRef(gated);
+  gatedRef.current = gated;
+
+  useEffect(() => {
+    const links = holder.current!;
+    let cancelled = false;
+    void Linking.getInitialURL()
+      .then((url) => {
+        if (!cancelled) links.receiveInitial(url, gatedRef.current);
+      })
+      .catch(() => {});
+    const subscription = Linking.addEventListener("url", ({ url }) => links.receive(url, gatedRef.current));
+    return () => {
+      cancelled = true;
+      subscription.remove();
+    };
+  }, []);
+
+  return holder.current;
+}
+
+/**
+ * Mounted beside the Stack once the welcome and setup screens are done:
+ * when the navigation container is ready (the root state has a key), opens
+ * the held link once, unless expo-router already restored that screen from
+ * the launch URL.
+ */
+function AppLinkReplay({ held }: { held: AppLinkHolder }) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const ready = Boolean(useRootNavigationState()?.key);
+
+  useEffect(() => {
+    const target = held.take(ready, pathname);
+    if (target) router.push(target as never);
+  }, [held, ready, pathname, router]);
+
+  return null;
 }
 
 /**

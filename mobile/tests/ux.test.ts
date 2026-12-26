@@ -58,7 +58,8 @@ test("Navigation: the (tabs) group contains a real file for every route Phase 6B
 test("Navigation: no pre-Tabs route files were left behind outside the (tabs) group", () => {
   const appDir = path.join(MOBILE_ROOT, "app");
   const entries = fs.readdirSync(appDir);
-  assert.deepEqual(entries.sort(), ["(tabs)", "_layout.tsx"]);
+  // +not-found.tsx is expo-router's unmatched-route screen, not a pre-Tabs route (see services/appLinks.ts).
+  assert.deepEqual(entries.sort(), ["(tabs)", "+not-found.tsx", "_layout.tsx"]);
 });
 
 test("Theme: both light and dark schemes resolve with the same set of color keys", () => {
