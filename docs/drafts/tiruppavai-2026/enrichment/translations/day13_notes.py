@@ -1,6 +1,6 @@
 MATTERS=[
 "**English corrected against the Dīpikai (applied locally, please confirm):** (a) Rāvaṇa \"parted the mother and father of the world, Sītā and the Lord, as one parts life from body, and would not let them be together\" (the Dīpikai: உயிரையும் உடலையும் பிரித்தாற்போலே தாயையும் தகப்பனையும் ஓரிடத்திற் சேரவிருக்கவொட்டாமல்; \"of the world, Sītā and the Lord\" is our gloss of தாய், தகப்பன்); (b) \"Weak with the pain of separation\" (விரஹத்தாலே துர்ப்பலைகளான); (c) Rāma's grief: \"It is not her capture that grieves Me … no arrow of Mine can win back Sītā's youth, slipping away day by day\" (பிராட்டிக்கு நாளடைவில் கழிகின்ற பருவத்தை); (d) \"dark\" removed before \"tamasic\"; (e) \"and every such enemy of the soul\" (அஹங்கார மமகாரம் முதலிய விரோதிகளை).",
-"**Wording to confirm:** \"Time, once gone, does not come back\" renders காலம் பரிணமமுடைத்து (time brings change). The reviewer offered \"Time does not stand still.\" Keep ours, which sets up Rāma's words, or change?",
+"**Owner decision, 27 Dec 2026 (applied):** the P11 addition now reads \"Another commentary brings out the urgency: time does not stand still. It recalls Rāma's grief after Sītā had been carried away: …\", set apart from Srimad Āṇḍavan's account, in all five languages. Telugu P5 ఆ కీర్తననే; Telugu P11 ends \"నా ఏ బాణంతోనూ తిరిగి తేలేను\" (owner's wording).",
 "Day 13 opens 28 December at 06:30 IST. Nothing reaches readers until you approve a commit and deploy.",
 ]
 DECISIONS=[

@@ -5,7 +5,7 @@ Status: incorporated in the chapter file on the working branch `claude/happy-edi
 ## Matters for your approval
 
 1. **English corrected against the Dīpikai (applied locally, please confirm):** (a) Rāvaṇa "parted the mother and father of the world, Sītā and the Lord, as one parts life from body, and would not let them be together" (the Dīpikai: உயிரையும் உடலையும் பிரித்தாற்போலே தாயையும் தகப்பனையும் ஓரிடத்திற் சேரவிருக்கவொட்டாமல்; "of the world, Sītā and the Lord" is our gloss of தாய், தகப்பன்); (b) "Weak with the pain of separation" (விரஹத்தாலே துர்ப்பலைகளான); (c) Rāma's grief: "It is not her capture that grieves Me … no arrow of Mine can win back Sītā's youth, slipping away day by day" (பிராட்டிக்கு நாளடைவில் கழிகின்ற பருவத்தை); (d) "dark" removed before "tamasic"; (e) "and every such enemy of the soul" (அஹங்கார மமகாரம் முதலிய விரோதிகளை).
-2. **Wording to confirm:** "Time, once gone, does not come back" renders காலம் பரிணமமுடைத்து (time brings change). The reviewer offered "Time does not stand still." Keep ours, which sets up Rāma's words, or change?
+2. **Owner decision, 27 Dec 2026 (applied):** the P11 addition now reads "Another commentary brings out the urgency: time does not stand still. It recalls Rāma's grief after Sītā had been carried away: …", set apart from Srimad Āṇḍavan's account, in all five languages. Telugu P5 ఆ కీర్తననే; Telugu P11 ends "నా ఏ బాణంతోనూ తిరిగి తేలేను" (owner's wording).
 3. Day 13 opens 28 December at 06:30 IST. Nothing reaches readers until you approve a commit and deploy.
 
 ## Source references
@@ -42,19 +42,19 @@ Status: incorporated in the chapter file on the working branch `claude/happy-edi
 
 **Hindi:** विरह की पीड़ा से दुर्बल उन कन्याओं ने राम के गुण गाए, और उसी स्तुति को मार्ग का पाथेय बना लिया।
 
-**Telugu:** విరహ వేదనతో బలహీనపడిన వారు రాముని గుణాలను గానం చేసి, ఆ కీర్తనమే దారికి సద్దిగా తీసుకువెళ్ళారు.
+**Telugu:** విరహ వేదనతో బలహీనపడిన వారు రాముని గుణాలను గానం చేసి, ఆ కీర్తననే దారికి సద్దిగా తీసుకువెళ్ళారు.
 
 ### 3. P11, after "Do not let slip what is already in your hand."
 
-**English:** Time, once gone, does not come back. When Sītā had been carried away, Rāma grieved: "It is not her capture that grieves Me. I can bring down Rāvaṇa's heads with a single arrow; but no arrow of Mine can win back Sītā's youth, slipping away day by day."
+**English:** Another commentary brings out the urgency: time does not stand still. It recalls Rāma's grief after Sītā had been carried away: "It is not her capture that grieves Me. I can bring down Rāvaṇa's heads with a single arrow; but no arrow of Mine can win back Sītā's youth, slipping away day by day."
 
-**Tamil:** காலம் கழிந்தால் மீளாது. சீதையை அரக்கன் கவர்ந்து சென்ற பின், அவளைப் பிரிந்து ராமன் வருந்தினான்: "அவளை அரக்கன் கொண்டுபோனான் என்று நான் வருந்தவில்லை. ஓர் அம்பை எய்து ராவணன் தலைகளை வீழ்த்த எனக்குத் திறமை உண்டு; ஆனால் நாள்தோறும் கழிந்துபோகும் சீதையின் பருவத்தை அம்பெய்து மீட்க என்னால் இயலாதே!"
+**Tamil:** மற்றோர் உரை இதன் அவசரத்தை எடுத்துக்காட்டுகிறது: காலம் நிற்பதில்லை. சீதையை அரக்கன் கவர்ந்து சென்ற பின் ராமன் வருந்தியதை அது நினைவுகூர்கிறது: "அவளை அரக்கன் கொண்டுபோனான் என்று நான் வருந்தவில்லை. ஓர் அம்பை எய்து ராவணன் தலைகளை வீழ்த்த எனக்குத் திறமை உண்டு; ஆனால் நாள்தோறும் கழிந்துபோகும் சீதையின் பருவத்தை அம்பெய்து மீட்க என்னால் இயலாதே!"
 
-**Kannada:** ಕಳೆದುಹೋದ ಕಾಲ ಮರಳಿ ಬರುವುದಿಲ್ಲ. ಸೀತೆಯ ಅಪಹರಣವಾದಾಗ ರಾಮನು ಹೀಗೆ ಮರುಗಿದನು: "ರಾಕ್ಷಸನು ಅವಳನ್ನು ಕೊಂಡೊಯ್ದನೆಂದು ನಾನು ದುಃಖಿಸುತ್ತಿಲ್ಲ. ಒಂದೇ ಬಾಣದಿಂದ ರಾವಣನ ತಲೆಗಳನ್ನು ಉರುಳಿಸಬಲ್ಲೆ; ಆದರೆ ದಿನದಿನವೂ ಕಳೆದುಹೋಗುತ್ತಿರುವ ಸೀತೆಯ ಯೌವನವನ್ನು ನನ್ನ ಯಾವ ಬಾಣವೂ ಮರಳಿ ತರಲಾರದು."
+**Kannada:** ಇನ್ನೊಂದು ವ್ಯಾಖ್ಯಾನ ಇದರ ತುರ್ತನ್ನು ಎತ್ತಿತೋರಿಸುತ್ತದೆ: ಕಾಲ ನಿಲ್ಲುವುದಿಲ್ಲ. ಸೀತೆಯ ಅಪಹರಣದ ನಂತರ ರಾಮನು ಮರುಗಿದುದನ್ನು ಅದು ನೆನಪಿಸುತ್ತದೆ: "ರಾಕ್ಷಸನು ಅವಳನ್ನು ಕೊಂಡೊಯ್ದನೆಂದು ನಾನು ದುಃಖಿಸುತ್ತಿಲ್ಲ. ಒಂದೇ ಬಾಣದಿಂದ ರಾವಣನ ತಲೆಗಳನ್ನು ಉರುಳಿಸಬಲ್ಲೆ; ಆದರೆ ದಿನದಿನವೂ ಕಳೆದುಹೋಗುತ್ತಿರುವ ಸೀತೆಯ ಯೌವನವನ್ನು ನನ್ನ ಯಾವ ಬಾಣವೂ ಮರಳಿ ತರಲಾರದು."
 
-**Hindi:** बीता हुआ समय लौटकर नहीं आता। जब सीता का हरण हुआ, तब राम ने शोक करते हुए कहा कि उन्हें उसके हरे जाने का दुःख नहीं है; एक ही बाण से वे रावण के सिर गिरा सकते हैं, पर उनका कोई बाण सीता के उस यौवन को नहीं लौटा सकता जो दिन-ब-दिन बीत रहा है।
+**Hindi:** एक अन्य टीका इसकी तात्कालिकता को उभारती है: समय ठहरता नहीं। वह सीता-हरण के बाद राम के शोक का स्मरण कराती है: "उसके हरे जाने का मुझे दुःख नहीं है। एक ही बाण से मैं रावण के सिर गिरा सकता हूँ; पर मेरा कोई बाण सीता के उस यौवन को नहीं लौटा सकता जो दिन-ब-दिन बीत रहा है।"
 
-**Telugu:** గడిచిపోయిన కాలం మళ్ళీ రాదు. రావణుడు సీతను అపహరించిన తరువాత రాముడు ఇలా వాపోయాడు: "రాక్షసుడు ఆమెను ఎత్తుకుపోయాడని నేను దుఃఖించడం లేదు. ఒక్క బాణంతో రావణుని తలలను పడగొట్టగలను; కానీ రోజురోజుకూ గడిచిపోతున్న సీత యౌవనాన్ని నా ఏ బాణమూ తిరిగి తేలేదు."
+**Telugu:** మరొక వ్యాఖ్యానం దీనిలోని తొందరను చూపుతుంది: కాలం ఆగదు. రావణుడు సీతను అపహరించిన తరువాత రాముడు వాపోయిన మాటలను అది గుర్తుచేస్తుంది: "రాక్షసుడు ఆమెను ఎత్తుకుపోయాడని నేను దుఃఖించడం లేదు. ఒక్క బాణంతో రావణుని తలలను పడగొట్టగలను; కానీ రోజురోజుకూ గడిచిపోతున్న సీత యౌవనాన్ని నా ఏ బాణంతోనూ తిరిగి తేలేను."
 
 ### 4. New paragraph after P13
 
