@@ -6,7 +6,7 @@ const TR={c:['Chola Nadu, 7 days',{1:'Trichy',2:'Trichy to Kumbakonam',3:'Kumbak
 const TOWNS=[['Delhi',28.61,77.21,0],['Mumbai',19.08,72.88,0],['Kolkata',22.57,88.36,0],['Hyderabad',17.39,78.49,0],['Bengaluru',12.97,77.59,0],['Chennai',13.08,80.27,6],['Kathmandu',27.72,85.32,2],['Varanasi',25.32,82.97,2],['Lucknow',26.85,80.95,3],['Ahmedabad',23.02,72.57,2],['Haridwar',29.95,78.16,4],['Mysuru',12.30,76.64,4],['Coimbatore',11.02,76.96,4],['Madurai',9.925,78.12,8],['Trichy',10.79,78.70,8],['Kochi',9.97,76.28,6],['Tirunelveli',8.71,77.76,8],['Rameswaram',9.288,79.313,6],['Thanjavur',10.787,79.138,14],['Kumbakonam',10.960,79.384,26],['Mayiladuthurai',11.103,79.652,26],['Nagapattinam',10.765,79.843,20],['Chidambaram',11.399,79.691,18],['Cuddalore',11.748,79.771,14],['Kanchipuram',12.834,79.703,16],['Puducherry',11.934,79.83,8],['Kollam',8.893,76.614,10],['Thrissur',10.527,76.214,8],['Nagercoil',8.178,77.428,12],['Kottayam',9.592,76.522,12],['Sirkazhi',11.239,79.736,60],['Srivaikuntam',8.629,77.913,60]];
 const X=l=>(l-60)*10,Y=l=>(46-180/Math.PI*Math.log(Math.tan(Math.PI/4+l*Math.PI/360)))*10;
 const D=RAW.trim().split('\n').map(l=>{const [id,n,pl,r,la,lo,lord,th,day,ap,no,slug,alt,pic,gm,more,area,dist,tel]=l.split('|');return{tel:(tel||'').split(';').filter(Boolean).map(s=>{const i=s.lastIndexOf(':');return[s.slice(0,i),s.slice(i+1).split(', ')]}),area:area||'',dist:(dist||'').split(', ')[0],st:(dist||'').split(', ').slice(1).join(', '),more:(more||'').split(';').filter(Boolean).map(s=>s.split('>')),la:+la,lo:+lo,alt,gm,pic:pic&&pic!='-'?pic:'',nopic:pic=='-',id,n,pl,r,lord,th,no:+no,page:'/divya-desams/'+slug+'/',trip:day?day[0]:'',day:day?+day[1]:0,ap:!!ap,x:la?X(+lo):null,y:la?Y(+la):null}});
-const E=D.filter(d=>d.x!=null),by=Object.fromEntries(D.map(d=>[d.id,d])),$=s=>document.getElementById(s);
+const E=D.filter(d=>d.x!=null),ids=new Map(D.map(d=>[d.id,d])),by=Object.fromEntries(ids),$=s=>document.getElementById(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 let seen=new Set;try{seen=new Set(JSON.parse(localStorage.getItem('dd-seen')||'[]'))}catch{}
 let reg='',trip='',area='',st='',q='',sel=null,t=d3.zoomIdentity,W=0,H=0;
@@ -59,7 +59,7 @@ function draw(){
  if(t.k>26&&t.k<=160&&!sel){const G=d3.group(E.filter(match),d=>d.area);for(const [s,a] of G){const w=s.length*7.6,x=t.applyX(d3.mean(a,d=>d.x)),y0=t.applyY(d3.mean(a,d=>d.y));for(const dy of [-30,30,-48,48,-66,66,-84,84]){const y=y0+dy,b=[x-w/2,y-10,x+w/2,y+10];if(b[0]>4&&b[2]<W-60&&b[1]>4&&b[3]<H-4&&!hit(b)){used.push(b);names+=`<text x="${x}" y="${y+5}" text-anchor="middle" style="fill:var(--${a[0].r});stroke:var(--halo);stroke-width:5;paint-order:stroke;font:700 15px 'Baloo Thambi 2',Mukta,sans-serif">${esc(s)}</text>`;break}}}}
  $('pins').innerHTML+=names;
  $('towns').innerHTML=TOWNS.filter(a=>t.k>=a[3]).map(a=>{const x=t.applyX(X(a[2])),y=t.applyY(Y(a[1])),w=a[0].length*7,b=[x-w/2,y+2,x+w/2,y+19];if(x<0||y<0||x>W||y>H||hit(b))return'';used.push(b);return`<circle cx="${x}" cy="${y}" r="2" style="fill:var(--maplab)"/><text x="${x}" y="${y+15}" text-anchor="middle" style="fill:var(--maplab);stroke:var(--halo);stroke-width:3;paint-order:stroke;font-size:13px">${a[0]}</text>`}).join('');
- let rt=trip?`<path d="M${E.filter(d=>d.trip==trip).sort((a,b)=>a.day-b.day).map(d=>t.applyX(d.x).toFixed(1)+' '+t.applyY(d.y).toFixed(1)).join('L')}" style="fill:none;stroke:var(--${trip=='t'?'T':trip.toUpperCase()});stroke-width:3;stroke-dasharray:3 6"/>`:'';
+ let rt=trip?`<path d="M${E.filter(d=>d.trip==trip).sort((a,b)=>a.day-b.day).map(d=>t.applyX(d.x).toFixed(1)+' '+t.applyY(d.y).toFixed(1)).join('L')}" style="fill:none;stroke:var(--${{c:'C',t:'T',p:'P',m:'M'}[trip]||'C'});stroke-width:3;stroke-dasharray:3 6"/>`:'';
  const seg=(l,st,force)=>{const x1=t.applyX(l.a.x),y1=t.applyY(l.a.y),x2=t.applyX(l.b.x),y2=t.applyY(l.b.y);if(Math.max(x1,x2)<0||Math.max(y1,y2)<0||Math.min(x1,x2)>W||Math.min(y1,y2)>H)return;rt+=`<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}" style="fill:none;${st}"/>`;
   const x=(x1+x2)/2,y=(y1+y2)/2,s=kmt(l.k),w=s.length*7+8,b=[x-w/2,y-10,x+w/2,y+10];if(!l.air&&l.k>.05&&(force||Math.hypot(x2-x1,y2-y1)>w+44)&&b[0]>0&&b[2]<W&&b[1]>0&&b[3]<H&&!hit(b)){used.push(b);tags+=`<rect x="${b[0]}" y="${b[1]}" width="${w}" height="20" rx="10" style="fill:var(--bg)"/><text x="${x}" y="${y+5}" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-weight:600">${s}</text>`}};
  let tags='';if(join&&!trip)for(const l of tree())seg(l,l.air?'stroke:var(--ink);stroke-width:1.2;stroke-dasharray:2 6;opacity:.55':l.a.r==l.b.r?`stroke:var(--${l.a.r});stroke-width:2.4;opacity:.75`:'stroke:var(--ink);stroke-width:1.6;opacity:.4');
@@ -82,7 +82,7 @@ function list(){
  $('tnote').hidden=!trip;$('tnote').textContent='Temples are in the shortest driving order for each day. Times are minimums on a clear road. Allow extra for traffic, stops and darshan, and check temple hours.';
  menus();
  for(const b of $('state').children)b.setAttribute('aria-pressed',b.dataset.s==st);
- $('vc').textContent=seen.size?', '+new Set([...seen].map(i=>by[i]?.no).filter(Boolean)).size+' visited':'';
+ $('vc').textContent=seen.size?', '+new Set([...seen].map(i=>ids.get(i)?.no).filter(Boolean)).size+' visited':'';
 }
 async function picture(d){
  if(d.nopic||d.asked||d.page[0]!='/')return;d.asked=true;
@@ -98,15 +98,15 @@ function show(d,go=true){sel=d;$('browse').hidden=true;const e=$('detail');e.hid
 function setHash(h){try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}catch{}}
 function close(){sel=null;setHash('');$('detail').hidden=true;$('browse').hidden=false;list();draw()}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-id]'),p=e.target.closest('.pin');
- if(b)show(by[b.dataset.id]);
- else if(p){const a=p.dataset.ids.split(',').map(i=>by[i]);if(a.length==1)show(a[0],false);else{const spread=Math.max(...a.map(d=>Math.hypot(d.x-a[0].x,d.y-a[0].y)));spread<1e-3||t.k>=1500?show(a[0],false):fit(a,true,3500)}}
+ if(b)show(ids.get(b.dataset.id));
+ else if(p){const a=p.dataset.ids.split(',').map(i=>ids.get(i));if(a.length==1)show(a[0],false);else{const spread=Math.max(...a.map(d=>Math.hypot(d.x-a[0].x,d.y-a[0].y)));spread<1e-3||t.k>=1500?show(a[0],false):fit(a,true,3500)}}
  else if(e.target.id=='back')close();
  else if(e.target.id=='mark'){seen.has(sel.id)?seen.delete(sel.id):seen.add(sel.id);try{localStorage.setItem('dd-seen',JSON.stringify([...seen]))}catch{}list();show(sel,false)}
 });
 const refit=()=>fit(E.filter(match));
 $('chips').onclick=e=>{const b=e.target.closest('button');if(b){reg=reg==b.dataset.r?'':b.dataset.r;area=trip=$('trip').value='';list();refit();$('chips').querySelector(`[data-r="${b.dataset.r}"]`)?.focus({preventScroll:true})}};
 $('trip').innerHTML='<option value="">None, show every temple</option>'+Object.entries(TR).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
-$('trip').onchange=e=>{trip=e.target.value;reg='';area='';st='';list();refit()};
+$('trip').onchange=e=>{trip=Object.keys(TR).find(k=>k==e.target.value)||'';reg='';area='';st='';list();refit()};
 $('join').onchange=e=>{join=e.target.checked;draw()};
 $('area').onchange=e=>{area=e.target.value;trip=$('trip').value='';list();refit()};
 {const n=s=>new Set(E.filter(d=>d.st==s).map(d=>d.no)).size;
@@ -115,6 +115,6 @@ $('state').onclick=e=>{const b=e.target.closest('button');if(b){st=b.dataset.s;r
 $('q').oninput=e=>{q=e.target.value.trim();list();refit()};
 $('zin').onclick=()=>svg.transition().duration(200).call(zoom.scaleBy,2);$('zout').onclick=()=>svg.transition().duration(200).call(zoom.scaleBy,.5);
 $('zall').onclick=()=>{reg=trip=area=st=q=$('q').value=$('trip').value='';close();fit(E)};
-function fromHash(){const d=by[location.hash.slice(1)];if(d&&d!=sel)show(d)}
+function fromHash(){const d=ids.get(location.hash.slice(1));if(d&&d!=sel)show(d)}
 let first=true;const ro=new ResizeObserver(()=>{const m=$('map');W=m.clientWidth;H=m.clientHeight;if(first){first=false;fit(E,false);fromHash()}else draw()});addEventListener('hashchange',()=>fromHash());list();ro.observe($('map'));
 }
