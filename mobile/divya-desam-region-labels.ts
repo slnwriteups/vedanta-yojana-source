@@ -20,9 +20,9 @@ const REGION_LABELS: Record<DivyaDesamRegion, { ta: string; kn: string; hi: stri
   "Vada Nāḍu": { ta: "வட நாடு", kn: "ವಡ ನಾಡು", hi: "वड नाडु", te: "వడ నాడు" },
   "Viṇṇulaga Tiruppatigaḷ": {
     ta: "விண்ணுலக திருப்பதிகள்",
-    kn: "ವಿಣ್ಣುಲಗ ತಿರುಪ್ಪತಿಗಳ್",
-    hi: "विण्णुलग तिरुप्पतिगळ्",
-    te: "విణ్ణుళగ తిరుప్పతిగళ్",
+    kn: "ಈ ಲೋಕದ ಆಚೆಗೆ",
+    hi: "इस लोक से परे",
+    te: "ఈ లోకానికి ఆవల",
   },
 };
 
