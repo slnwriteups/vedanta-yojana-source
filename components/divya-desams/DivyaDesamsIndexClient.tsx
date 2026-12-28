@@ -99,6 +99,17 @@ export function DivyaDesamsIndexClient({
         </Link>
       ) : null}
 
+      {/* A static page (public/temple-map/), not a Next.js route: a plain link, not next/link. */}
+      <a
+        href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/temple-map/`}
+        className="group block rounded-lg bg-[var(--surface-alt)] p-6 transition-colors hover:bg-[var(--surface)]"
+      >
+        <h2 className="section-heading">
+          {t("templeMapTitle")} <span aria-hidden="true" className="text-[var(--accent)]">→</span>
+        </h2>
+        <p className="mt-2 text-[var(--muted)]">{t("templeMapSubtitle")}</p>
+      </a>
+
       <div className="space-y-3">
         <p className="eyebrow">{t("geoClassificationEyebrow")}</p>
         <div

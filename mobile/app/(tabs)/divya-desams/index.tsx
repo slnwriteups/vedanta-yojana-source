@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Stack, useRouter } from "expo-router";
-import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
+import { FlatList, Linking, Pressable, StyleSheet, Text, View } from "react-native";
 import { loadDivyaDesams, loadKnowledgeRecord, type DivyaDesam } from "../../../content-lib/loader.ts";
 import { divyaDesamNumberLabels } from "../../../content-lib/ordering.ts";
 import { imagesByUuid } from "../../../content-lib/image-manifest.generated.ts";
@@ -25,6 +25,13 @@ const CELESTIAL_REGION: DivyaDesamRegion = "Viṇṇulaga Tiruppatigaḷ";
  * real region, and the filter below branches on it explicitly.
  */
 const ALL_TAB = "All 108" as const;
+
+/**
+ * The interactive map (public/temple-map/ on the website), opened in the
+ * browser. Its address must not start with /divya-desams: Android App Links
+ * (app.json intentFilters) send every such address back into this app.
+ */
+const TEMPLE_MAP_URL = "https://vedantayojana.org/temple-map/";
 type DivyaDesamTab = typeof ALL_TAB | DivyaDesamRegion;
 const TABS: readonly DivyaDesamTab[] = [ALL_TAB, ...DIVYA_DESAM_REGION_ORDER];
 
@@ -188,6 +195,17 @@ export default function DivyaDesamsIndexScreen() {
                 <Text style={[styles.introSubtitle, { color: theme.colors.muted }]}>{t("introCardSubtitle")}</Text>
               </Pressable>
             ) : null}
+            <Pressable
+              onPress={() => void Linking.openURL(TEMPLE_MAP_URL)}
+              accessibilityRole="link"
+              accessibilityLabel={t("templeMapTitle")}
+              style={({ pressed }) => [styles.intro, { backgroundColor: theme.colors.surfaceAlt, opacity: pressed ? 0.85 : 1 }]}
+            >
+              <Text style={[styles.introTitle, { color: theme.colors.foreground }]}>
+                {t("templeMapTitle")} <Text style={{ color: theme.colors.accent }}>→</Text>
+              </Text>
+              <Text style={[styles.introSubtitle, { color: theme.colors.muted }]}>{t("templeMapSubtitle")}</Text>
+            </Pressable>
             <Text style={[styles.classificationLabel, { color: theme.colors.muted }]}>{t("geoClassificationEyebrow")}</Text>
             <View style={styles.tabRow}>
               {TABS.map((tab) => {
