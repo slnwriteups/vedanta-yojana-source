@@ -528,6 +528,18 @@ const PASURAM_LANGUAGE_MAPPING_FIXES: Record<string, string[]> = {
   tiruvelukkai: ["https://www.prapatti.com/slokas/kannada/tiruvelukkaipaasurangal.pdf"],
 };
 
+// Owner-requested corrections, 28 December 2026: the source links for these 3
+// records open the village, town or city rather than the temple, so each now
+// points at the temple itself by its Google Maps place ID.
+const CORRECTED_SHRINE_LINKS: Record<string, string> = {
+  nachiyarkoil:
+    "https://www.google.com/maps/search/?api=1&query=Sri+Thirunaraiyur+Nambi+Temple+Nachiyarkoil&query_place_id=ChIJZ8oAKr8zVToRZn_d_gdfhzI",
+  "tiruayodhi-ayodhya":
+    "https://www.google.com/maps/search/?api=1&query=Shree+Ram+Janmabhoomi+Temple+Ayodhya&query_place_id=ChIJv_B5MM0HmjkR3Kk7siPoiVU",
+  tiruvellarai:
+    "https://www.google.com/maps/search/?api=1&query=Sri+Pundarikaksha+Perumal+Temple+Thiruvellarai&query_place_id=ChIJwa5Y3gT4qjsRTcTNhqTv-Ik",
+};
+
 test("G: every SAP-migrated shrine mapsLink and resource url in every Divya Desam matches its source record's externalLinks verbatim", () => {
   let checked = 0;
   for (const record of ddOutputRecords) {
@@ -536,6 +548,7 @@ test("G: every SAP-migrated shrine mapsLink and resource url in every Divya Desa
     const sourceUrls = new Set(source.externalLinks.map((l: any) => l.url));
     for (const shrine of record.shrines) {
       if (PHASE_6E_SHRINE_LINKS[record.slug] === shrine.mapsLink) continue;
+      if (CORRECTED_SHRINE_LINKS[record.slug] === shrine.mapsLink) continue;
       assert.ok(sourceUrls.has(shrine.mapsLink), `${record.slug}: unexpected shrine URL ${shrine.mapsLink}`);
       checked++;
     }
