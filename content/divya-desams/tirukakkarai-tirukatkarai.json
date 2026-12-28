@@ -67,7 +67,7 @@
   "azhwarPasuram": "Nammāzhwār: 10 Pāsurams",
   "translations": {
     "ta": {
-      "displayName": "திருகக்கரை (திருகட்கரை)",
+      "displayName": "திருக்காக்கரை (திருக்காட்கரை)",
       "templeInformation": {
         "moolavar": "கட்கரையப்பன் பெருமாள்",
         "thayaar": "பெருஞ்செல்வநாயகி தாயார்",
@@ -79,7 +79,7 @@
       "azhwarPasuram": "நம்மாழ்வார்: 10 பாசுரங்கள்"
     },
     "kn": {
-      "displayName": "ತಿರುಕಕ್ಕರೈ (ತಿರುಕಟ್ಕರೈ)",
+      "displayName": "ತಿರುಕ್ಕಾಕ್ಕರೈ (ತಿರುಕ್ಕಾಟ್ಕರೈ)",
       "templeInformation": {
         "moolavar": "ಕಟ್ಕರೈಯಪ್ಪನ್ ಪೆರುಮಾಳ್",
         "thayaar": "ಪೆರುಂಚೆಲ್ವನಾಯಕಿ ತಾಯಾರ್",
@@ -91,7 +91,7 @@
       "azhwarPasuram": "ನಮ್ಮಾಳ್ವಾರ್: 10 ಪಾಸುರಂಗಳು"
     },
     "hi": {
-      "displayName": "तिरुकक्करै (तिरुकट्करै)",
+      "displayName": "तिरुक्काक्करै (तिरुक्काट्करै)",
       "templeInformation": {
         "moolavar": "कट्करैयप्पन् पेरुमाल",
         "thayaar": "पेरुंचेल्वनायकी थायार",
@@ -103,7 +103,7 @@
       "azhwarPasuram": "नम्माळ्वार: 10 पासुरम"
     },
     "te": {
-      "displayName": "తిరుక్కాక్కరై (తిరుక్కట్కరై)",
+      "displayName": "తిరుక్కాక్కరై (తిరుక్కాట్కరై)",
       "templeInformation": {
         "moolavar": "కట్కరైయప్పన్ పెరుమాళ్",
         "thayaar": "పెరుంచెల్వనాయకి తాయార్",
