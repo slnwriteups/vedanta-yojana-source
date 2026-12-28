@@ -196,7 +196,7 @@ export default function DivyaDesamsIndexScreen() {
               </Pressable>
             ) : null}
             <Pressable
-              onPress={() => void Linking.openURL(TEMPLE_MAP_URL)}
+              onPress={() => void Linking.openURL(`${TEMPLE_MAP_URL}?lang=${language ?? "en"}`)}
               accessibilityRole="link"
               accessibilityLabel={t("templeMapTitle")}
               style={({ pressed }) => [styles.intro, { backgroundColor: theme.colors.surfaceAlt, opacity: pressed ? 0.85 : 1 }]}

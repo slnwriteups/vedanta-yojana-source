@@ -29,3 +29,25 @@ test("the map's address is not one that Android hands to the app", () => {
   );
   assert.ok(prefixes.every((prefix) => !"/temple-map/".startsWith(prefix)));
 });
+
+test("the map is fully translated into every reader language", () => {
+  const source = fs.readFileSync(path.join(ROOT, "public/temple-map/langs.js"), "utf8");
+  const langs = JSON.parse(source.slice(source.indexOf("{"), source.lastIndexOf("}") + 1));
+  assert.deepEqual(Object.keys(langs), ["ta", "kn", "hi", "te"]);
+  const keys = Object.keys(langs.ta.s);
+  for (const [code, lang] of Object.entries<{ s: Record<string, string>; n: Record<string, string[]> }>(langs)) {
+    assert.deepEqual(Object.keys(lang.s), keys, code);
+    assert.ok(keys.every((key) => lang.s[key].trim()), code);
+    for (const fields of rows) {
+      const id = fields[0].split("`").at(-1)!;
+      assert.ok(lang.n[id]?.length === 3 && lang.n[id].every(Boolean), `${code}: ${id}`);
+    }
+  }
+});
+
+test("all five Dwarakas have their own position on the map", () => {
+  const dwaraka = rows.find((fields) => fields[0] === "dwaraka")!;
+  const others = dwaraka[15].split(";").map((shrine) => shrine.split(">"));
+  assert.equal(others.length, 4);
+  assert.ok([dwaraka.slice(4, 6), ...others.map((s) => s.slice(2, 4))].every(([lat, lon]) => Number(lat) > 20 && Number(lon) > 60));
+});

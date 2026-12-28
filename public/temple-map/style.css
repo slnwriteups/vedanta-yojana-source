@@ -20,6 +20,8 @@ input[type=search],select{width:100%;height:44px;font:16px Mukta,sans-serif;colo
 button,a.b{font:600 15px Mukta,sans-serif;min-height:44px;border:0;border-radius:8px;background:var(--btn);color:var(--ink);padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .j{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;font-size:15px}.j input{width:22px;height:22px;accent-color:var(--acc)}
+#lang{width:auto;flex:none;margin-left:auto;min-height:44px;font-size:16px;padding:0 8px;border-radius:10px;border:1px solid var(--rule);background:var(--bg);color:inherit}
+.zoom{justify-items:end}.zoom button{min-width:44px}#zall{width:auto;padding:0 8px}
 .ct{margin:0 0 6px;font-weight:600;font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.chips button{border:1px solid var(--rule);padding:0 11px}.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 i.d{width:12px;height:12px;border-radius:50%;flex:none;display:inline-block}
@@ -39,8 +41,9 @@ dl{margin:14px 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}dt{col
 .zoom{position:absolute;right:12px;top:12px;display:grid;gap:6px}.zoom button,.sky button{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px #0005;justify-content:center}.zoom button{width:44px;padding:0;font-size:22px}.zoom button:last-child{font-size:13px}
 .sky{position:absolute;left:12px;bottom:12px;color:#fff;font-size:14px;display:grid;gap:6px;justify-items:start}
 .sky svg{width:14px}
-text{font-family:Mukta,"Noto Sans",sans-serif;pointer-events:none}
+text{font-family:Mukta,"Noto Sans","Noto Sans Tamil","Noto Sans Kannada","Noto Sans Devanagari","Noto Sans Telugu",sans-serif;pointer-events:none}
 .pin{cursor:pointer}
 @media(max-width:760px){figure img{max-height:210px}.sky{bottom:auto;top:12px}.sky button{padding:0 10px;font-size:14px}#app{grid-template:auto 50% minmax(0,1fr)/minmax(0,1fr);grid-template-areas:"head" "map" "panel"}header{padding:10px max(16px,env(safe-area-inset-left,0px)) 8px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}h1{font-size:24px}header p{margin:0;font-size:14px}#panel{padding:12px max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px))}}
 
-.home{display:block;flex:1 1 100%;color:var(--acc);font-weight:600;font-size:15px;text-decoration:none;padding:2px 0 6px}
+header{display:flex;flex-wrap:wrap;align-items:center;column-gap:10px}header .home{order:-2}header #lang{order:-1}header h1{margin-right:auto}@media(max-width:760px){header h1{margin-right:0}header h1::before{content:none}header .home{flex:1 1 50%}}
+.home{display:block;flex:1 1 60%;color:var(--acc);font-weight:600;font-size:15px;text-decoration:none;padding:2px 0 6px}
