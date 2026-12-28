@@ -434,9 +434,9 @@ const UI_STRINGS = {
   celestialDivyaDesamCountNoun: {
     en: "Celestial Divya Desam",
     ta: "விண்ணுலக திவ்ய தேசம்",
-    kn: "ವಿಣ್ಣುಲಗ ದಿವ್ಯ ದೇಶ",
-    hi: "विण्णुलग दिव्य देशम",
-    te: "విణ్ణుళగ దివ్య దేశం",
+    kn: "ಈ ಲೋಕದ ಆಚೆಗಿನ ದಿವ್ಯ ದೇಶ",
+    hi: "इस लोक से परे स्थित दिव्य देश",
+    te: "ఈ లోకానికి ఆవల ఉన్న దివ్య దేశం",
   },
   templeInformationHeading: {
     en: "Temple Information",
