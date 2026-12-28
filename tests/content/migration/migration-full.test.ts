@@ -533,7 +533,7 @@ const PASURAM_LANGUAGE_MAPPING_FIXES: Record<string, string[]> = {
 // points at the temple itself by its Google Maps place ID.
 const CORRECTED_SHRINE_LINKS: Record<string, string> = {
   nachiyarkoil:
-    "https://www.google.com/maps/search/?api=1&query=Srinivasa+Perumal+Temple+Nachiyarkoil&query_place_id=ChIJcy7wLr8zVToRFEDbNm6I8RQ",
+    "https://www.google.com/maps/search/?api=1&query=Sri+Thirunaraiyur+Nambi+Temple+Nachiyarkoil&query_place_id=ChIJZ8oAKr8zVToRZn_d_gdfhzI",
   "tiruayodhi-ayodhya":
     "https://www.google.com/maps/search/?api=1&query=Shree+Ram+Janmabhoomi+Temple+Ayodhya&query_place_id=ChIJv_B5MM0HmjkR3Kk7siPoiVU",
   tiruvellarai:
