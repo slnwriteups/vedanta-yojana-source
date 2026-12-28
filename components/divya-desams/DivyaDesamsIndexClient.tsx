@@ -101,7 +101,7 @@ export function DivyaDesamsIndexClient({
 
       {/* A static page (public/temple-map/), not a Next.js route: a plain link, not next/link. */}
       <a
-        href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/temple-map/?lang=${language ?? "en"}`}
+        href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/temple-map/`}
         className="group block rounded-lg bg-[var(--surface-alt)] p-6 transition-colors hover:bg-[var(--surface)]"
       >
         <h2 className="section-heading">

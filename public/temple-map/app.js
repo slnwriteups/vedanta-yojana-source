@@ -1,11 +1,11 @@
 {
 const LG=window.DD_LANG,LK={en:'English',ta:'தமிழ்',kn:'ಕನ್ನಡ',hi:'हिन्दी',te:'తెలుగు'};
-let lang='en';if(LG)try{const p=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('dd-lang'),w=JSON.parse(localStorage.getItem('vy.preferences.language')||'null');lang=[p,s,w].find(x=>typeof x=='string'&&Object.hasOwn(LK,x))||'en'}catch{}
+let lang='en';if(LG)try{const p=new URLSearchParams(location.search).get('lang'),v=localStorage.getItem('vy.preferences.language')||'null',w=JSON.parse(v),[m,z]=(localStorage.getItem('dd-lang')||'').split('|'),s=z==v?m:'';lang=[p,s,w].find(x=>typeof x=='string'&&Object.hasOwn(LK,x))||'en'}catch{}
 const LT=lang!='en'?LG[lang]:null,tr=(s,v)=>{let o=LT&&Object.hasOwn(LT.s,s)?LT.s[s]:s;if(v)for(const k in v)o=o.replace('{'+k+'}',()=>v[k]);return o};
 const pt=s=>LT&&!Object.hasOwn(LT.s,s)&&s.includes(' and ')?s.split(' and ').map(x=>tr(x)).join(' - '):tr(s),at=a=>{const m=LT&&a.match(/^(.*) (belt|side|route)$/);return m?tr('{x} '+m[2],{x:pt(m[1])}):pt(a)};
 if(LT){document.documentElement.lang=lang;document.title=tr('108 Divya Desams')+' | Vedanta Yojana';const w=document.createTreeWalker(document.getElementById('app'),4);while(w.nextNode()){const n=w.currentNode,s=n.data.trim().replace(/^★ /,'');if(s)n.data=n.data.replace(s,()=>tr(s))}
 for(const e of document.querySelectorAll('#app [aria-label],#app [placeholder]'))for(const k of['aria-label','placeholder'])if(e.hasAttribute(k))e.setAttribute(k,tr(e.getAttribute(k)))}
-if(LG){const s=document.getElementById('lang');for(const [k,v] of Object.entries(LK)){const o=new Option(v,k);o.lang=k;s.add(o)}s.value=lang;s.hidden=false;s.onchange=()=>{const v=Object.keys(LK).find(k=>k==s.value)||'en';try{localStorage.setItem('dd-lang',v)}catch{}location.search='?lang='+v}}
+if(LG){const s=document.getElementById('lang');for(const [k,v] of Object.entries(LK)){const o=new Option(v,k);o.lang=k;s.add(o)}s.value=lang;s.hidden=false;s.onchange=()=>{const v=Object.keys(LK).find(k=>k==s.value)||'en';try{localStorage.setItem('dd-lang',v+'|'+(localStorage.getItem('vy.preferences.language')||'null'))}catch{}location.search?location.search='':location.reload()}}
 const GEO=window.DD_GEO;
 const RAW=window.DD_TEMPLES;
 const R={C:['Chola Nadu','2 and 3'],T:['Tondai Nadu','4'],N:['Nadu Nadu','1'],P:['Pandya Nadu','5'],M:['Malai Nadu','6'],V:['Vada Nadu','7'],B:['Beyond this world','7']};
