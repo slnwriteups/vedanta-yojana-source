@@ -12,6 +12,8 @@ import { DIVYA_DESAM_REGION_ORDER, type DivyaDesamRegion } from "../../../../con
 import { useLanguage } from "../../../language-context.ts";
 import { translateUi, useT } from "../../../ui-strings.ts";
 import { regionLabel } from "../../../divya-desam-region-labels.ts";
+import { hasWebView } from "../../../services/nativeFeatures.ts";
+import { templeMapUrl } from "../../../services/templeMap.ts";
 import type { LanguageCode } from "../../../content-lib/preferences.ts";
 
 /** The one region that is a celestial abode, not a terrestrial one -- gets "Celestial Divya Desams" instead of "Divya Desams" in the count line. */
@@ -26,12 +28,6 @@ const CELESTIAL_REGION: DivyaDesamRegion = "Viṇṇulaga Tiruppatigaḷ";
  */
 const ALL_TAB = "All 108" as const;
 
-/**
- * The interactive map (public/temple-map/ on the website), opened in the
- * browser. Its address must not start with /divya-desams: Android App Links
- * (app.json intentFilters) send every such address back into this app.
- */
-const TEMPLE_MAP_URL = "https://vedantayojana.org/temple-map/";
 type DivyaDesamTab = typeof ALL_TAB | DivyaDesamRegion;
 const TABS: readonly DivyaDesamTab[] = [ALL_TAB, ...DIVYA_DESAM_REGION_ORDER];
 
@@ -196,7 +192,7 @@ export default function DivyaDesamsIndexScreen() {
               </Pressable>
             ) : null}
             <Pressable
-              onPress={() => void Linking.openURL(`${TEMPLE_MAP_URL}?lang=${language ?? "en"}`)}
+              onPress={() => (hasWebView() ? router.push("/divya-desams/map" as never) : void Linking.openURL(templeMapUrl(language)))}
               accessibilityRole="link"
               accessibilityLabel={t("templeMapTitle")}
               style={({ pressed }) => [styles.intro, { backgroundColor: theme.colors.surfaceAlt, opacity: pressed ? 0.85 : 1 }]}

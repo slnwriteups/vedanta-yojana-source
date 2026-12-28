@@ -1,9 +1,10 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ActivityIndicator, Linking, Pressable, StyleSheet, Text, View } from "react-native";
 import { setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus } from "expo-audio";
 import { layout, spacing, typography, useTheme } from "../theme";
 import { useT } from "../ui-strings.ts";
 import { formatPlaybackTime } from "../services/playbackTime.ts";
+import { hasBackgroundAudio } from "../services/nativeFeatures.ts";
 
 const SKIP_SECONDS = 15;
 
@@ -13,17 +14,20 @@ const SKIP_SECONDS = 15;
  * its URL, so a reader can listen while following the PDF in their own
  * script listed beneath it. Nothing is fetched until Play is first
  * pressed (the player starts with no source), so opening the book costs
- * no data. Plays in the foreground only: the app declares no background
- * audio (see tests/ios-review-config.test.ts), so the recording stops
- * when the screen unmounts, which releases the player. To listen with the
- * screen off, a reader opens the recording in the phone's browser.
+ * no data. Leaving the book releases the player, which stops the recording.
+ *
+ * On builds with background audio (iOS 34, Android 21 on) it keeps playing
+ * with the phone locked or another app open, with play, pause and 15-second
+ * skips on the lock screen. Older builds share this JavaScript but stop when
+ * the phone locks, so there a reader is offered the phone's browser instead.
  */
-export function BookAudioPlayer({ url }: { url: string }) {
+export function BookAudioPlayer({ url, title }: { url: string; title: string }) {
   const theme = useTheme();
   const t = useT();
   const player = useAudioPlayer(null);
   const status = useAudioPlayerStatus(player);
   const loaded = useRef(false);
+  const [background] = useState(hasBackgroundAudio);
 
   useEffect(() => {
     if (status.didJustFinish) void player.seekTo(0);
@@ -36,8 +40,17 @@ export function BookAudioPlayer({ url }: { url: string }) {
     }
     if (!loaded.current) {
       loaded.current = true;
-      await setAudioModeAsync({ playsInSilentMode: true, interruptionMode: "doNotMix" }).catch(() => {});
+      await setAudioModeAsync({ playsInSilentMode: true, interruptionMode: "doNotMix", shouldPlayInBackground: background }).catch(() => {});
       player.replace({ uri: url });
+      // Android stops background audio after about 3 minutes without these controls.
+      if (background) {
+        player.setActiveForLockScreen(true, { title }, {
+          showSeekBackward: true,
+          showSeekForward: true,
+          seekBackwardIntervalSeconds: SKIP_SECONDS,
+          seekForwardIntervalSeconds: SKIP_SECONDS,
+        });
+      }
     }
     player.play();
   }
@@ -85,10 +98,14 @@ export function BookAudioPlayer({ url }: { url: string }) {
           ? t("audioLoading")
           : `${formatPlaybackTime(status.currentTime)}${status.duration > 0 ? ` / ${formatPlaybackTime(status.duration)}` : ""}`}
       </Text>
-      <Pressable accessibilityRole="link" accessibilityHint={t("audioScreenOffHint")} onPress={openInBrowser} style={styles.button}>
-        <Text style={[styles.skip, { color }]}>{t("audioScreenOff")} ↗</Text>
-      </Pressable>
-      <Text style={[styles.hint, { color: theme.colors.muted }]}>{t("audioScreenOffHint")}</Text>
+      {background ? null : (
+        <>
+          <Pressable accessibilityRole="link" accessibilityHint={t("audioScreenOffHint")} onPress={openInBrowser} style={styles.button}>
+            <Text style={[styles.skip, { color }]}>{t("audioScreenOff")} ↗</Text>
+          </Pressable>
+          <Text style={[styles.hint, { color: theme.colors.muted }]}>{t("audioScreenOffHint")}</Text>
+        </>
+      )}
     </View>
   );
 }

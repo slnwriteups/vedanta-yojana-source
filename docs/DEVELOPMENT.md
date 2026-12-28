@@ -235,6 +235,17 @@ the workflow is ever narrowed to one:
   lack its native module, show a button that opens it in the device's
   player instead (`mobile/components/AnnouncementMedia.tsx`;
   `mobile/tests/announcement-video.test.ts` keeps the import guarded).
+- **In-app map and background audio (iOS 1.3.5 build 34, Android build 21):**
+  the map of the 108 Divya Desams opens inside the app through
+  `react-native-webview`, and the book recording keeps playing with the
+  phone locked, with lock-screen controls (`expo-audio`'s
+  `enableBackgroundPlayback`). Older builds on runtime 1.3.0 get the same
+  JavaScript, so `mobile/services/nativeFeatures.ts` asks the installed
+  build first: without the web view the map opens in the browser, and
+  without background audio the player keeps its "Listen with the screen
+  off" button. `mobile/tests/native-features.test.ts` keeps both guards in
+  place. The map's address, `/temple-map/`, must stay outside the
+  `/divya-desams` prefix that Android App Links send into the app.
 - **APK update prompt and versionCode:** an update replaces the
   JavaScript bundle and, with it, `Constants.expoConfig`: after an update
   launches, expo-constants returns the update manifest's

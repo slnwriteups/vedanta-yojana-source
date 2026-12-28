@@ -163,7 +163,7 @@ export default function LibraryBookScreen() {
         <Section heading={t("listenHeading")}>
           <View style={styles.listen}>
             <Text style={[styles.description, { color: theme.colors.muted }]}>{t("listenHint")}</Text>
-            <BookAudioPlayer url={entry.book.audioUrl} />
+            <BookAudioPlayer url={entry.book.audioUrl} title={book.title} />
           </View>
         </Section>
       ) : null}

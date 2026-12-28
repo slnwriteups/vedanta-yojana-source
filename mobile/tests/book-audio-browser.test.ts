@@ -6,9 +6,10 @@ import { fileURLToPath } from "node:url";
 import { translateUi } from "../ui-strings.ts";
 
 /**
- * Installed builds declare no background audio, so the in-app player stops
- * when the screen locks. Until a build that does, the player offers the
- * recording in the phone's browser, which can play with the screen off.
+ * Builds before iOS 34 and Android 21 declare no background audio, so the
+ * in-app player stops when the screen locks. On those builds the player
+ * offers the recording in the phone's browser, which can play with the
+ * screen off (services/nativeFeaturePolicy.ts).
  */
 const source = fs.readFileSync(
   path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "components", "BookAudioPlayer.tsx"),

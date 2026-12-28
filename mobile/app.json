@@ -16,9 +16,9 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.slnwriteups.vedantayojana",
       "associatedDomains": ["applinks:vedantayojana.org"],
-      "version": "1.3.4",
+      "version": "1.3.5",
       "runtimeVersion": "1.3.0",
-      "buildNumber": "33",
+      "buildNumber": "34",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "NSLocationWhenInUseUsageDescription": "Vedanta Yojana uses your approximate location to show today's Panchangam (tithi, nakshatram, Ekadashi) for where you are."
@@ -76,7 +76,7 @@
           "category": ["BROWSABLE", "DEFAULT"]
         }
       ],
-      "versionCode": 20
+      "versionCode": 21
     },
     "plugins": [
       "expo-router",
@@ -85,7 +85,7 @@
         {
           "microphonePermission": false,
           "recordAudioAndroid": false,
-          "enableBackgroundPlayback": false
+          "enableBackgroundPlayback": true
         }
       ],
       "expo-asset",

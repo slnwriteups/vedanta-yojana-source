@@ -7,8 +7,7 @@ import { fileURLToPath } from "node:url";
 /**
  * App Store review rules that live in mobile/app.json's plugin options.
  * The plugins' defaults add Info.plist entries this app does not use, which
- * reviewers reject: a background mode with no background feature (Guideline
- * 2.5.4) and generic permission texts (Guideline 5.1.1).
+ * reviewers reject: generic permission texts (Guideline 5.1.1).
  */
 const here = path.dirname(fileURLToPath(import.meta.url));
 const appJson = JSON.parse(fs.readFileSync(path.join(here, "../app.json"), "utf8"));
@@ -20,8 +19,11 @@ function pluginOptions(name: string): Record<string, unknown> {
   return entry[1] as Record<string, unknown>;
 }
 
-test("iOS: expo-audio does not declare background audio (the app plays none)", () => {
-  assert.equal(pluginOptions("expo-audio").enableBackgroundPlayback, false);
+test("iOS: background audio is declared, and the book player uses it (Guideline 2.5.4)", () => {
+  assert.equal(pluginOptions("expo-audio").enableBackgroundPlayback, true);
+  const player = fs.readFileSync(path.join(here, "../components/BookAudioPlayer.tsx"), "utf8");
+  assert.match(player, /shouldPlayInBackground: background/);
+  assert.match(player, /setActiveForLockScreen\(true,/);
 });
 
 test("iOS: expo-location leaves out motion activity (unused), so no motion permission text", () => {
