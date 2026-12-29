@@ -72,14 +72,14 @@ test("full screen opens from an empty tap and keeps the reader's place", async (
   await expect(page.locator("#app")).toHaveClass(/full/);
   await expect(page.locator("header")).toBeHidden();
   await expect(page.locator("#panel")).toBeHidden();
-  expect(await place(page)).toEqual(before);
+  await expect.poll(() => place(page)).toEqual(before);
   await tapEmptyMap(page);
   await expect(page.locator("#app")).toHaveClass(/full/);
   await page.click("#tbro");
   await expect(page.locator("#q")).toBeVisible();
   await page.click("#fs");
   await expect(page.locator("#app")).not.toHaveClass(/full/);
-  expect(await place(page)).toEqual(before);
+  await expect.poll(() => place(page)).toEqual(before);
   await expect(page.locator("#state [aria-pressed=true]")).toContainText("Tamil Nadu");
 });
 
