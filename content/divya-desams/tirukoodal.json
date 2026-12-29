@@ -29,7 +29,14 @@
       "sourceAssetUuid": "d907c7e4-5da6-4fc9-8101-8d0fc0d1c48e",
       "sourceOriginalName": "108-90.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Koodalazhagar",
+      "captionTranslations": {
+        "ta": "கூடலழகர்",
+        "kn": "ಕೂಡಲಳಗರ್",
+        "hi": "कूडलऴगर",
+        "te": "కూడలళగర్"
+      }
     },
     {
       "assetId": "tirukoodal-2",
@@ -37,7 +44,14 @@
       "sourceOriginalName": "108-90V.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Ashṭāṅga Vimānam",
+      "captionTranslations": {
+        "ta": "அஷ்டாங்க விமானம்",
+        "kn": "ಅಷ್ಟಾಂಗ ವಿಮಾನ",
+        "hi": "अष्टांग विमान",
+        "te": "అష్టాంగ విమానం"
+      }
     }
   ],
   "resources": [

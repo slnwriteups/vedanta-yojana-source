@@ -29,7 +29,14 @@
       "sourceAssetUuid": "86fb5a70-46c9-4a15-80e4-1b409cda8dde",
       "sourceOriginalName": "108-80.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Vaikunthanathar",
+      "captionTranslations": {
+        "ta": "வைகுண்டநாதர்",
+        "kn": "ವೈಕುಂಠನಾಥರ್",
+        "hi": "वैकुंठनाथर",
+        "te": "వైకుంఠనాథర్"
+      }
     }
   ],
   "resources": [

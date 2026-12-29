@@ -29,7 +29,14 @@
       "sourceAssetUuid": "50647359-41ad-40cb-a74d-551dedfe634e",
       "sourceOriginalName": "108-71.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Imayavarappan",
+      "captionTranslations": {
+        "ta": "இமையவரப்பன்",
+        "kn": "ಇಮೈಯವರಪ್ಪನ್",
+        "hi": "इमैयवरप्पन्",
+        "te": "ఇమయవరప్పన్"
+      }
     }
   ],
   "resources": [

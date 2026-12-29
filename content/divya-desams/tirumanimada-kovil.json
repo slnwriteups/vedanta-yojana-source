@@ -29,7 +29,14 @@
       "sourceAssetUuid": "ac6b4755-696b-489a-8552-c4eeb5828381",
       "sourceOriginalName": "108-32.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Nandaivillaku Nara Nārāyaṇan",
+      "captionTranslations": {
+        "ta": "நந்தாவிளக்கு நர நாராயணன்",
+        "kn": "ನಂದಾವಿಳಕ್ಕು ನರ ನಾರಾಯಣನ್",
+        "hi": "नंदाविळक्कु नर नारायणन्",
+        "te": "నందావిళక్కు నరనారాయణన్"
+      }
     },
     {
       "assetId": "tirumanimada-kovil-2",
@@ -38,7 +45,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "*Another specialty of this temple is that it hosts the Annual Padhnor Garuḍotsavam. Find the picture attached below."
+      "placementAnchor": "*Another specialty of this temple is that it hosts the Annual Padhnor Garuḍotsavam. Find the picture attached below.",
+      "caption": "Garuḍotsavam",
+      "captionTranslations": {
+        "ta": "கருடோற்சவம்",
+        "kn": "ಗರುಡೋತ್ಸವ",
+        "hi": "गरुड़ोत्सवम्",
+        "te": "గరుడోత్సవం"
+      }
     }
   ],
   "resources": [

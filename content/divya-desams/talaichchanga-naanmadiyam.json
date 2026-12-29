@@ -29,7 +29,14 @@
       "sourceAssetUuid": "0ab60d1d-d149-4cb3-afeb-4be9bb3732aa",
       "sourceOriginalName": "108-25.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Naanmadiya Perumāl",
+      "captionTranslations": {
+        "ta": "நான்மடிய பெருமாள்",
+        "kn": "ನಾನ್ಮಡಿಯ ಪೆರುಮಾಳ್",
+        "hi": "नान्मडिय पेरुमाल",
+        "te": "నాన్మదియ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

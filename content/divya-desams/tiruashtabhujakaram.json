@@ -28,7 +28,14 @@
       "sourceAssetUuid": "d4320f07-f33e-41b5-8e04-e6497d49d226",
       "sourceOriginalName": "108-44.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Ādikeshava Perumāl / Gajendravaradha Perumāl",
+      "captionTranslations": {
+        "ta": "ஆதிகேசவ பெருமாள் / கஜேந்திரவரத பெருமாள்",
+        "kn": "ಆದಿಕೇಶವ ಪೆರುಮಾಳ್ / ಗಜೇಂದ್ರವರದ ಪೆರುಮಾಳ್",
+        "hi": "आदिकेशव पेरुमाल / गजेन्द्रवरद पेरुमाल",
+        "te": "ఆదికేశవ పెరుమాళ్ / గజేంద్రవరద పెరుమాళ్"
+      }
     }
   ],
   "resources": [

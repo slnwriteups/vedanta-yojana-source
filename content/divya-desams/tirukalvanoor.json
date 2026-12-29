@@ -28,7 +28,14 @@
       "sourceAssetUuid": "698469ed-aa98-49da-a8de-23e11bcd9388",
       "sourceOriginalName": "108-54.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Aadhi Varāha Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ஆதி வராஹ பெருமாள்",
+        "kn": "ಶ್ರೀ ಆದಿ ವರಾಹ ಪೆರುಮಾಳ್",
+        "hi": "श्री आदि वराह पेरुमाल",
+        "te": "శ్రీ ఆదివరాహ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

@@ -29,14 +29,28 @@
       "sourceAssetUuid": "1488e430-c53c-4b58-8e0e-7e39bedddd8a",
       "sourceOriginalName": "108-98.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Narasimha Perumāl",
+      "captionTranslations": {
+        "ta": "நரசிம்ம பெருமாள்",
+        "kn": "ನರಸಿಂಹ ಪೆರುಮಾಳ್",
+        "hi": "नरसिंह पेरुमाल",
+        "te": "నరసింహ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruppirudi-joshimath-2",
       "sourceAssetUuid": "7e730dfb-60e1-4c18-b560-e240114d35d6",
       "sourceOriginalName": "108-98T.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Joshimath Temple",
+      "captionTranslations": {
+        "ta": "ஜோஷிமட் கோயில்",
+        "kn": "ಜೋಶಿಮಠ ದೇವಾಲಯ",
+        "hi": "जोशीमठ मंदिर",
+        "te": "జోషిమఠ్ ఆలయం"
+      }
     }
   ],
   "resources": [

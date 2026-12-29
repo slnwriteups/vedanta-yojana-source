@@ -261,13 +261,16 @@ function checkShort(en: string | undefined, tr: unknown, lang: LanguageCode, kin
   return found.map((f) => ({ ...loc, ...f }));
 }
 
-/** Everything outside translations (and image anchors), which a translation must never change. */
+/** Everything outside translations (and image anchors and captions), which a translation must never change. */
 function englishPart(record: any): any {
   const copy = structuredClone(record);
   delete copy.translations;
   delete copy._experiment;
   for (const p of copy.parts ?? []) delete p.translations;
-  for (const img of copy.images ?? []) delete img.placementAnchorTranslations;
+  for (const img of copy.images ?? []) {
+    delete img.placementAnchorTranslations;
+    delete img.captionTranslations;
+  }
   return copy;
 }
 

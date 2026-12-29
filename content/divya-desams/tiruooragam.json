@@ -28,14 +28,28 @@
       "sourceAssetUuid": "aedf89f0-8d4c-4548-88cb-19bbfdf3fef1",
       "sourceOriginalName": "108-50.PNG",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Ulagalantha Perumāl",
+      "captionTranslations": {
+        "ta": "உலகளந்த பெருமாள்",
+        "kn": "ಉಲಗಳಂಥ ಪೆರುಮಾಳ್",
+        "hi": "उलगळंत पेरुमाल",
+        "te": "ఉలగళంద పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruooragam-2",
       "sourceAssetUuid": "741f5184-b64d-4de5-82c8-0afe77c00f03",
       "sourceOriginalName": "108-50U.PNG",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "The Lord in a serpent form",
+      "captionTranslations": {
+        "ta": "சர்ப்ப வடிவில் பெருமாள்",
+        "kn": "ಸರ್ಪ ರೂಪದಲ್ಲಿ ಸ್ವಾಮಿ",
+        "hi": "सर्प रूप में स्वामी",
+        "te": "సర్ప రూపంలో స్వామి"
+      }
     },
     {
       "assetId": "tiruooragam-book-3",
@@ -43,7 +57,14 @@
       "sourceOriginalName": "108-divyadesam-book-page154-img113.png (synthetic name -- the source PDF has no embedded per-image filename)",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Ulagalantha Perumāl",
+      "captionTranslations": {
+        "ta": "உலகளந்த பெருமாள்",
+        "kn": "ಉಲಗಳಂಥ ಪೆರುಮಾಳ್",
+        "hi": "उलगळंत पेरुमाल",
+        "te": "ఉలగళంద పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruooragam-book-4",
@@ -51,7 +72,14 @@
       "sourceOriginalName": "108-divyadesam-book-page154-img114.png (synthetic name -- the source PDF has no embedded per-image filename)",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "The Lord in a serpent form",
+      "captionTranslations": {
+        "ta": "சர்ப்ப வடிவில் பெருமாள்",
+        "kn": "ಸರ್ಪ ರೂಪದಲ್ಲಿ ಸ್ವಾಮಿ",
+        "hi": "सर्प रूप में स्वामी",
+        "te": "సర్ప రూపంలో స్వామి"
+      }
     }
   ],
   "resources": [

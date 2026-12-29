@@ -29,7 +29,14 @@
       "sourceAssetUuid": "f8b48b07-5880-4278-86b7-9464bb9f2225",
       "sourceOriginalName": "108-30.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Purushottaman",
+      "captionTranslations": {
+        "ta": "புருஷோத்தமன்",
+        "kn": "ಪುರುಷೋತ್ತಮನ್",
+        "hi": "पुरुषोत्तमन्",
+        "te": "పురుషోత్తమన్"
+      }
     }
   ],
   "resources": [

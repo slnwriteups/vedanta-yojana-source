@@ -33,14 +33,28 @@
       "sourceAssetUuid": "8ad477a2-bd45-42f3-b1f9-dd6c436c0b4e",
       "sourceOriginalName": "108-102.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Perumāl on Garuḍa Vāhanam",
+      "captionTranslations": {
+        "ta": "கருட வாகனத்தில் பெருமாள்",
+        "kn": "ಗರುಡ ವಾಹನದಲ್ಲಿ ಪೆರುಮಾಳ್",
+        "hi": "गरुड वाहनम् पर पेरुमाल",
+        "te": "గరుడ వాహనంపై పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruvadamadurai-mathura-and-vrindavan-2",
       "sourceAssetUuid": "674a98fc-6308-4987-b052-82854d2e8b41",
       "sourceOriginalName": "108-102T.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Rangji Mandir, Vrindavan",
+      "captionTranslations": {
+        "ta": "ரங்ஜி மந்திர், விருந்தாவனம்",
+        "kn": "ರಂಗ್ಜಿ ಮಂದಿರ, ವೃಂದಾವನ",
+        "hi": "रंगजी मंदिर, वृंदावन",
+        "te": "రంగ్‌జీ మందిరం, బృందావనం"
+      }
     }
   ],
   "resources": [

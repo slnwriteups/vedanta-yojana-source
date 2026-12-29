@@ -28,7 +28,14 @@
       "sourceAssetUuid": "b0d7b996-8f0f-4481-9528-6272e1dcd95a",
       "sourceOriginalName": "108-48.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Pandavadoothar",
+      "captionTranslations": {
+        "ta": "பாண்டவதூதர்",
+        "kn": "ಪಾಂಡವದೂತರ್",
+        "hi": "पांडवदूतर",
+        "te": "పాండవదూతర్"
+      }
     }
   ],
   "resources": [

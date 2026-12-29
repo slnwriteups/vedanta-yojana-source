@@ -1,6 +1,6 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
-import { useEffect, useRef } from "react";
-import { Animated, Modal, PanResponder, Pressable, StyleSheet, Text, View, useWindowDimensions } from "react-native";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { Animated, Image, Modal, PanResponder, Pressable, StyleSheet, Text, View, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { layout, radius, spacing, useTheme } from "../theme";
 import { useT } from "../ui-strings.ts";
@@ -10,6 +10,7 @@ import {
   DOUBLE_TAP_WINDOW_MS,
   maxPanOffset,
   pinchDistance,
+  TAP_MOVE_THRESHOLD,
   type ViewerTouch,
 } from "./image-viewer-math.ts";
 
@@ -51,23 +52,39 @@ import {
  *
  * Swipe-down-to-close applies only when not zoomed in -- zoomed in, a
  * drag pans the picture.
+ *
+ * Several pictures (a Divya Desam's): swiping right-to-left goes to the
+ * next one and left-to-right to the previous one, also only when not
+ * zoomed in. The pictures sit side by side on a strip that moves with
+ * the finger; only the current one and its neighbours are mounted. The
+ * "2 / 5" counter is also the screen-reader control (role "adjustable":
+ * swipe up/down), since those readers never reach the swipe itself.
  */
+
+/** A Metro-bundled asset id (Divya Desam images) or `{ uri }` (a downloaded book's local chapter images) -- see ContentImage.tsx's ImageAsset type. */
+export interface ViewerImage {
+  id: string;
+  asset: number | { uri: string };
+  /** What the picture shows, printed below it. */
+  caption: string | null;
+  label: string | null;
+}
 
 const MAX_SCALE = 4;
 const DOUBLE_TAP_ZOOM = 2.5;
 
 export function ImageViewerModal({
-  visible,
-  asset,
-  label,
+  images,
+  initialIndex,
   onClose,
 }: {
-  visible: boolean;
-  /** A Metro-bundled asset id (Divya Desam images) or `{ uri }` (a downloaded book's local chapter images) -- see ContentImage.tsx's ImageAsset type. */
-  asset: number | { uri: string } | null;
-  label?: string | null;
+  /** The pictures to swipe through; null while the viewer is closed. */
+  images: ViewerImage[] | null;
+  initialIndex: number;
   onClose: () => void;
 }) {
+  const visible = images !== null;
+  const count = images?.length ?? 0;
   const theme = useTheme();
   const t = useT();
   const insets = useSafeAreaInsets();
@@ -82,6 +99,31 @@ export function ImageViewerModal({
   const dismissY = useRef(new Animated.Value(0)).current;
   const backdropOpacity = dismissY.interpolate({ inputRange: [0, 300], outputRange: [1, 0.35], extrapolate: "clamp" });
 
+  /** Sideways position of the strip of pictures: -index * width when at rest. */
+  const stripX = useRef(new Animated.Value(-initialIndex * width)).current;
+  const [index, setIndex] = useState(initialIndex);
+  // The gesture callbacks below are created once, so they read these here.
+  const pages = useRef({ index: initialIndex, count, width });
+
+  // On opening, start at the tapped picture; on rotation, stay on the current one.
+  useLayoutEffect(() => {
+    pages.current.index = initialIndex;
+    setIndex(initialIndex);
+  }, [visible, initialIndex]);
+  useLayoutEffect(() => {
+    pages.current.count = count;
+    pages.current.width = width;
+    stripX.setValue(-pages.current.index * width);
+  }, [visible, initialIndex, count, width, stripX]);
+
+  /** Settle on a picture; past either end, spring back to the one shown. */
+  function goTo(target: number) {
+    const next = clamp(target, 0, pages.current.count - 1);
+    pages.current.index = next;
+    setIndex(next);
+    Animated.spring(stripX, { toValue: -next * pages.current.width, useNativeDriver: true, bounciness: 0, speed: 20 }).start();
+  }
+
   // PanResponder callbacks run outside React's render cycle and need to
   // read the CURRENT transform synchronously (to compute a pinch/pan
   // delta against, or to decide whether a release was "still zoomed
@@ -94,6 +136,8 @@ export function ImageViewerModal({
     pinchDistance: 0,
     panOrigin: null as ViewerTouch | null,
     hadMultitouch: false,
+    /** Which way an un-zoomed drag went first; it keeps to that axis. */
+    axis: null as "x" | "y" | null,
   });
   const lastTapAt = useRef(0);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -161,6 +205,7 @@ export function ImageViewerModal({
         gestureStart.current.pinchDistance = touches.length === 2 ? pinchDistance(touches) : 0;
         gestureStart.current.panOrigin = touches.length === 1 ? { pageX: touches[0].pageX, pageY: touches[0].pageY } : null;
         gestureStart.current.hadMultitouch = touches.length >= 2;
+        gestureStart.current.axis = null;
       },
       onPanResponderMove: (evt) => {
         const touches = evt.nativeEvent.touches as readonly ViewerTouch[];
@@ -168,6 +213,10 @@ export function ImageViewerModal({
           gestureStart.current.hadMultitouch = true;
           gestureStart.current.panOrigin = null;
           dismissY.setValue(0);
+          if (gestureStart.current.axis === "x") {
+            gestureStart.current.axis = null;
+            stripX.setValue(-pages.current.index * pages.current.width);
+          }
           if (gestureStart.current.pinchDistance === 0) {
             // The second finger just landed (or landed a beat after the
             // first, which is the common case) -- there was no 2-touch
@@ -193,9 +242,21 @@ export function ImageViewerModal({
             gestureStart.current.panOrigin = { pageX: touches[0].pageX, pageY: touches[0].pageY };
           }
           if (gestureStart.current.scale <= 1 && gestureStart.current.panOrigin) {
-            // Not zoomed in: the picture follows a downward drag (swipe to close).
+            // Not zoomed in: the picture follows a downward drag (swipe to
+            // close) or, with several pictures, a sideways one.
+            const dx = touches[0].pageX - gestureStart.current.panOrigin.pageX;
             const dy = touches[0].pageY - gestureStart.current.panOrigin.pageY;
-            dismissY.setValue(Math.max(0, dy));
+            const { index: page, count: pageCount, width: pageWidth } = pages.current;
+            if (gestureStart.current.axis === null && Math.max(Math.abs(dx), Math.abs(dy)) >= TAP_MOVE_THRESHOLD) {
+              const canPage = pageCount > 1 && !gestureStart.current.hadMultitouch;
+              gestureStart.current.axis = canPage && Math.abs(dx) > Math.abs(dy) ? "x" : "y";
+            }
+            if (gestureStart.current.axis === "x") {
+              const pastEnd = (page === 0 && dx > 0) || (page === pageCount - 1 && dx < 0);
+              stripX.setValue(-page * pageWidth + (pastEnd ? dx / 3 : dx));
+            } else {
+              dismissY.setValue(Math.max(0, dy));
+            }
           } else if (gestureStart.current.scale > 1 && gestureStart.current.panOrigin) {
             const dx = touches[0].pageX - gestureStart.current.panOrigin.pageX;
             const dy = touches[0].pageY - gestureStart.current.panOrigin.pageY;
@@ -210,9 +271,11 @@ export function ImageViewerModal({
         const kind = classifyRelease({
           dx: gestureState.dx,
           dy: gestureState.dy,
+          vx: gestureState.vx,
           vy: gestureState.vy,
           hadMultitouch: gestureStart.current.hadMultitouch,
           scale: current.current.scale,
+          pageWidth: pages.current.width,
         });
 
         if (kind === "dismiss") {
@@ -220,6 +283,10 @@ export function ImageViewerModal({
           return;
         }
         Animated.spring(dismissY, { toValue: 0, useNativeDriver: true, friction: 8 }).start();
+        if (gestureStart.current.axis === "x") {
+          goTo(pages.current.index + (kind === "next" ? 1 : kind === "previous" ? -1 : 0));
+          return;
+        }
 
         if (kind === "tap") {
           const now = Date.now();
@@ -241,6 +308,7 @@ export function ImageViewerModal({
         if (current.current.scale <= 1) animateTo(1, 0, 0);
       },
       onPanResponderTerminate: () => {
+        goTo(pages.current.index);
         Animated.spring(dismissY, { toValue: 0, useNativeDriver: true, friction: 8 }).start();
       },
     })
@@ -248,7 +316,7 @@ export function ImageViewerModal({
 
   return (
     <Modal
-      visible={visible && asset !== null}
+      visible={visible}
       transparent
       animationType="fade"
       statusBarTranslucent
@@ -262,26 +330,56 @@ export function ImageViewerModal({
         />
         {/* The whole screen is one gesture area, so a tap anywhere -- on the picture or around it -- is handled the same way. */}
         <View style={[StyleSheet.absoluteFill, styles.gestureArea]} {...panResponder.panHandlers}>
-          {asset !== null ? (
-            <Animated.Image
-              source={asset}
-              accessibilityLabel={label ?? undefined}
-              style={[
-                { width: boxWidth, height: boxHeight },
-                { transform: [{ translateY: dismissY }, { scale }, { translateX }, { translateY }] },
-              ]}
-              resizeMode="contain"
-            />
-          ) : null}
+          <Animated.View
+            style={[
+              StyleSheet.absoluteFill,
+              // Scale last, so the pan stays in screen px, as maxPanOffset
+              // assumes: panning to the edge must not uncover the next picture.
+              { transform: [{ translateY: dismissY }, { translateX }, { translateY }, { scale }] },
+            ]}
+          >
+            <Animated.View style={[StyleSheet.absoluteFill, { transform: [{ translateX: stripX }] }]}>
+              {images?.map(({ id, asset, caption, label }, page) =>
+                Math.abs(page - index) <= 1 ? (
+                  <View
+                    key={id}
+                    style={[styles.page, { left: page * width, width }]}
+                    accessibilityElementsHidden={page !== index}
+                    importantForAccessibility={page === index ? "auto" : "no-hide-descendants"}
+                  >
+                    <Image
+                      source={asset}
+                      accessibilityLabel={caption ?? label ?? undefined}
+                      style={{ width: boxWidth, height: boxHeight }}
+                      resizeMode="contain"
+                    />
+                  </View>
+                ) : null
+              )}
+            </Animated.View>
+          </Animated.View>
         </View>
 
-        <Text
-          pointerEvents="none"
-          style={[styles.hint, { bottom: insets.bottom + spacing.xl }]}
-          importantForAccessibility="no"
-        >
-          {t("tapAnywhereToClose")}
-        </Text>
+        {count > 1 ? (
+          <View
+            pointerEvents="none"
+            accessible
+            accessibilityRole="adjustable"
+            accessibilityLabel={`${index + 1} / ${count}`}
+            accessibilityActions={[{ name: "increment" }, { name: "decrement" }]}
+            onAccessibilityAction={({ nativeEvent }) => goTo(index + (nativeEvent.actionName === "increment" ? 1 : -1))}
+            style={[styles.counter, { top: insets.top + spacing.sm }]}
+          >
+            <Text style={styles.counterText}>{`${index + 1} / ${count}`}</Text>
+          </View>
+        ) : null}
+
+        <View pointerEvents="none" style={[styles.footer, { bottom: insets.bottom + spacing.xl }]}>
+          {images?.[index]?.caption ? <Text style={styles.caption}>{images[index].caption}</Text> : null}
+          <Text style={styles.hint} importantForAccessibility="no">
+            {t("tapAnywhereToClose")}
+          </Text>
+        </View>
 
         {/* Top right, clear of the status bar and notch, with a generous touch area. */}
         <Pressable
@@ -306,13 +404,43 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   gestureArea: {
+    overflow: "hidden",
+  },
+  page: {
+    position: "absolute",
+    top: 0,
+    bottom: 0,
     alignItems: "center",
     justifyContent: "center",
   },
-  hint: {
+  counter: {
     position: "absolute",
-    left: 0,
-    right: 0,
+    alignSelf: "center",
+    height: layout.minTouchTarget,
+    justifyContent: "center",
+  },
+  counterText: {
+    fontSize: 15,
+    color: "#fffaf5",
+  },
+  footer: {
+    position: "absolute",
+    left: spacing.lg,
+    right: spacing.lg,
+    alignItems: "center",
+    gap: spacing.sm,
+  },
+  caption: {
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.xs,
+    borderRadius: radius.md,
+    overflow: "hidden",
+    textAlign: "center",
+    fontSize: 16,
+    color: "#fffaf5",
+    backgroundColor: "rgba(0, 0, 0, 0.45)",
+  },
+  hint: {
     textAlign: "center",
     fontSize: 13,
     color: "#fffaf5",

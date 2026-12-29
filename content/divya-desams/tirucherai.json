@@ -29,7 +29,14 @@
       "sourceAssetUuid": "cf07b7b6-f4ae-49cd-b855-fe7aaac6e589",
       "sourceOriginalName": "108-15.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Saranathan Perumāl",
+      "captionTranslations": {
+        "ta": "சரணாதன் பெருமாள்",
+        "kn": "ಶರಣಾಥನ್ ಪೆರುಮಾಳ್",
+        "hi": "शरणाथन् पेरुमाल",
+        "te": "సారనాథన్ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

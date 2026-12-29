@@ -29,14 +29,28 @@
       "sourceAssetUuid": "377419b9-72f2-4f03-a8f5-719820df0822",
       "sourceOriginalName": "108-99.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Neelamegha Perumāl",
+      "captionTranslations": {
+        "ta": "நீலமேக பெருமாள்",
+        "kn": "ನೀಲಮೇಘ ಪೆರುಮಾಳ್",
+        "hi": "नीलमेघ पेरुमाल",
+        "te": "నీలమేఘ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tirukkandam-devaprayag-2",
       "sourceAssetUuid": "fb469cb9-f1f6-4190-92d0-9655a7f10eef",
       "sourceOriginalName": "108-99T.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Devaprayag Temple",
+      "captionTranslations": {
+        "ta": "தேவப்ரயாக் கோயில்",
+        "kn": "ದೇವಪ್ರಯಾಗ್ ದೇವಾಲಯ",
+        "hi": "देवप्रयाग मंदिर",
+        "te": "దేవప్రయాగ ఆలయం"
+      }
     }
   ],
   "resources": [

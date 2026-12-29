@@ -32,14 +32,28 @@
       "sourceAssetUuid": "5a5b5c44-0285-450b-bd67-8eda5e3add78",
       "sourceOriginalName": "108-55-1.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Pavala Vanna Perumāl",
+      "captionTranslations": {
+        "ta": "பவள வண்ண பெருமாள்",
+        "kn": "ಪವಳ ವಣ್ಣ ಪೆರುಮಾಳ್",
+        "hi": "पवळ वण्ण पेरुमाल",
+        "te": "పవళ వణ్ణ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruppavalvannam-2",
       "sourceAssetUuid": "52e3cc07-674a-40c5-b1f8-77fe20e5b1fe",
       "sourceOriginalName": "108-55-2.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Pachai Vanna Perumāl",
+      "captionTranslations": {
+        "ta": "பச்சை வண்ண பெருமாள்",
+        "kn": "ಪಚ್ಚೈ ವಣ್ಣ ಪೆರುಮಾಳ್",
+        "hi": "पच्चै वण्ण पेरुमाल",
+        "te": "పచ్చై వణ్ణ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruppavalvannam-book-3",
@@ -47,7 +61,14 @@
       "sourceOriginalName": "108-divyadesam-book-page165-img124.png (synthetic name -- the source PDF has no embedded per-image filename)",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Pavala Vanna Perumāl, Pachai Vanna Perumāl",
+      "captionTranslations": {
+        "ta": "பவள வண்ண பெருமாள், பச்சை வண்ண பெருமாள்",
+        "kn": "ಪವಳ ವಣ್ಣ ಪೆರುಮಾಳ್, ಪಚ್ಚೈ ವಣ್ಣ ಪೆರುಮಾಳ್",
+        "hi": "पवळ वण्ण पेरुमाल, पच्चै वण्ण पेरुमाल",
+        "te": "పవళ వణ్ణ పెరుమాళ్, పచ్చై వణ్ణ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

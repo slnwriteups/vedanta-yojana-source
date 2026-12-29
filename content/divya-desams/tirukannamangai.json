@@ -29,7 +29,14 @@
       "sourceAssetUuid": "c6a2ac3c-92d6-497f-86ca-135afc1b8a82",
       "sourceOriginalName": "108-16.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Bhakthavathsala Perumāl",
+      "captionTranslations": {
+        "ta": "பக்தவத்சல பெருமாள்",
+        "kn": "ಭಕ್ತವತ್ಸಲ ಪೆರುಮಾಳ್",
+        "hi": "भक्तवत्सल पेरुमाल",
+        "te": "భక్తవత్సల పెరుమాళ్"
+      }
     }
   ],
   "resources": [

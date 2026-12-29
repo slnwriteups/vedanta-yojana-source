@@ -29,7 +29,14 @@
       "sourceAssetUuid": "88b6de44-39df-4880-8897-7ccc412c6dc1",
       "sourceOriginalName": "108-10.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Valvil Rāmar",
+      "captionTranslations": {
+        "ta": "வால்வில் ராமர்",
+        "kn": "ವಾಲ್ವಿಲ್ ರಾಮರ್",
+        "hi": "वाल्विल् रामर",
+        "te": "వాల్విల్ రామర్"
+      }
     }
   ],
   "resources": [

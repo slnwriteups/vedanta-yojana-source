@@ -29,7 +29,14 @@
       "sourceAssetUuid": "eda2ca7f-b283-4576-bb7a-7be6fdb0ecfd",
       "sourceOriginalName": "108-22.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Kolavilli Rāmar",
+      "captionTranslations": {
+        "ta": "கோலவில்லி ராமர்",
+        "kn": "ಕೋಲವಿಲ್ಲಿ ರಾಮರ್",
+        "hi": "कोलविल्ली रामर",
+        "te": "కోలవిల్లి రామర్"
+      }
     }
   ],
   "resources": [

@@ -42,21 +42,43 @@ export const DISMISS_DISTANCE = 120;
 export const DISMISS_VELOCITY = 0.9;
 export const DISMISS_MIN_FLICK_DISTANCE = 40;
 
-export type ReleaseKind = "tap" | "dismiss" | "none";
+/** Dragging the un-zoomed picture sideways at least this fraction of the screen's width turns to the next or previous one on release... */
+export const PAGE_DISTANCE_FRACTION = 0.2;
+/** ...as does a quick sideways flick (px/ms) that has moved at least PAGE_MIN_FLICK_DISTANCE. */
+export const PAGE_VELOCITY = 0.4;
+export const PAGE_MIN_FLICK_DISTANCE = 30;
+
+export type ReleaseKind = "tap" | "dismiss" | "next" | "previous" | "none";
 
 /**
  * What a finished one-gesture touch meant. A pinch (any second finger)
- * is never a tap or a dismiss. Swipe-to-close only applies when the
- * picture isn't zoomed in -- zoomed in, a drag pans the picture instead.
+ * is never a tap, a dismiss or a page turn. Swiping (down to close,
+ * right-to-left for the next picture, left-to-right for the previous)
+ * only applies when the picture isn't zoomed in -- zoomed in, a drag
+ * pans the picture instead.
  */
-export function classifyRelease(gesture: { dx: number; dy: number; vy: number; hadMultitouch: boolean; scale: number }): ReleaseKind {
-  const { dx, dy, vy, hadMultitouch, scale } = gesture;
+export function classifyRelease(gesture: {
+  dx: number;
+  dy: number;
+  vx: number;
+  vy: number;
+  hadMultitouch: boolean;
+  scale: number;
+  pageWidth: number;
+}): ReleaseKind {
+  const { dx, dy, vx, vy, hadMultitouch, scale, pageWidth } = gesture;
   if (hadMultitouch) return "none";
   if (Math.abs(dx) < TAP_MOVE_THRESHOLD && Math.abs(dy) < TAP_MOVE_THRESHOLD) return "tap";
   const notZoomed = scale <= 1.01;
   const mostlyDown = dy > 0 && Math.abs(dy) > Math.abs(dx) * 1.5;
   if (notZoomed && mostlyDown && (dy >= DISMISS_DISTANCE || (vy >= DISMISS_VELOCITY && dy >= DISMISS_MIN_FLICK_DISTANCE))) {
     return "dismiss";
+  }
+  if (notZoomed && Math.abs(dx) > Math.abs(dy) * 1.5) {
+    const flickedBack = Math.abs(vx) >= PAGE_VELOCITY && Math.sign(vx) !== Math.sign(dx);
+    const farEnough = Math.abs(dx) >= pageWidth * PAGE_DISTANCE_FRACTION;
+    const flicked = Math.abs(vx) >= PAGE_VELOCITY && Math.abs(dx) >= PAGE_MIN_FLICK_DISTANCE;
+    if (!flickedBack && (farEnough || flicked)) return dx < 0 ? "next" : "previous";
   }
   return "none";
 }

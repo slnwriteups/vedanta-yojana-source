@@ -102,5 +102,13 @@ export const ImageEntrySchema = z.object({
    * without one shows the image above the text.
    */
   placementAnchorTranslations: translationsSchemaFor(z.string().min(1)).optional(),
+  /**
+   * What the picture shows, printed under it in the app (Divya Desams).
+   * Taken from the record's own text and temple information, or from the
+   * picture's original file name -- never guessed. Absent: no caption.
+   */
+  caption: z.string().min(1).optional(),
+  /** The caption in each translation; a missing language falls back to English. */
+  captionTranslations: translationsSchemaFor(z.string().min(1)).optional(),
 });
 export type ImageEntry = z.infer<typeof ImageEntrySchema>;

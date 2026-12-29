@@ -29,7 +29,14 @@
       "sourceAssetUuid": "13d13879-cd72-4c0a-a31c-446101a7be3d",
       "sourceOriginalName": "108-39.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Pārthasārathy Perumāl",
+      "captionTranslations": {
+        "ta": "பார்த்தசாரதி பெருமாள்",
+        "kn": "ಪಾರ್ಥಸಾರಥಿ ಪೆರುಮಾಳ್",
+        "hi": "पार्थसारथि पेरुमाल",
+        "te": "పార్థసారథి పెరుమాళ్"
+      }
     }
   ],
   "resources": [

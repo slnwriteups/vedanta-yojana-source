@@ -29,7 +29,14 @@
       "sourceAssetUuid": "87c59c01-cdfd-4f94-b12e-ab2da3f1ff70",
       "sourceOriginalName": "108-76.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Ādikeshava Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ஆதிகேசவ பெருமாள்",
+        "kn": "ಶ್ರೀ ಆದಿಕೇಶವ ಪೆರುಮಾಳ್",
+        "hi": "श्री आदिकेशव पेरुमाल",
+        "te": "శ్రీ ఆదికేశవ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

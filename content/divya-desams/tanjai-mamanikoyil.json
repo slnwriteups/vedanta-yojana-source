@@ -52,21 +52,42 @@
       "sourceAssetUuid": "52b34361-3124-4a27-ad70-865733c8c598",
       "sourceOriginalName": "108-20-1.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Neelamegha Perumāl",
+      "captionTranslations": {
+        "ta": "நீலமேக பெருமாள்",
+        "kn": "ನೀಲಮೇಘ ಪೆರುಮಾಳ್",
+        "hi": "नीलमेघ पेरुमाल",
+        "te": "నీలమేఘ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tanjai-mamanikoyil-2",
       "sourceAssetUuid": "30fe54b9-8391-4104-8e1f-ad1a95a96fc6",
       "sourceOriginalName": "108-20-3.JPG",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Narasimhar",
+      "captionTranslations": {
+        "ta": "நரசிம்மர்",
+        "kn": "ನರಸಿಂಹರ್",
+        "hi": "नरसिंहर",
+        "te": "నరసింహర్"
+      }
     },
     {
       "assetId": "tanjai-mamanikoyil-3",
       "sourceAssetUuid": "3f9e5c10-46e3-449f-9c43-00a05fdaf607",
       "sourceOriginalName": "108-20-2.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Manikkundra Perumāl",
+      "captionTranslations": {
+        "ta": "மாணிக்குன்ற பெருமாள்",
+        "kn": "ಮಾಣಿಕ್ಕುನ್ಡ್ರ ಪೆರುಮಾಳ್",
+        "hi": "माणिक्कुंद्र पेरुमाल",
+        "te": "మాణిక్కున్ర పెరుమాళ్"
+      }
     }
   ],
   "resources": [

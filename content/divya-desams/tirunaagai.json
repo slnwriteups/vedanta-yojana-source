@@ -29,7 +29,14 @@
       "sourceAssetUuid": "9cd85747-ee57-4dcc-bad7-5d639d32927f",
       "sourceOriginalName": "108-19.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Soundaraja Perumāl / Neelamegha Perumāl",
+      "captionTranslations": {
+        "ta": "சௌந்தரராஜ பெருமாள் / நீலமேக பெருமாள்",
+        "kn": "ಸೌಂದರರಾಜ ಪೆರುಮಾಳ್ / ನೀಲಮೇಘ ಪೆರುಮಾಳ್",
+        "hi": "सौंदरराज पेरुमाल / नीलमेघ पेरुमाल",
+        "te": "సౌందరరాజ పెరుమాళ్ / నీలమేఘ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

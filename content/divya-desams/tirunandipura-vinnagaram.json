@@ -29,7 +29,14 @@
       "sourceAssetUuid": "d4bc17b2-02cb-42a2-a395-96b1f6956732",
       "sourceOriginalName": "108-21.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Jagannathan Perumāl",
+      "captionTranslations": {
+        "ta": "ஜகந்நாதன் பெருமாள்",
+        "kn": "ಜಗನ್ನಾಥನ್ ಪೆರುಮಾಳ್",
+        "hi": "जगन्नाथन् पेरुमाल",
+        "te": "జగన్నాథన్ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

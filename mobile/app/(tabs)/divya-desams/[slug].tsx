@@ -5,7 +5,8 @@ import { loadDivyaDesam } from "../../../content-lib/loader.ts";
 import type { TempleInformation as TempleInformationData } from "../../../../content-lib/schemas/index.ts";
 import { DraftBadge } from "../../../components/DraftBadge";
 import { Section } from "../../../components/Section";
-import { ContentImage } from "../../../components/ContentImage";
+import { ContentImage, toViewerImages } from "../../../components/ContentImage";
+import { galleryOrder } from "../../../components/gallery-order.ts";
 import { SthalaPuranamWithImages } from "../../../components/SthalaPuranamWithImages";
 import { ResourceLink } from "../../../components/ResourceLink";
 import { PasuramResource } from "../../../components/PasuramResource";
@@ -197,6 +198,8 @@ export default function DivyaDesamDetailScreen() {
   // original source and render there instead of in one cluster.
   const topImages = record.images.filter((img) => img.placement !== "after-sthala-puranam");
   const afterSthalaPuranamImages = record.images.filter((img) => img.placement === "after-sthala-puranam");
+  // Opening any picture lets the reader swipe through all of them.
+  const gallery = toViewerImages(galleryOrder(record.images, record.sthalaPuranam, language), language);
 
   return (
     <ScrollView style={[styles.container, { backgroundColor: theme.colors.background }]} contentContainerStyle={styles.content}>
@@ -207,7 +210,7 @@ export default function DivyaDesamDetailScreen() {
         <Text style={[styles.title, { color: theme.colors.foreground }]}>{record.displayName}</Text>
       </View>
 
-      <ContentImage images={topImages} feature />
+      <ContentImage images={topImages} gallery={gallery} feature />
 
       {presentTempleFields.length > 0 ? (
         <Section heading={t("templeInformationHeading")}>
@@ -246,7 +249,7 @@ export default function DivyaDesamDetailScreen() {
 
       {record.sthalaPuranam ? (
         afterSthalaPuranamImages.length > 0 ? (
-          <SthalaPuranamWithImages text={record.sthalaPuranam} images={afterSthalaPuranamImages} />
+          <SthalaPuranamWithImages text={record.sthalaPuranam} images={afterSthalaPuranamImages} gallery={gallery} />
         ) : (
           <Section heading={t("sthalaPuranamHeading")} text={record.sthalaPuranam} />
         )

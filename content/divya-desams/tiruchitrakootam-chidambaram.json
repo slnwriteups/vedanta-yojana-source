@@ -29,14 +29,28 @@
       "sourceAssetUuid": "4f13db7c-0dbe-4efa-a538-902c9da7bb09",
       "sourceOriginalName": "108-40.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Govindarāja Perumāl",
+      "captionTranslations": {
+        "ta": "கோவிந்தராஜ பெருமாள்",
+        "kn": "ಗೋವಿಂದರಾಜ ಪೆರುಮಾಳ್",
+        "hi": "गोविंदराज पेरुमाल",
+        "te": "గోవిందరాజ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruchitrakootam-chidambaram-2",
       "sourceAssetUuid": "ebf5a1ff-1bfb-4f61-889c-72b1167cad0c",
       "sourceOriginalName": "108-40T.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Puṇḍarīkavalli Thāyār",
+      "captionTranslations": {
+        "ta": "புண்டரீகவல்லி தாயார்",
+        "kn": "ಪುಂಡರೀಕವಲ್ಲಿ ತಾಯಾರ್",
+        "hi": "पुण्डरीकवल्ली थायार",
+        "te": "పుండరీకవల్లి తాయార్"
+      }
     }
   ],
   "resources": [

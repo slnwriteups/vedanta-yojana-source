@@ -29,7 +29,14 @@
       "sourceAssetUuid": "b1f27e3e-a3f1-4ff3-a7f9-de6ee21e406a",
       "sourceOriginalName": "108-24.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Krupa Samudhra Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ க்ருபா சமுத்திர பெருமாள்",
+        "kn": "ಶ್ರೀ ಕೃಪಾ ಸಮುದ್ರ ಪೆರುಮಾಳ್",
+        "hi": "श्री कृपा समुद्र पेरुमाल",
+        "te": "శ్రీ కృపాసముద్ర పెరుమాళ్"
+      }
     }
   ],
   "resources": [

@@ -29,14 +29,28 @@
       "sourceAssetUuid": "bd461fd2-8370-4078-8c8d-137f8ad35570",
       "sourceOriginalName": "108-1.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Raṅganāthar Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ரங்கநாதர் பெருமாள்",
+        "kn": "ಶ್ರೀ ರಂಗನಾಥರ್ ಪೆರುಮಾಳ್",
+        "hi": "श्री रंगनाथ पेरुमाल",
+        "te": "శ్రీ రంగనాథర్ పెరుమాళ్"
+      }
     },
     {
       "assetId": "sri-rangam-2",
       "sourceAssetUuid": "8abfcfe2-876c-4191-b45a-5c660cd1d554",
       "sourceOriginalName": "108-1T.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Raṅganāyaki Thāyār",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ரங்கநாயகி தாயார்",
+        "kn": "ಶ್ರೀ ರಂಗನಾಯಕಿ ತಾಯಾರ್",
+        "hi": "श्री रंगनायकी थायार",
+        "te": "శ్రీ రంగనాయకి తాయార్"
+      }
     }
   ],
   "resources": [

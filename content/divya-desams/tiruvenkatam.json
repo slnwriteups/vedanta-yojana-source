@@ -33,7 +33,14 @@
       "sourceAssetUuid": "4aafb645-2120-4c5d-9380-4ae2f018bf1a",
       "sourceOriginalName": "268814EE-FAF5-4E35-BDA7-3C4C94DEC876.JPEG",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Venkateshwara Perumāl, Padmavathy Thāyār",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ வேங்கடேசுவர பெருமாள், பத்மாவதி தாயார்",
+        "kn": "ಶ್ರೀ ವೆಂಕಟೇಶ್ವರ ಪೆರುಮಾಳ್, ಪದ್ಮಾವತಿ ತಾಯಾರ್",
+        "hi": "श्री वेंकटेश्वर पेरुमाल, पद्मावती थायार",
+        "te": "శ్రీ వేంకటేశ్వర పెరుమాళ్, పద్మావతి తాయార్"
+      }
     },
     {
       "assetId": "tiruvenkatam-2",
@@ -42,7 +49,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Swāmy Pushkariṇī"
+      "placementAnchor": "Swāmy Pushkariṇī",
+      "caption": "Swāmy Pushkariṇī",
+      "captionTranslations": {
+        "ta": "ஸ்வாமி புஷ்கரிணி",
+        "kn": "ಸ್ವಾಮಿ ಪುಷ್ಕರಿಣಿ",
+        "hi": "स्वामी पुष्करिणी",
+        "te": "స్వామి పుష్కరిణి"
+      }
     },
     {
       "assetId": "tiruvenkatam-3",
@@ -51,7 +65,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Varāha Swāmy"
+      "placementAnchor": "Varāha Swāmy",
+      "caption": "Varāha Swāmy",
+      "captionTranslations": {
+        "ta": "வராஹ சுவாமி",
+        "kn": "ವರಾಹ ಸ್ವಾಮಿ",
+        "hi": "वराह स्वामी",
+        "te": "వరాహ స్వామి"
+      }
     },
     {
       "assetId": "tiruvenkatam-4",
@@ -60,28 +81,56 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Ananada Nilaya Vimānam"
+      "placementAnchor": "Ananada Nilaya Vimānam",
+      "caption": "Ananda Nilaya Vimānam",
+      "captionTranslations": {
+        "ta": "ஆனந்த நிலய விமானம்",
+        "kn": "ಆನಂದ ನಿಲಯ ವಿಮಾನ",
+        "hi": "आनंद निलय विमान",
+        "te": "ఆనంద నిలయ విమానం"
+      }
     },
     {
       "assetId": "tiruvenkatam-book-5",
       "sourceAssetUuid": "32b420bc-fa62-4c42-ab95-55ca61efc4c3",
       "sourceOriginalName": "108-divyadesam-book-page338-img285.png (synthetic name -- the source PDF has no embedded per-image filename)",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Venkateshwara Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ வேங்கடேசுவர பெருமாள்",
+        "kn": "ಶ್ರೀ ವೆಂಕಟೇಶ್ವರ ಪೆರುಮಾಳ್",
+        "hi": "श्री वेंकटेश्वर पेरुमाल",
+        "te": "శ్రీ వేంకటేశ్వర పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruvenkatam-book-6",
       "sourceAssetUuid": "299d81b4-658b-48fb-8b3a-0e1e274c2b19",
       "sourceOriginalName": "108-divyadesam-book-page338-img286.png (synthetic name -- the source PDF has no embedded per-image filename)",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Padmavathy Thāyār",
+      "captionTranslations": {
+        "ta": "பத்மாவதி தாயார்",
+        "kn": "ಪದ್ಮಾವತಿ ತಾಯಾರ್",
+        "hi": "पद्मावती थायार",
+        "te": "పద్మావతి తాయార్"
+      }
     },
     {
       "assetId": "tiruvenkatam-book-7",
       "sourceAssetUuid": "111d9e43-633b-425f-a51f-50c2379e9091",
       "sourceOriginalName": "108-divyadesam-book-page338-img287.png (synthetic name -- the source PDF has no embedded per-image filename)",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Venkateshwara Perumāl (Uthsavar)",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ வேங்கடேசுவர பெருமாள் (உற்சவர்)",
+        "kn": "ಶ್ರೀ ವೆಂಕಟೇಶ್ವರ ಪೆರುಮಾಳ್ (ಉತ್ಸವರ್)",
+        "hi": "श्री वेंकटेश्वर पेरुमाल (उत्सवर)",
+        "te": "శ్రీ వేంకటేశ్వర పెరుమాళ్ (ఉత్సవర్)"
+      }
     }
   ],
   "resources": [

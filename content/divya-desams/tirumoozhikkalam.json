@@ -29,7 +29,14 @@
       "sourceAssetUuid": "7b53ef1c-bfe0-4123-ad1a-429cdeb78ba0",
       "sourceOriginalName": "108-68.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Srisukthinatha Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீசுக்தி நாத பெருமாள்",
+        "kn": "ಶ್ರೀಸುಕ್ತಿನಾಥ ಪೆರುಮಾಳ್",
+        "hi": "श्रीसुक्तिनाथ पेरुमाल",
+        "te": "శ్రీసూక్తినాథ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

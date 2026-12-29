@@ -29,7 +29,14 @@
       "sourceAssetUuid": "ddbe1f86-4a77-4dd7-ac3b-d3c9c1571e0c",
       "sourceOriginalName": "108-69.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Vallabhan",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ வல்லபன்",
+        "kn": "ಶ್ರೀ ವಲ್ಲಭನ್",
+        "hi": "श्री वल्लभन्",
+        "te": "శ్రీ వల్లభన్"
+      }
     }
   ],
   "resources": [

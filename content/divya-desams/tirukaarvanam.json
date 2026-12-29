@@ -28,7 +28,14 @@
       "sourceAssetUuid": "769af03b-cb8b-4833-9b54-0ec053140c42",
       "sourceOriginalName": "108-53.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Kalvar",
+      "captionTranslations": {
+        "ta": "கல்வார்",
+        "kn": "ಕಲ್ವಾರ್",
+        "hi": "कल्वार",
+        "te": "కల్వార్"
+      }
     }
   ],
   "resources": [

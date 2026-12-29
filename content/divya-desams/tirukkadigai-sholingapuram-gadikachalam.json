@@ -33,14 +33,28 @@
       "sourceAssetUuid": "be6d7871-7244-4084-9c69-d3ea957888b1",
       "sourceOriginalName": "108-64N.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Yoga Nṛisimha Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ யோக நரசிம்ம பெருமாள்",
+        "kn": "ಶ್ರೀ ಯೋಗ ನೃಸಿಂಹ ಪೆರುಮಾಳ್",
+        "hi": "श्री योग नृसिंह पेरुमाल",
+        "te": "శ్రీ యోగ నృసింహ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tirukkadigai-sholingapuram-gadikachalam-2",
       "sourceAssetUuid": "69698150-c5d4-4ce5-a78e-b48e3a2b54f4",
       "sourceOriginalName": "108-64H.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Yoga Añjanēyar",
+      "captionTranslations": {
+        "ta": "யோக ஆஞ்சநேயர்",
+        "kn": "ಯೋಗ ಆಂಜನೇಯರ್",
+        "hi": "योग आंजनेयर",
+        "te": "యోగ ఆంజనేయర్"
+      }
     }
   ],
   "resources": [

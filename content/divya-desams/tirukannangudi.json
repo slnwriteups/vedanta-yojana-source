@@ -29,7 +29,14 @@
       "sourceAssetUuid": "e95d9138-12c5-4789-b13d-9bcb5d5f5752",
       "sourceOriginalName": "108-18.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Lokanatha Perumāl / Dāmodara Nārāyaṇa Perumāl",
+      "captionTranslations": {
+        "ta": "லோகநாத பெருமாள் / தாமோதர நாராயண பெருமாள்",
+        "kn": "ಲೋಕನಾಥ ಪೆರುಮಾಳ್ / ದಾಮೋದರ ನಾರಾಯಣ ಪೆರುಮಾಳ್",
+        "hi": "लोकनाथ पेरुमाल / दामोदर नारायण पेरुमाल",
+        "te": "లోకనాథ పెరుమాళ్ / దామోదర నారాయణ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

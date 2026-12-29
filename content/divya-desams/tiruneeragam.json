@@ -27,7 +27,14 @@
       "sourceAssetUuid": "ef3d30b9-1ba3-4c87-8fa1-ae48b6bde702",
       "sourceOriginalName": "108-47.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Jagadeeshwara Perumāl",
+      "captionTranslations": {
+        "ta": "ஜகதீஸ்வர பெருமாள்",
+        "kn": "ಜಗದೀಶ್ವರ ಪೆರುಮಾಳ್",
+        "hi": "जगदीश्वर पेरुमाल",
+        "te": "జగదీశ్వర పెరుమాళ్"
+      }
     }
   ],
   "resources": [

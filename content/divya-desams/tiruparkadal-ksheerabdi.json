@@ -23,7 +23,14 @@
       "sourceAssetUuid": "ff8332c3-ec8a-4f3e-9369-edf3ea11971e",
       "sourceOriginalName": "108-107.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Ksheerabdi Nathan",
+      "captionTranslations": {
+        "ta": "க்ஷீராப்தி நாதன்",
+        "kn": "ಕ್ಷೀರಾಬ್ಧಿ ನಾಥನ್",
+        "hi": "क्षीराब्धि नाथन्",
+        "te": "క్షీరాబ్ది నాథన్"
+      }
     }
   ],
   "resources": [

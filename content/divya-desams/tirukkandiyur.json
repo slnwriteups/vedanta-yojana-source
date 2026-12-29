@@ -29,7 +29,14 @@
       "sourceAssetUuid": "ab6f0a42-b21f-4f2f-b2dd-4944e8625485",
       "sourceOriginalName": "108-7.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Hara Shapa Vimochana Perumāl",
+      "captionTranslations": {
+        "ta": "ஹர சாப விமோசன பெருமாள்",
+        "kn": "ಹರ ಶಾಪ ವಿಮೋಚನ ಪೆರುಮಾಳ್",
+        "hi": "हर शाप विमोचन पेरुमाल",
+        "te": "హర శాప విమోచన పెరుమాళ్"
+      }
     }
   ],
   "resources": [

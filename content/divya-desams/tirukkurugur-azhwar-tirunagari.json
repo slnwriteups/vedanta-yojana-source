@@ -28,7 +28,14 @@
       "sourceAssetUuid": "af4567e7-e0f7-474a-81f1-6dba3fda83e4",
       "sourceOriginalName": "108-87.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Adinathar",
+      "captionTranslations": {
+        "ta": "ஆதிநாதர்",
+        "kn": "ಆದಿನಾಥರ್",
+        "hi": "आदिनाथर",
+        "te": "ఆదినాథర్"
+      }
     },
     {
       "assetId": "tirukkurugur-azhwar-tirunagari-2",
@@ -36,7 +43,14 @@
       "sourceOriginalName": "Namazhwar.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Svāmi Nam Āzhwār",
+      "captionTranslations": {
+        "ta": "ஸ்வாமி நம்மாழ்வார்",
+        "kn": "ಸ್ವಾಮಿ ನಮ್ಮಾಳ್ವಾರ್",
+        "hi": "स्वामी नम्माळ्वार",
+        "te": "స్వామి నమ్ ఆళ్వార్"
+      }
     },
     {
       "assetId": "tirukkurugur-azhwar-tirunagari-3",
@@ -45,7 +59,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Divine Tamarind Tree"
+      "placementAnchor": "Divine Tamarind Tree",
+      "caption": "Divine Tamarind Tree",
+      "captionTranslations": {
+        "ta": "திவ்ய புளியமரம்",
+        "kn": "ದಿವ್ಯ ಹುಣಸೆ ಮರ",
+        "hi": "दिव्य इमली वृक्ष",
+        "te": "దివ్య చింతచెట్టు"
+      }
     }
   ],
   "resources": [

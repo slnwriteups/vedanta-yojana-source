@@ -29,7 +29,14 @@
       "sourceAssetUuid": "f6e80dba-f62f-4aa2-a846-64d69befce76",
       "sourceOriginalName": "108-92.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Kaalamegha Perumāl",
+      "captionTranslations": {
+        "ta": "காளமேக பெருமாள்",
+        "kn": "ಕಾಳಮೇಘ ಪೆರುಮಾಳ್",
+        "hi": "कालमेघ पेरुमाल",
+        "te": "కాళమేఘ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tirumogur-2",
@@ -37,7 +44,14 @@
       "sourceOriginalName": "108-92C.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "ChakrathAzhwar",
+      "captionTranslations": {
+        "ta": "சக்கரத்தாழ்வார்",
+        "kn": "ಚಕ್ರತ್ತಾಳ್ವಾರ್",
+        "hi": "चक्रत्ताळ्वार",
+        "te": "చక్రత్తాళ్వార్"
+      }
     },
     {
       "assetId": "tirumogur-book-5",
@@ -45,7 +59,14 @@
       "sourceOriginalName": "108-divyadesam-book-page284-img217.png (synthetic name -- the source PDF has no embedded per-image filename)",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Sudarshana Yanthram",
+      "captionTranslations": {
+        "ta": "சுதர்சன யந்திரம்",
+        "kn": "ಸುದರ್ಶನ ಯಂತ್ರ",
+        "hi": "सुदर्शन यंत्र",
+        "te": "సుదర్శన యంత్రం"
+      }
     }
   ],
   "resources": [

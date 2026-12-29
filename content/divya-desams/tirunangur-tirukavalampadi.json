@@ -29,7 +29,14 @@
       "sourceAssetUuid": "b55123f1-c404-456d-8e90-fe63a37b7096",
       "sourceOriginalName": "108-27.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Gopalakrishnan, along with Rukmiṇī and Satyabhāma",
+      "captionTranslations": {
+        "ta": "கோபாலகிருஷ்ணன், ருக்மிணி மற்றும் சத்யபாமாவுடன்",
+        "kn": "ಗೋಪಾಲಕೃಷ್ಣನ್, ರುಕ್ಮಿಣಿ ಮತ್ತು ಸತ್ಯಭಾಮಾ ಸಹಿತ",
+        "hi": "गोपालकृष्णन्, रुक्मिणी और सत्यभामा सहित",
+        "te": "గోపాలకృష్ణన్ (రుక్మిణీ, సత్యభామా సమేతుడు)"
+      }
     }
   ],
   "resources": [

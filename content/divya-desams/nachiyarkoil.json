@@ -29,7 +29,14 @@
       "sourceAssetUuid": "23495f42-11ec-473c-b4a3-c88a49eaec64",
       "sourceOriginalName": "108-14.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Tirunaraiyur Nambi",
+      "captionTranslations": {
+        "ta": "திருநறையூர் நம்பி",
+        "kn": "ತಿರುನರೈಯೂರ್ ನಂಬಿ",
+        "hi": "तिरुनरैयूर नंबी",
+        "te": "తిరునరైయూర్ నంబి"
+      }
     },
     {
       "assetId": "nachiyarkoil-2",
@@ -37,7 +44,14 @@
       "sourceOriginalName": "108-14G.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Kal Garuḍan (Stone Garuḍan)",
+      "captionTranslations": {
+        "ta": "கல் கருடன்",
+        "kn": "ಕಲ್ ಗರುಡ (ಶಿಲಾ ಗರುಡ)",
+        "hi": "कल गरुड़ (पाषाण गरुड़)",
+        "te": "కల్ గరుడన్ (రాతి గరుడన్)"
+      }
     }
   ],
   "resources": [

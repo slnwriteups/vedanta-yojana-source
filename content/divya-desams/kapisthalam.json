@@ -29,7 +29,14 @@
       "sourceAssetUuid": "dd97f69e-4f8f-4c08-9fd4-f35cbbbcc7b3",
       "sourceOriginalName": "108-9.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Gajendra Varadhan",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ கஜேந்திர வரதன்",
+        "kn": "ಶ್ರೀ ಗಜೇಂದ್ರ ವರದನ್",
+        "hi": "श्री गजेन्द्र वरदन्",
+        "te": "శ్రీ గజేంద్ర వరదన్"
+      }
     }
   ],
   "resources": [

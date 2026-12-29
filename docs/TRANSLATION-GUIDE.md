@@ -41,6 +41,7 @@ Every record keeps its English in the plain fields. Each language goes in `trans
 | Divya Desam | `content/divya-desams/<slug>.json` | `translations.<lang>.displayName`, `.templeInformation` (moolavar, thayaar, vimanam, theertham, travelNote), `.sthalaPuranam`, `.azhwarPasuram`, and `.shrines["<index>"]` (keyed by the shrine's position in `shrines[]`) |
 | Knowledge | `content/knowledge/<slug>.json` | `translations.<lang>.title`, `.body` |
 | Inline image | inside `images[]` | `placementAnchorTranslations.<lang>`: the closing words of the translated paragraph the photo follows, copied verbatim from the translated body |
+| Picture caption (Divya Desams) | inside `images[]` | `captionTranslations.<lang>`: the English `caption` translated, using the names in that temple's own translation |
 | What's New | `content/announcements.json` | `translations.<lang>.title`, `.body`, `.linkLabel` (owner approval first) |
 | App and site interface | `lib/ui-strings.ts` **and** `mobile/ui-strings.ts` | every key carries `en`, `ta`, `kn`, `hi`, `te`; add a key to **both** files |
 

@@ -28,14 +28,28 @@
       "sourceAssetUuid": "4ccfe4fe-e87f-49fc-880e-2b14e8226790",
       "sourceOriginalName": "108-3.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Purushottaman",
+      "captionTranslations": {
+        "ta": "புருஷோத்தமன்",
+        "kn": "ಪುರುಷೋತ್ತಮನ್",
+        "hi": "पुरुषोत्तमन्",
+        "te": "పురుషోత్తమన్"
+      }
     },
     {
       "assetId": "tirukarambanur-uttamarkovil-2",
       "sourceAssetUuid": "ca589d08-ea66-46e0-9551-c0bebf6f4ccd",
       "sourceOriginalName": "108-3T.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Pūrṇavalli Nāchiyār",
+      "captionTranslations": {
+        "ta": "பூர்ணவல்லி நாச்சியார்",
+        "kn": "ಪೂರ್ಣವಲ್ಲಿ ನಾಚ್ಚಿಯಾರ್",
+        "hi": "पूर्णवल्ली नाच्चियार",
+        "te": "పూర్ణవల్లి నాచ్చియార్"
+      }
     }
   ],
   "resources": [

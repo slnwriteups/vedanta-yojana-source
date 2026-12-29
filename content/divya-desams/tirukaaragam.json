@@ -28,7 +28,14 @@
       "sourceAssetUuid": "82739583-55d8-4631-b39d-576d1c2c3e79",
       "sourceOriginalName": "108-52.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Karunakara Perumāl",
+      "captionTranslations": {
+        "ta": "கருணாகர பெருமாள்",
+        "kn": "ಕರುಣಾಕರ ಪೆರುಮಾಳ್",
+        "hi": "करुणाकर पेरुमाल",
+        "te": "కరుణాకర పెరుమాళ్"
+      }
     }
   ],
   "resources": [

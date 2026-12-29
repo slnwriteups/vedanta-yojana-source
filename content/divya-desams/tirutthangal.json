@@ -29,7 +29,14 @@
       "sourceAssetUuid": "d88f843b-1090-493e-800b-0d7c4a623a1f",
       "sourceOriginalName": "108-89.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Ninra Nārāyaṇan Perumāl",
+      "captionTranslations": {
+        "ta": "நின்ற நாராயணன் பெருமாள்",
+        "kn": "ನಿನ್ರ ನಾರಾಯಣನ್ ಪೆರುಮಾಳ್",
+        "hi": "निन्र नारायणन् पेरुमाल",
+        "te": "నిన్ఱ నారాయణన్ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

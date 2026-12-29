@@ -29,7 +29,14 @@
       "sourceAssetUuid": "69a7d7f8-c6c7-4dac-8a13-3c9ac77d9af4",
       "sourceOriginalName": "108-35.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Devinayakan",
+      "captionTranslations": {
+        "ta": "தேவிநாயகன்",
+        "kn": "ದೇವಿನಾಯಕನ್",
+        "hi": "देविनायकन्",
+        "te": "దేవినాయకన్"
+      }
     }
   ],
   "resources": [

@@ -29,7 +29,14 @@
       "sourceAssetUuid": "5660f4c8-e6ef-4b61-b9a1-b9acc40857af",
       "sourceOriginalName": "108-101.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Mukti Nārāyaṇa Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ முக்தி நாராயண பெருமாள்",
+        "kn": "ಶ್ರೀ ಮುಕ್ತಿ ನಾರಾಯಣ ಪೆರುಮಾಳ್",
+        "hi": "श्री मुक्ति नारायण पेरुमाल",
+        "te": "శ్రీ ముక్తినారాయణ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruchalagramam-mukthinath-2",
@@ -37,7 +44,14 @@
       "sourceOriginalName": "108-101T.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Mukthinath Temple",
+      "captionTranslations": {
+        "ta": "முக்திநாத் கோயில்",
+        "kn": "ಮುಕ್ತಿನಾಥ್ ದೇವಾಲಯ",
+        "hi": "मुक्तिनाथ मंदिर",
+        "te": "ముక్తినాథ్ ఆలయం"
+      }
     },
     {
       "assetId": "tiruchalagramam-mukthinath-3",
@@ -45,7 +59,14 @@
       "sourceOriginalName": "108-101D.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Sahasradhara",
+      "captionTranslations": {
+        "ta": "சஹஸ்ரதாரா",
+        "kn": "ಸಹಸ್ರಧಾರ",
+        "hi": "सहस्रधारा",
+        "te": "సహస్రధార"
+      }
     }
   ],
   "resources": [

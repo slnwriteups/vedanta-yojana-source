@@ -29,14 +29,28 @@
       "sourceAssetUuid": "0fae09af-561f-4547-862f-522b144eede2",
       "sourceOriginalName": "108-43.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Varadaraja Perumāl",
+      "captionTranslations": {
+        "ta": "வரதராஜ பெருமாள்",
+        "kn": "ವರದರಾಜ ಪೆರುಮಾಳ್",
+        "hi": "वरदराज पेरुमाल",
+        "te": "వరదరాజ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tirukachchi-hasthigiri-2",
       "sourceAssetUuid": "37563a40-84a4-4674-b7ab-09f007a999dd",
       "sourceOriginalName": "108-43T.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Perundevi Thāyār",
+      "captionTranslations": {
+        "ta": "பெருந்தேவி தாயார்",
+        "kn": "ಪೆರುಂದೇವಿ ತಾಯಾರ್",
+        "hi": "पेरुंदेवी थायार",
+        "te": "పెరుందేవి తాయార్"
+      }
     }
   ],
   "resources": [

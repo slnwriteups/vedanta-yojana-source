@@ -28,7 +28,14 @@
       "sourceAssetUuid": "12eb258e-07e7-400d-90b6-8de5f7ba4e9b",
       "sourceOriginalName": "108-51.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Yatotkaari Perumāl / Sonnavannam Seida Perumāl",
+      "captionTranslations": {
+        "ta": "யதோற்காரி பெருமாள் / சொன்னவண்ணம் செய்த பெருமாள்",
+        "kn": "ಯತೋತ್ಕಾರಿ ಪೆರುಮಾಳ್ / ಸೊನ್ನವಣ್ಣಂ ಸೆಯ್ದ ಪೆರುಮಾಳ್",
+        "hi": "यतोत्कारि पेरुमाल / सोन्नवण्णम् सेय्द पेरुमाल",
+        "te": "యథోక్తకారి పెరుమాళ్ / సొన్నవణ్ణం శెయ్ద పెరుమాళ్"
+      }
     }
   ],
   "resources": [

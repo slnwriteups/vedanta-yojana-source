@@ -29,7 +29,14 @@
       "sourceAssetUuid": "5bcb4b91-3a2d-4e6f-84ca-bba08a088325",
       "sourceOriginalName": "108-77.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Tiruvazhmarban",
+      "captionTranslations": {
+        "ta": "திருவழ்மார்பன்",
+        "kn": "ತಿರುವೞ್ಮಾರ್ಬನ್",
+        "hi": "तिरुवऴ्मार्बन्",
+        "te": "తిరువళ్‌మార్బన్"
+      }
     }
   ],
   "resources": [

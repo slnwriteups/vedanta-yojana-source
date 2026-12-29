@@ -23,7 +23,14 @@
       "sourceAssetUuid": "9375f66d-369c-4ce1-96e5-df7800cb4a44",
       "sourceOriginalName": "108-108.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Paramapadanathan",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ பரமபதநாதன்",
+        "kn": "ಶ್ರೀ ಪರಮಪದನಾಥನ್",
+        "hi": "श्री परमपदनाथन्",
+        "te": "శ్రీ పరమపదనాథన్"
+      }
     },
     {
       "assetId": "tiruparamapadam-sri-vaikuntham-2",
@@ -32,7 +39,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Maṅgalam:"
+      "placementAnchor": "Maṅgalam:",
+      "caption": "Pallāṇḍu Pāsuram",
+      "captionTranslations": {
+        "ta": "பல்லாண்டு பாசுரம்",
+        "kn": "ಪಲ್ಲಾಂಡು ಪಾಸುರ",
+        "hi": "पल्लाण्डु पासुरम्",
+        "te": "పల్లాండు పాశురం"
+      }
     },
     {
       "assetId": "tiruparamapadam-sri-vaikuntham-3",
@@ -41,7 +55,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Maṅgalam:"
+      "placementAnchor": "Maṅgalam:",
+      "caption": "Kāyena Vāchā shlokam",
+      "captionTranslations": {
+        "ta": "காயேன வாசா ஸ்லோகம்",
+        "kn": "ಕಾಯೇನ ವಾಚಾ ಶ್ಲೋಕ",
+        "hi": "कायेन वाचा श्लोक",
+        "te": "కాయేన వాచా శ్లోకం"
+      }
     }
   ],
   "resources": [

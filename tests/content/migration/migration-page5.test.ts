@@ -364,6 +364,7 @@ test("S: re-running the adapter + transformer against the same source produces a
     sthalaPuranam: _sthalaPuranam,
     azhwarPasuram: _azhwarPasuram,
     resources: outputResources,
+    images: outputImages,
     ...outputWithoutDisclosedEdits
   } = output;
   const {
@@ -372,8 +373,13 @@ test("S: re-running the adapter + transformer against the same source produces a
     sthalaPuranam: _recomputedSthalaPuranam,
     azhwarPasuram: _recomputedAzhwarPasuram,
     resources: recomputedResources,
+    images: recomputedImages,
     ...recomputedWithoutDisclosedEdits
   } = recomputed;
+  // Picture captions are a later, hand-added editorial layer too.
+  const stripCaptions = (images: any[]) =>
+    images.map(({ caption: _caption, captionTranslations: _captionTranslations, ...rest }) => rest);
+  assert.deepEqual(recomputedImages, stripCaptions(outputImages));
   assert.deepEqual(stripSourceLabel(recomputedResources), stripSourceLabel(outputResources));
   assert.deepEqual(recomputedWithoutDisclosedEdits, { ...outputWithoutDisclosedEdits, status: "draft" });
 });
