@@ -4,6 +4,7 @@ import { Image, Pressable, Text, View } from "react-native";
 import type { ColorValue, ImageSourcePropType } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useTheme } from "../../theme";
+import { useMapFullScreen } from "../../services/mapFullScreen.ts";
 import { useT } from "../../ui-strings.ts";
 import { TourTarget } from "../../tour/Tour";
 
@@ -147,6 +148,7 @@ export default function TabsLayout() {
   const theme = useTheme();
   const t = useT();
   const insets = useSafeAreaInsets();
+  const mapFullScreen = useMapFullScreen();
 
   return (
     <Tabs
@@ -163,6 +165,8 @@ export default function TabsLayout() {
           height: BAR_CONTENT_HEIGHT + BAR_VERTICAL_PADDING * 2 + insets.bottom,
           paddingTop: BAR_VERTICAL_PADDING,
           paddingBottom: BAR_VERTICAL_PADDING + insets.bottom,
+          // The temple map in full screen uses the whole screen.
+          ...(mapFullScreen ? { display: "none" as const } : null),
         },
         headerStyle: { backgroundColor: theme.colors.background },
         headerTintColor: theme.colors.foreground,

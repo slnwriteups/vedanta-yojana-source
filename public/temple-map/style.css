@@ -38,7 +38,7 @@ figure{margin:12px 0 0}figure img{display:block;width:100%;max-height:420px;obje
 dl{margin:14px 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}dt{color:var(--mute)}dd{margin:0;font-weight:600}
 #detail h2{font-size:28px;margin-top:12px}.act{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.act .go{background:var(--acc);color:var(--bg)}
 .note{font-size:14px;color:var(--mute)}
-.zoom{position:absolute;right:12px;top:12px;display:grid;gap:6px}.zoom button,.sky button{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px #0005;justify-content:center}.zoom button{width:44px;padding:0;font-size:22px}.zoom button:last-child{font-size:13px}
+.zoom{position:absolute;right:12px;top:12px;display:grid;gap:6px}.zoom button,.sky button{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px #0005;justify-content:center}.zoom button{width:44px;padding:0;font-size:22px}#zall{font-size:13px!important}
 .sky{position:absolute;left:12px;bottom:12px;color:#fff;font-size:14px;display:grid;gap:6px;justify-items:start}
 .sky svg{width:14px}
 text{font-family:Mukta,"Noto Sans","Noto Sans Tamil","Noto Sans Kannada","Noto Sans Devanagari","Noto Sans Telugu",sans-serif;pointer-events:none}
@@ -47,3 +47,18 @@ text{font-family:Mukta,"Noto Sans","Noto Sans Tamil","Noto Sans Kannada","Noto S
 
 header{display:flex;flex-wrap:wrap;align-items:center;column-gap:10px}header .home{order:-2}header #lang{order:-1}header h1{margin-right:auto}@media(max-width:760px){header h1{margin-right:0}header h1::before{content:none}header .home{flex:1 1 50%}}
 .home{display:block;flex:1 1 60%;color:var(--acc);font-weight:600;font-size:15px;text-decoration:none;padding:2px 0 6px}
+
+/* The safe area comes from the phone's browser, or from the app (--app-*), whose own bars are hidden in full screen. */
+:root{--st:max(env(safe-area-inset-top,0px),var(--app-top,0px));--sr:max(env(safe-area-inset-right,0px),var(--app-right,0px));--sb:max(env(safe-area-inset-bottom,0px),var(--app-bottom,0px));--sl:max(env(safe-area-inset-left,0px),var(--app-left,0px))}
+#sheet{display:contents}#bar button::after{content:"";flex:none;width:9px;height:9px;margin-inline-start:auto;border:solid;border-width:2.5px 2.5px 0 0;transform:translateY(3px) rotate(-45deg)}#bar button[aria-expanded=true]::after{transform:translateY(-2px) rotate(135deg)}
+.zoom #fs svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.zoom{align-items:start}
+.zoom #fs{order:1}.full .zoom #fs{order:0;width:auto;max-width:min(230px,50vw);padding:6px 14px 6px 10px;font-size:15px;line-height:1.2;text-align:start}
+@media(max-width:760px) and (max-height:520px){#app:not(.full) .zoom{grid-template-columns:auto auto}}
+#app.full{position:fixed;inset:0;height:auto;display:block;padding-top:var(--st);background:var(--bg)}.full header{display:none}.full #map{position:relative;width:100%;height:100%}
+.full .zoom{top:12px;right:calc(12px + var(--sr))}.full .sky{top:12px;bottom:auto;left:calc(12px + var(--sl))}
+.full #sheet{position:absolute;z-index:1;display:flex;flex-direction:column;left:calc(8px + var(--sl));right:calc(8px + var(--sr));bottom:calc(8px + max(var(--sb),var(--kb,0px)));max-height:min(60%,100% - var(--st) - var(--kb,0px) - 16px);background:var(--bg);border-radius:14px;box-shadow:0 2px 12px #0006;overflow:hidden}
+#bar{flex:none;display:flex;gap:8px;padding:8px}#bar button{flex:1 1 0;justify-content:flex-start;text-align:start;line-height:1.2;padding:6px 14px;overflow-wrap:anywhere}#bar button[aria-expanded=true]{background:var(--ink);color:var(--bg)}
+.full #panel{flex:0 1 auto;overflow-y:auto;overscroll-behavior:contain;padding:8px 14px 16px}.full #lang{width:100%;margin:3px 0 0;border-radius:8px;background:var(--btn);padding:0 12px}
+@media(min-width:761px),(orientation:landscape) and (min-width:560px){.full #sheet{right:auto;width:min(390px,48vw);max-height:calc(100% - var(--st) - 16px - max(var(--sb),var(--kb,0px)))}.full.open .sky{left:calc(24px + min(390px,48vw) + var(--sl))}}
+@media(max-width:359px){.full .zoom #fs{max-width:calc(100vw - 24px)}.full .sky{top:72px}}
+#tsel span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

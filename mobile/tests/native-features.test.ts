@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { BACKGROUND_AUDIO_BUILD, buildHasBackgroundAudio } from "../services/nativeFeaturePolicy.ts";
-import { classifyMapLink, templeMapUrl } from "../services/templeMap.ts";
+import { MAP_BACK_SCRIPT, classifyMapLink, mapInsetsScript, readMapMessage, templeMapUrl } from "../services/templeMap.ts";
 
 /**
  * This JavaScript reaches older builds by OTA. A build without
@@ -72,4 +72,31 @@ test("every temple the map links to is a screen in the app", () => {
     assert.equal(classifyMapLink(`https://vedantayojana.org/divya-desams/${row[11]}/`).kind, "temple");
     assert.ok(manifest.includes(`"slug":"${row[11]}"`), row[11]);
   }
+});
+
+test("the app believes only the map page about full screen", () => {
+  const page = "https://vedantayojana.org/temple-map/?lang=ta";
+  assert.deepEqual(readMapMessage(page, '{"type":"temple-map","full":true}'), { full: true });
+  assert.deepEqual(readMapMessage(page, '{"type":"temple-map","full":false}'), { full: false });
+  for (const bad of ["", "null", "[]", '{"full":true}', '{"type":"temple-map","full":"yes"}']) assert.equal(readMapMessage(page, bad), null);
+  assert.equal(readMapMessage("https://example.com/temple-map/", '{"type":"temple-map","full":true}'), null);
+});
+
+test("the names the app and the map page share stay the same on both sides", () => {
+  const script = fs.readFileSync(path.join(MOBILE, "../public/temple-map/app.js"), "utf8");
+  const styles = fs.readFileSync(path.join(MOBILE, "../public/temple-map/style.css"), "utf8");
+  assert.match(script, /postMessage\(JSON\.stringify\(\{type:'temple-map',full\}\)\)/);
+  assert.match(script, /window\.DD_MAP=\{back\}/);
+  assert.match(MAP_BACK_SCRIPT, /window\.DD_MAP\.back\(\)/);
+  const edges = mapInsetsScript({ top: 59, right: 0, bottom: 33.6, left: -1 });
+  assert.match(edges, /'--app-top','59px'/);
+  assert.match(edges, /'--app-bottom','34px'/);
+  assert.match(edges, /'--app-left','0px'/);
+  for (const side of ["top", "right", "bottom", "left"]) assert.ok(styles.includes(`var(--app-${side},0px)`), side);
+});
+
+test("full screen hides the app's own bars and handles Android's Back button", () => {
+  assert.match(read("app/(tabs)/_layout.tsx"), /mapFullScreen \? \{ display: "none" as const \} : null/);
+  assert.match(read("app/(tabs)/divya-desams/map.tsx"), /headerShown: !full/);
+  assert.match(read("components/TempleMapView.tsx"), /addEventListener\("hardwareBackPress"/);
 });

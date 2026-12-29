@@ -246,6 +246,14 @@ the workflow is ever narrowed to one:
   off" button. `mobile/tests/native-features.test.ts` keeps both guards in
   place. The map's address, `/temple-map/`, must stay outside the
   `/divya-desams` prefix that Android App Links send into the app.
+- **Temple map, full screen:** one map serves the website and the app
+  (`public/temple-map/`, plain HTML, CSS and JavaScript). Full screen is a
+  layout of that page, not the browser's Fullscreen API, which iPhones lack.
+  The page posts `{type:"temple-map", full}` to the app, which hides its
+  header and tab bar (`mobile/services/mapFullScreen.ts`), passes the safe
+  areas back as `--app-*` and sends Android's Back to `DD_MAP.back()`. This
+  is JavaScript only, so it reaches builds with the in-app map by OTA.
+  Browser tests: `npx playwright test tests/e2e/temple-map.spec.ts`.
 - **APK update prompt and versionCode:** an update replaces the
   JavaScript bundle and, with it, `Constants.expoConfig`: after an update
   launches, expo-constants returns the update manifest's

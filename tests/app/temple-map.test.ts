@@ -45,6 +45,16 @@ test("the map is fully translated into every reader language", () => {
   }
 });
 
+test("the full-screen controls are worded in every reader language", () => {
+  const source = fs.readFileSync(path.join(ROOT, "public/temple-map/langs.js"), "utf8");
+  const langs = JSON.parse(source.slice(source.indexOf("{"), source.lastIndexOf("}") + 1));
+  const page = fs.readFileSync(path.join(ROOT, "public/temple-map/index.html"), "utf8").replaceAll("&amp;", "&");
+  for (const key of ["Search & filters", "Full screen", "Exit full screen"]) {
+    assert.ok(page.includes(key), key);
+    for (const code of ["ta", "kn", "hi", "te"]) assert.ok(langs[code].s[key], `${code}: ${key}`);
+  }
+});
+
 test("all five Dwarakas have their own position on the map", () => {
   const dwaraka = rows.find((fields) => fields[0] === "dwaraka")!;
   const others = dwaraka[15].split(";").map((shrine) => shrine.split(">"));
