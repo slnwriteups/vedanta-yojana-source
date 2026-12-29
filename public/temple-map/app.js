@@ -5,7 +5,7 @@ const LT=lang!='en'?LG[lang]:null,tr=(s,v)=>{let o=LT&&Object.hasOwn(LT.s,s)?LT.
 const pt=s=>LT&&!Object.hasOwn(LT.s,s)&&s.includes(' and ')?s.split(' and ').map(x=>tr(x)).join(' - '):tr(s),at=a=>{const m=LT&&a.match(/^(.*) (belt|side|route)$/);return m?tr('{x} '+m[2],{x:pt(m[1])}):pt(a)};
 if(LT){document.documentElement.lang=lang;document.title=tr('108 Divya Desams')+' | Vedanta Yojana';const w=document.createTreeWalker(document.getElementById('app'),4);while(w.nextNode()){const n=w.currentNode,s=n.data.trim().replace(/^★ /,'');if(s)n.data=n.data.replace(s,()=>tr(s))}
 for(const e of document.querySelectorAll('#app [aria-label],#app [placeholder]'))for(const k of['aria-label','placeholder'])if(e.hasAttribute(k))e.setAttribute(k,tr(e.getAttribute(k)))}
-if(LG){const s=document.getElementById('lang');for(const [k,v] of Object.entries(LK)){const o=new Option(v,k);o.lang=k;s.add(o)}s.value=lang;s.hidden=false;s.onchange=()=>{const v=Object.keys(LK).find(k=>k==s.value)||'en';try{localStorage.setItem('dd-lang',v+'|'+(localStorage.getItem('vy.preferences.language')||'null'))}catch{}location.search?location.search='':location.reload()}}
+if(LG){const s=document.getElementById('lang');for(const [k,v] of Object.entries(LK)){const o=new Option(v,k);o.lang=k;s.add(o)}s.value=lang;s.hidden=false;s.onchange=()=>{const v=Object.keys(LK).find(k=>k==s.value)||'en';try{localStorage.setItem('dd-lang',v+'|'+(localStorage.getItem('vy.preferences.language')||'null'))}catch{}keep();location.search?location.search='':location.reload()}}
 const GEO=window.DD_GEO;
 const RAW=window.DD_TEMPLES;
 const R={C:['Chola Nadu','2 and 3'],T:['Tondai Nadu','4'],N:['Nadu Nadu','1'],P:['Pandya Nadu','5'],M:['Malai Nadu','6'],V:['Vada Nadu','7'],B:['Beyond this world','7']};
@@ -42,13 +42,27 @@ function tree(){const a=[...new Set(E.filter(match).map(canon))],key=a.map(d=>d.
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'').replace(/^sri|^shri/,'').replace(/thiru|tiru/g,'').replace(/zh/g,'l').replace(/([a-z])\1/g,'$1').replace(/h/g,'');
 const match=d=>(!reg||d.r==reg)&&(!trip||d.trip==trip)&&(!area||d.area==area)&&(!st||d.st==st)&&(!q||(!norm(q)?q.normalize('NFC').split(/\s+/).every(w=>(d.n+' '+d.lord+' '+d.th+' '+at(d.area)+' '+d.pl+' '+d.more.map(s=>s.n).join(' ')).normalize('NFC').includes(w)):norm((d.en||d.n)+' '+d.page.split('/')[2]+' '+d.pl+' '+d.lord+' '+d.alt+' '+d.th+' '+d.area+' '+d.dist+' '+d.st+(d.area.startsWith('Mayavaram')?' Mayiladuthurai':'')+(d.id=='dwaraka'?' Bet Beyt Dakor Nathdwara Shrinathji Ranchodrai':'')).includes(norm(q))));
 const AREA=Object.fromEntries(['C','T','N','P','M'].map(k=>{const a=E.filter(d=>d.r==k).map(d=>[d.x,d.y]),h=d3.polygonHull(a)||a;return[k,{h,x:d3.mean(a,p=>p[0]),y:d3.mean(a,p=>p[1])}]}));
-const svg=d3.select('#svg'),zoom=d3.zoom().scaleExtent([1,4000]).on('zoom',e=>{t=e.transform;draw()});
+const MIN=.8,svg=d3.select('#svg'),zoom=d3.zoom().scaleExtent([MIN,4000]).on('start',()=>{k0=t.k}).on('zoom',e=>{t=e.transform;draw()}).on('end',e=>{if(e.sourceEvent)settle(k0)});let k0=1;
 svg.call(zoom).on('dblclick.zoom',null);
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-function fit(a,anim=true,max=1500,top=0){if(!a.length||!W)return;const xs=a.map(d=>d.x),ys=a.map(d=>d.y),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
- const pad=Math.min(60,W*.12),k=Math.max(1,Math.min(max,(W-2*pad)/(x1-x0||1e-6),(H-2*pad-top)/(y1-y0||1e-6)));
- const z=d3.zoomIdentity.translate(W/2-k*(x0+x1)/2,(H+top)/2-k*(y0+y1)/2).scale(k);(anim&&!calm?svg.transition().duration(650):svg).call(zoom.transform,z)}
+// Full screen lays the page out over the map: the sheet holds the filters ('browse') or the chosen temple ('detail').
+let full=false,view='',home=null,goal=null;
+function cover(){if(!full||!view)return[0,0];const m=$('map').getBoundingClientRect(),s=$('sheet').getBoundingClientRect();return s.width<m.width*.7?[s.right-m.left,0]:[0,m.bottom-s.top]}
+function frame(a,max=1500,top=0,[L,B]=cover()){if(full)top=Math.max(top,56);const xs=a.map(d=>d.x),ys=a.map(d=>d.y),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ const w=W-L,h=H-B,pad=Math.min(60,w*.12),py=Math.min(pad,h*.15),k=Math.max(MIN,Math.min(max,(w-2*pad)/(x1-x0||1e-6),(h-2*py-top)/(y1-y0||1e-6)));
+ return d3.zoomIdentity.translate(L+w/2-k*(x0+x1)/2,(h+top)/2-k*(y0+y1)/2).scale(k)}
+function move(z,anim=true){if(anim&&!calm){goal=z;svg.transition().duration(650).call(zoom.transform,z).on('end.goal interrupt.goal',()=>{if(goal==z)goal=null})}else{svg.interrupt();goal=null;svg.call(zoom.transform,z)}}
+function fit(a,anim=true,max,top){if(!a.length||!W)return;const z=frame(a,max,top);home=a==E?z:null;move(z,anim)}
+// The two abodes beyond this world float over the map, so they show only while it shows every temple.
+const plain=()=>!(reg||st||area||trip||q);
+const overview=()=>plain()&&W>0&&t.k<=frame(E,1500,0,[0,0]).k*1.02&&E.every(d=>{const x=t.applyX(d.x),y=t.applyY(d.y);return x>=0&&y>=0&&x<=W&&y<=H});
+const atHome=z=>home&&plain()&&Math.abs(z.k/home.k-1)<.01&&Math.hypot(z.x-home.x,z.y-home.y)<2;
+// Zooming all the way out by hand lands on the overview, wherever the map had been dragged.
+function settle(k){if(plain()&&(t.k<k||t.k<=MIN)&&t.k<=frame(E).k*1.02&&!overview())fit(E)}
+// A new size keeps the same place in the middle; the overview stays the overview.
+function resize(w,h){const z=goal||t,stay=atHome(z),dx=(w-W)/2,dy=(h-H)/2;W=w;H=h;stay?fit(E,false):move(new d3.ZoomTransform(z.k,z.x+dx,z.y+dy),false)}
 function draw(){
+ $('sky').hidden=!overview();
  $('base').setAttribute('transform',`translate(${t.x},${t.y}) scale(${t.k})`);$('pd').style.display=t.k>4?'':'none';
  $('areas').innerHTML=Object.entries(AREA).filter(([k])=>!reg||reg==k).map(([k,a])=>{const w=Math.min(60,Math.max(10,t.k*1.6));return`<path d="M${a.h.map(p=>t.applyX(p[0]).toFixed(1)+' '+t.applyY(p[1]).toFixed(1)).join('L')}Z" style="fill:var(--${k});stroke:var(--${k});stroke-width:${w};stroke-linejoin:round;stroke-linecap:round;opacity:.17"/>`}).join('');
  const used=[],hit=b=>used.some(u=>b[0]<u[2]&&b[2]>u[0]&&b[1]<u[3]&&b[3]>u[1]);
@@ -101,13 +115,30 @@ async function picture(d){
   if(m){const u=new URL(m,location.href).pathname;if(u.startsWith('/images/'))d.pic=u}}catch{d.asked=false}
  if(d.pic&&sel==d){photo(d);draw()}}
 function photo(d){const f=$('photo');if(!f||!d.pic)return;const im=new Image;im.alt=d.lord+', '+d.n;im.onerror=()=>{f.hidden=true;d.pic='';d.nopic=true;draw()};im.src=d.pic;f.replaceChildren(im);f.hidden=false}
-function show(d,go=true){sel=d;$('browse').hidden=true;const e=$('detail');e.hidden=false;
+function show(d,go=true){sel=d;view='detail';const e=$('detail');
  const same=d.x==null?[]:E.filter(o=>o!=d&&o.x==d.x&&o.y==d.y);
  e.innerHTML=`<button id="back">${tr('← All temples')}</button><h2>${esc(d.n)}</h2><p style="margin:2px 0;color:var(--mute)">${tr('Divya Desam {n}',{n:d.no})}${d.pl?', '+esc(d.pl):''}</p><figure id="photo" hidden></figure><div class="act"><a class="b go" id="page" href="${d.page}">${tr("Read this kshetram's page")}</a>${d.x!=null?`<a class="b" target="_blank" rel="noopener" href="${esc(d.gm)}">${tr('Open in Google Maps')}</a>`:''}<button id="mark" aria-pressed="${seen.has(d.id)}">${seen.has(d.id)?tr('Visited ✓'):tr('Mark as visited')}</button></div><dl><dt>${tr('Perumal')}</dt><dd>${esc(d.lord)}</dd><dt>${tr('Thayar')}</dt><dd>${esc(d.th)}</dd>${d.area?`<dt>${tr('Area')}</dt><dd>${esc(at(d.area))}</dd><dt>${tr('District')}</dt><dd>${esc(pt(d.dist))}</dd><dt>${tr('State')}</dt><dd>${esc(tr(d.st))}</dd>`:''}<dt>${tr('Region')}</dt><dd><i class="d" style="background:var(--${d.r})"></i> ${tr(R[d.r][0])}</dd><dt>${tr('Talk')}</dt><dd>${tr('Session {n}',{n:d.r=='C'?(d.day<4||['uppili','nachiyar','cherai','nathan'].includes(d.id)?2:3):R[d.r][1]})}</dd>${d.trip?`<dt>${tr('Yatra')}</dt><dd>${tr('{x}, day {n}',{x:tr(TR[d.trip][0]).split(',')[0],n:d.day})}</dd>`:''}${d.ap?'<dt>Position</dt><dd>Approximate, within about 1 km</dd>':''}</dl>${d.x==null?`<p>${tr('No road leads here. Elders say: visit what you can of the 106, and He Himself will take you to the last.')}</p>`:''}${d.x!=null?`<h3 class="g">${tr('Contact information')}</h3>`+(d.tel.length?`<p class="note dis"><b>${tr('Please note:')}</b> ${tr('These numbers come from public sources and we have not called them. Please check and confirm before travelling.')}</p>`+d.tel.map(([n,p])=>`<div class="ph"><b>${esc(tr(n))}</b>${p.map(q=>`<a href="tel:${q.replace(/\D/g,'').replace(/^0?(\d{10})$/,'+91$1')}">${esc(q)}</a>`).join('')}</div>`).join(''):`<p class="note">${tr('No number found yet for this kshetram.')}</p>`):''}${same.length?`<h3 class="g">${tr('In the same temple')}</h3>`+same.map(o=>`<button class="r" data-id="${o.id}"><b>${esc(o.n)}</b></button>`).join(''):''}${d.more.length?`<h3 class="g">${tr(d.id=='dwaraka'?'The five Dwarakas':'Other shrines of this kshetram')}</h3>`+(d.id=='dwaraka'?[{n:d.n,self:1},...d.more]:d.more).map(s=>`<div class="rr"><button class="r" data-shrine="${s.self?-1:d.more.indexOf(s)}"><b>${esc(s.n)}${s.k&&DW[s.k]?`<span>${tr('{x} from Dwaraka',{x:rt2(DW[s.k])})}</span>`:''}</b></button><a target="_blank" rel="noopener" href="${s.self?esc(d.gm):'https://maps.app.goo.gl/'+esc(s.k)}">Google Maps</a></div>`).join(''):''}${d.x!=null?`<h3 class="g">${tr('Nearest by road')}</h3>`+(roads(d).filter(n=>n.k<=150).length?`<p class="note" style="margin:0 0 6px">${tr('Times are minimums on a clear road, so allow extra. Tap a distance for live directions.')}</p>`+roads(d).filter(n=>n.k<=150).slice(0,8).map(n=>`<div class="rr"><button class="r" data-id="${n.o.id}"><b><i class="d" style="background:var(--${n.o.r})"></i> ${esc(n.o.n)}<span>${esc(at(n.o.area))}</span></b></button><a target="_blank" rel="noopener" href="${dir(d,n.o)}"><span>${d.ap||n.o.ap?tr('about '):''}${kmt(n.k)}<br>${hm(n.m)}+</span></a></div>`).join(''):`<p>${tr('No other Divya Desam is within easy driving distance.')}</p>`):''}`;
- if(d.x==null)$('mark').remove();photo(d);picture(d);$('panel').scrollTop=0;setHash(d.id);
- if(go&&d.x!=null){const a=[...near(d,4).filter(n=>n.k<=40).map(n=>n.o),...d.more];a.length?fit([d,...a],true,700,Math.min(110,H*.28)):fit([d],true,25)}else draw()}
+ if(d.x==null)$('mark').remove();photo(d);picture(d);sync();$('panel').scrollTop=0;setHash(d.id);
+ if(go&&d.x!=null){const a=[...near(d,4).filter(n=>n.k<=40).map(n=>n.o),...d.more];a.length?fit([d,...a],true,700,Math.min(110,H*.28)):fit([d],true,25)}else{draw();reveal(d)}}
 function setHash(h){try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}catch{}}
-function close(){sel=null;setHash('');$('detail').hidden=true;$('browse').hidden=false;list();draw()}
+function close(){sel=null;view='browse';setHash('');sync();list();draw()}
+// What is on screen for this mode, sheet and temple.
+function sync(){const on=full?view:sel?'detail':'browse';
+ $('app').classList.toggle('full',full);$('app').classList.toggle('open',full&&!!view);
+ $('panel').hidden=!on;$('browse').hidden=on!='browse';$('detail').hidden=on!='detail';$('bar').hidden=!full;
+ $('tsel').hidden=!sel;$('tsel').firstChild.textContent=sel?sel.n:'';$('tsel').setAttribute('aria-expanded',on=='detail');$('tbro').setAttribute('aria-expanded',on=='browse');
+ $('fst').hidden=!full;$('fs').setAttribute('aria-label',tr(full?'Exit full screen':'Full screen'));$('fsi').setAttribute('d',full?'M6 6l12 12M18 6L6 18':'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5')}
+// A temple tapped on the map must not end up under its own details.
+function reveal(d){if(!full||!view||d.x==null)return;const [L,B]=cover(),x=t.applyX(d.x),y=t.applyY(d.y),top=Math.min(150,(H-B)*.6),dx=x<L+40?L+40-x:x>W-40?W-40-x:0,dy=y<top?top-y:y>H-B-30?H-B-30-y:0;if(dx||dy)move(new d3.ZoomTransform(t.k,t.x+dx,t.y+dy))}
+function sheet(v){const stay=atHome(goal||t);view=v;sync();if(stay)fit(E);else if(v=='detail')reveal(sel)}
+let kept=0;
+function screen(on){if(on==full)return;const p=$('panel');if(on)kept=p.scrollTop;full=on;view='';
+ const l=$('lang');on?$('langf').append(l):document.querySelector('header').append(l);$('langf').hidden=!on||l.hidden;
+ sync();if(!on)p.scrollTop=kept;$('fs').focus({preventScroll:true});tell()}
+// The app hides its own bars while the map is full screen, and sends its Back button here.
+function tell(){try{window.ReactNativeWebView?.postMessage(JSON.stringify({type:'temple-map',full}))}catch{}}
+function back(){if(!full)return false;if(view){sheet('');$(sel?'tsel':'tbro').focus({preventScroll:true})}else screen(false);return true}
+window.DD_MAP={back};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-id]'),p=e.target.closest('.pin');
  const z=e.target.closest('[data-shrine]');if(z&&sel){const o=sel.more[+z.dataset.shrine];o?km(sel,o)<60?fit([sel,o],true,900):fit([o],true,40):fit([sel],true,60);$('panel').scrollTop=0}
  else if(b)show(ids.get(b.dataset.id));
@@ -125,8 +156,25 @@ $('area').onchange=e=>{area=e.target.value;trip=$('trip').value='';list();refit(
 $('state').innerHTML=`<button data-s="">${tr('All states')}</button>`+[...new Set(E.map(d=>d.st).filter(Boolean))].sort((a,b)=>n(b)-n(a)).map(s=>`<button data-s="${esc(s)}">${esc(tr(s.replace(/^.*, /,'')))} (${n(s)})</button>`).join('')}
 $('state').onclick=e=>{const b=e.target.closest('button');if(b){st=b.dataset.s;reg=area=trip=$('trip').value='';list();refit()}};
 $('q').oninput=e=>{q=e.target.value.trim();list();refit()};
-$('zin').onclick=()=>svg.transition().duration(200).call(zoom.scaleBy,2);$('zout').onclick=()=>svg.transition().duration(200).call(zoom.scaleBy,.5);
-$('zall').onclick=()=>{reg=trip=area=st=q=$('q').value=$('trip').value='';close();fit(E)};
+$('zin').onclick=()=>svg.transition().duration(200).call(zoom.scaleBy,2);$('zout').onclick=()=>{const k=t.k;svg.transition().duration(200).call(zoom.scaleBy,.5).on('end.out',()=>settle(k))};
+$('fs').onclick=()=>screen(!full);$('tbro').onclick=()=>sheet(view=='browse'?'':'browse');$('tsel').onclick=()=>sheet(view=='detail'?'':'detail');
+addEventListener('keydown',e=>{if(e.key=='Escape'&&!(e.target==$('q')&&q)&&back())e.preventDefault()});
+// Only a clean tap on bare map opens full screen: one finger, no drag, no zoom, and not the tap that puts the keyboard away.
+{let tap=null,down=new Set;const v=$('svg');
+v.addEventListener('pointerdown',e=>{down.add(e.pointerId);const typing=document.activeElement==$('q');if(typing)$('q').blur();tap=down.size==1&&!typing?{x:e.clientX,y:e.clientY,z:t,at:e.timeStamp}:null},true);
+addEventListener('pointermove',e=>{if(tap&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)>10)tap=null},true);
+for(const n of['pointerup','pointercancel'])addEventListener(n,e=>{down.delete(e.pointerId);if(n=='pointercancel')tap=null},true);
+v.addEventListener('click',e=>{const p=tap;tap=null;if(p&&!full&&!e.target.closest('.pin')&&t==p.z&&e.timeStamp-p.at<700)screen(true)})}
+// Keeps the sheet above the phone's keyboard.
+if(window.visualViewport){const v=visualViewport,f=()=>document.documentElement.style.setProperty('--kb',(v.scale>1.01?0:Math.max(0,Math.round(innerHeight-v.height-v.offsetTop)))+'px');v.addEventListener('resize',f);v.addEventListener('scroll',f)}
+$('zall').onclick=()=>{reg=trip=area=st=q=$('q').value=$('trip').value='';const v=view;close();if(full&&v!='browse'){view='';sync()}fit(E)};
 function fromHash(){const d=ids.get(location.hash.slice(1));if(d&&d!=sel)show(d)}
-let first=true;const ro=new ResizeObserver(()=>{const m=$('map');W=m.clientWidth;H=m.clientHeight;if(first){first=false;fit(E,false);fromHash()}else draw()});addEventListener('hashchange',()=>fromHash());list();ro.observe($('map'));
+// Choosing a language reloads the page, so the reader's place is carried across.
+function keep(){const z=goal||t;try{sessionStorage.setItem('dd-view',JSON.stringify({full,view,reg,trip,area,st,q,join,home:!!atHome(z),k:z.k,x:(W/2-z.x)/z.k,y:(H/2-z.y)/z.k}))}catch{}}
+let was=null;try{was=JSON.parse(sessionStorage.getItem('dd-view'));sessionStorage.removeItem('dd-view')}catch{}
+if(was){const one=(v,l)=>l.includes(v)?v:'';reg=one(was.reg,Object.keys(R));trip=$('trip').value=one(was.trip,Object.keys(TR));area=one(was.area,E.map(d=>d.area));st=one(was.st,E.map(d=>d.st));q=$('q').value=String(was.q||'');join=$('join').checked=was.join!==false}
+function restore(){fit(E,false);const d=ids.get(location.hash.slice(1));if(d)show(d,false);if(was.full)screen(true);const m=$('map');W=m.clientWidth;H=m.clientHeight;
+ if(full)sheet(was.view=='browse'||was.view=='detail'&&sel?was.view:'');
+ if(was.home)fit(E,false);else if([was.k,was.x,was.y].every(Number.isFinite)&&was.k>=MIN&&was.k<=4000)move(new d3.ZoomTransform(was.k,W/2-was.k*was.x,H/2-was.k*was.y),false);was=null}
+let first=true;const ro=new ResizeObserver(()=>{const m=$('map'),w=m.clientWidth,h=m.clientHeight;if(!w||!h)return;if(first){first=false;W=w;H=h;was?restore():(fit(E,false),fromHash());tell()}else if(w!=W||h!=H)resize(w,h)});addEventListener('hashchange',()=>fromHash());list();ro.observe($('map'));
 }

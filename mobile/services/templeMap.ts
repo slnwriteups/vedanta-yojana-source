@@ -25,3 +25,33 @@ export function classifyMapLink(url: string): MapLink {
   }
   return { kind: "external" };
 }
+
+/**
+ * What the map page reports (public/temple-map/app.js, tell()): whether it
+ * is in full-screen mode. Null for anything else, or from any other page.
+ */
+export function readMapMessage(url: string, data: string): { full: boolean } | null {
+  if (!url.startsWith(TEMPLE_MAP_URL)) return null;
+  try {
+    const message: unknown = JSON.parse(data);
+    if (typeof message !== "object" || message === null) return null;
+    const { type, full } = message as { type?: unknown; full?: unknown };
+    return type === "temple-map" && typeof full === "boolean" ? { full } : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Tells the page how much of the screen's edges the phone uses. Android's
+ * web view does not always report it, so the app does.
+ */
+export function mapInsetsScript(insets: { top: number; right: number; bottom: number; left: number }): string {
+  const set = (["top", "right", "bottom", "left"] as const)
+    .map((side) => `s.setProperty('--app-${side}','${Math.max(0, Math.round(insets[side]))}px');`)
+    .join("");
+  return `(function(){var s=document.documentElement.style;${set}})();true;`;
+}
+
+/** The phone's Back button in full screen: closes an open panel first, then leaves full screen. */
+export const MAP_BACK_SCRIPT = "window.DD_MAP&&window.DD_MAP.back();true;";

@@ -4,6 +4,7 @@ import { Stack, useRouter } from "expo-router";
 import { useTheme } from "../../../theme";
 import { useLanguage } from "../../../language-context.ts";
 import { useT } from "../../../ui-strings.ts";
+import { useMapFullScreen } from "../../../services/mapFullScreen.ts";
 import { hasWebView } from "../../../services/nativeFeatures.ts";
 import { templeMapUrl } from "../../../services/templeMap.ts";
 import type { TempleMapView as TempleMapViewType } from "../../../components/TempleMapView";
@@ -15,6 +16,7 @@ export default function TempleMapScreen() {
   const router = useRouter();
   const { language } = useLanguage();
   const inApp = hasWebView();
+  const full = useMapFullScreen();
 
   useEffect(() => {
     if (inApp) return;
@@ -29,7 +31,7 @@ export default function TempleMapScreen() {
   return (
     <View style={{ flex: 1, backgroundColor: theme.colors.background }}>
       {/* No swipe-back: dragging the map from the screen's edge would leave it. */}
-      <Stack.Screen options={{ title: t("templeMapShortTitle"), gestureEnabled: false }} />
+      <Stack.Screen options={{ title: t("templeMapShortTitle"), gestureEnabled: false, headerShown: !full }} />
       {MapView ? <MapView /> : null}
     </View>
   );
