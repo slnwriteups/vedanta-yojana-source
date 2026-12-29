@@ -56,8 +56,8 @@ māyanai ppāḍēlōr em pāvāy"
 
 | Item | Source (PDF / printed) | Tamil anchor (read on scan) | Type | Placement | Reader gain |
 |---|---|---|---|---|---|
-| 15-1 | 100 / 99 | "முதலடி—உணர்த்துமவர்களின் பாசுரம்; இரண்டாமடி—உறங்குமவளின் பாசுரம் …"; earlier verses' replies "வ்யாக்யாதாக்கள் … எடுத்துரைக்கப்பட்டது"; Āṟāyirappaḍi: "திருப்பாவையாவது இப்பாட்டிறே; பகவத்விஷயத்திலிருக்கும்படியெல்லாம் 'சிற்றஞ்சிறுகாலே'யிலே சொல்லுகிறது; பாகவதவிஷயத்திலிருக்கும்படியெல்லாம் இப்பாட்டிலே சொல்லுகிறது" | Literary form and cross-day design | End of P0 | Readers see the verse's form and its partner, Day 29 |
-| 15-2 | 103 / 102 | "ஒவ்வொரு பெண்ணும் அவளால் தனித்தனியே காணப்பெறுதல், பேர்சொல்லப்பெறுதல், விரல்தொட்டு எண்ணப்பெறுதல், ஸ்பர்சஸுகமநுபவிக்கப்பெறுதல், பஞ்சலக்ஷங்குடிப்பெண்களையாலே எண்ணிமுடிக்குமளவும் அவளைப் பிரியாதே அநுபவிக்கப் பெறுதல்" | New nuance | P11 | Devotees' company made personal |
+| 15-1 | 100 / 99 | "முதலடி—உணர்த்துமவர்களின் பாசுரம்; இரண்டாமடி—உறங்குமவளின் பாசுரம் …"; earlier verses' replies "சொற்றொடைநோக்கி அவதாரிகையாக எடுத்துரைக்கப்பட்டது"; Āṟāyirappaḍi: "திருப்பாவையாகிறது இப்பாட்டிறே; பகவத்விஷயத்திலிருக்கும்படியெல்லாம் 'சிற்றஞ்சிறுகாலே'யிலே சொல்லுகிறது; பாகவதவிஷயத்திலிருக்கும்படியெல்லாம் இப்பாட்டிலே சொல்லுகிறது" | Literary form and cross-day design | End of P0 | Readers see the verse's form and its partner, Day 29 |
+| 15-2 | 103 / 102 | "ஒவ்வொரு பெண்ணும் அவளால் தனித்தனியே காணப்பெறுதல், பேர்சொல்லப்பெறுதல், விரல்தொட்டு எண்ணப்பெறுதல், ஸ்பர்சஸுகமநுபவிக்கப்பெறுதல், பஞ்சலக்ஷங்குடிப்பெண்களாகையாலே எண்ணிமுடிக்குமளவும் அவளைப் பிரியாதே அநுபவிக்கப் பெறுதல்" | New nuance | P11 | Devotees' company made personal |
 | 15-3 | 100 / 99 | Tūppul Piḷḷai, Rahasyatrayasāra, Aparādha-parihāra adhikāra (quoted on accepting blame) | Corroboration of P8–P9 | Ledger only | Study pointer kept internally |
 | 15-A | 104 / 103 | Rāma lets the enemy return next day; Krishna subdues enemies at once | Archive only | Not in post | — |
 
