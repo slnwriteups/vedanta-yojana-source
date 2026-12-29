@@ -29,7 +29,14 @@
       "sourceAssetUuid": "29eb1a97-d962-487b-853e-e1e238c23ad2",
       "sourceOriginalName": "108-81.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Vijayaasana Perumāl",
+      "captionTranslations": {
+        "ta": "விஜயாசன பெருமாள்",
+        "kn": "ವಿಜಯಾಸನ ಪೆರುಮಾಳ್",
+        "hi": "विजयासन पेरुमाल",
+        "te": "విజయాసన పెరుమాళ్"
+      }
     }
   ],
   "resources": [

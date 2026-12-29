@@ -29,7 +29,14 @@
       "sourceAssetUuid": "634b6c97-0983-4d8b-b9fa-8fb74a06d402",
       "sourceOriginalName": "108-95.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Satyagirinathan",
+      "captionTranslations": {
+        "ta": "சத்யகிரிநாதன்",
+        "kn": "ಸತ್ಯಗಿರಿನಾಥನ್",
+        "hi": "सत्यगिरिनाथन्",
+        "te": "సత్యగిరినాథన్"
+      }
     }
   ],
   "resources": [

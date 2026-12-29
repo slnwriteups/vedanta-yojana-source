@@ -29,7 +29,14 @@
       "sourceAssetUuid": "8e24aaca-0b75-4fa5-9045-60681a2ee233",
       "sourceOriginalName": "108-26.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Parimala Raṅganāthar",
+      "captionTranslations": {
+        "ta": "பரிமள ரங்கநாதர்",
+        "kn": "ಪರಿಮಳ ರಂಗನಾಥರ್",
+        "hi": "परिमळ रंगनाथर",
+        "te": "పరిమళ రంగనాథర్"
+      }
     }
   ],
   "resources": [

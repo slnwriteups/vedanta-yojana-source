@@ -29,7 +29,14 @@
       "sourceAssetUuid": "f5ba20ef-a787-4c19-b18f-c3f0805cef5e",
       "sourceOriginalName": "108-88.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Vatapatrashayee Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ வடபத்திரசாயி பெருமாள்",
+        "kn": "ಶ್ರೀ ವಟಪತ್ರಶಾಯೀ ಪೆರುಮಾಳ್",
+        "hi": "श्री वटपत्रशायी पेरुमाल",
+        "te": "శ్రీ వటపత్రశాయీ పెరుమాళ్"
+      }
     },
     {
       "assetId": "srivilliputtur-2",
@@ -37,7 +44,14 @@
       "sourceOriginalName": "Periya Azhwar.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Periya Āzhwār being taken on the royal procession and seeing the Lord and Mahālakshmī",
+      "captionTranslations": {
+        "ta": "பெரியாழ்வார் அரச ஊர்வலத்தில் அழைத்துச் செல்லப்பட்டு பெருமாளையும் மகாலக்ஷ்மியையும் காண்பது",
+        "kn": "ಪೆರಿಯಾಳ್ವಾರರನ್ನು ರಾಜ ಮೆರವಣಿಗೆಯಲ್ಲಿ ಕರೆದೊಯ್ಯಲಾಗುತ್ತಿರುವುದು ಮತ್ತು ಸ್ವಾಮಿ ಹಾಗೂ ಮಹಾಲಕ್ಷ್ಮಿಯನ್ನು ಕಾಣುವುದು",
+        "hi": "पेरियाळ्वार को राजकीय शोभायात्रा में ले जाया जाना और स्वामी तथा महालक्ष्मी के दर्शन",
+        "te": "రాజ ఊరేగింపులో తీసుకువెళ్ళబడుతూ స్వామిని, మహాలక్ష్మిని దర్శిస్తున్న పెరియాళ్వార్"
+      }
     },
     {
       "assetId": "srivilliputtur-3",
@@ -45,7 +59,14 @@
       "sourceOriginalName": "AndalNaachiyaar.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Sri Āṇḍāl Nāchiyār",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ஆண்டாள் நாச்சியார்",
+        "kn": "ಶ್ರೀ ಆಂಡಾಳ್ ನಾಚ್ಚಿಯಾರ್",
+        "hi": "श्री आण्डाळ नाच्चियार",
+        "te": "శ్రీ ఆండాళ్ నాచ్చియార్"
+      }
     },
     {
       "assetId": "srivilliputtur-4",
@@ -54,7 +75,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Tiruaadipooram Celebration"
+      "placementAnchor": "Tiruaadipooram Celebration",
+      "caption": "Tiruaadipooram Celebration",
+      "captionTranslations": {
+        "ta": "திருஆடிப்பூரம் கொண்டாட்டம்",
+        "kn": "ತಿರುಆಡಿಪ್ಪೂರಂ ಆಚರಣೆ",
+        "hi": "तिरुआडिपूरम् उत्सव",
+        "te": "తిరువాడిప్పూరం వేడుక"
+      }
     }
   ],
   "resources": [

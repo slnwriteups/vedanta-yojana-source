@@ -29,7 +29,14 @@
       "sourceAssetUuid": "32acffcc-6b53-4488-9e19-bc7b7076e50b",
       "sourceOriginalName": "108-97.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Devaraja Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ தேவராஜ பெருமாள்",
+        "kn": "ಶ್ರೀ ದೇವರಾಜ ಪೆರುಮಾಳ್",
+        "hi": "श्री देवराज पेरुमाल",
+        "te": "శ్రీ దేవరాజ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiru-naimisharanayam-2",
@@ -37,7 +44,14 @@
       "sourceOriginalName": "108-97C.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Chakra Tīrtham",
+      "captionTranslations": {
+        "ta": "சக்ர தீர்த்தம்",
+        "kn": "ಚಕ್ರ ತೀರ್ಥ",
+        "hi": "चक्र तीर्थ",
+        "te": "చక్ర తీర్థం"
+      }
     }
   ],
   "resources": [

@@ -28,7 +28,14 @@
       "sourceAssetUuid": "ba799cab-0722-44a3-8485-955df6eb92eb",
       "sourceOriginalName": "108-49.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Chandra Chooda Perumāl / Nilaattingal Tundattan",
+      "captionTranslations": {
+        "ta": "சந்திரசூட பெருமாள் / நிலாத்திங்கள் துண்டத்தான்",
+        "kn": "ಚಂದ್ರಚೂಡ ಪೆರುಮಾಳ್ / ನಿಲಾತ್ತಿಂಗಳ್ ತುಂಡತ್ತಾನ್",
+        "hi": "चंद्रचूड पेरुमाल / निलात्तिंगळ् तुंडत्तान्",
+        "te": "చంద్రచూడ పెరుమాళ్ / నిలాత్తింగళ్ తుండత్తాన్"
+      }
     }
   ],
   "resources": [

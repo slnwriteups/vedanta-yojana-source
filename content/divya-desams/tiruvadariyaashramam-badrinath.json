@@ -29,14 +29,28 @@
       "sourceAssetUuid": "892641a3-da6a-41ab-a646-7ea7c9f3379e",
       "sourceOriginalName": "108-100-1.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Badrinarayana Perumāl",
+      "captionTranslations": {
+        "ta": "பத்ரிநாராயண பெருமாள்",
+        "kn": "ಬದರಿನಾರಾಯಣ ಪೆರುಮಾಳ್",
+        "hi": "बद्रीनारायण पेरुमाल",
+        "te": "బద్రీనారాయణ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruvadariyaashramam-badrinath-2",
       "sourceAssetUuid": "7360e2d3-b2f2-436f-8f9a-2625da61f782",
       "sourceOriginalName": "108-100.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Badrinarayana Perumāl",
+      "captionTranslations": {
+        "ta": "பத்ரிநாராயண பெருமாள்",
+        "kn": "ಬದರಿನಾರಾಯಣ ಪೆರುಮಾಳ್",
+        "hi": "बद्रीनारायण पेरुमाल",
+        "te": "బద్రీనారాయణ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tiruvadariyaashramam-badrinath-3",
@@ -44,7 +58,14 @@
       "sourceOriginalName": "BadriTemple.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Badrināth Temple",
+      "captionTranslations": {
+        "ta": "பத்ரிநாத் கோயில்",
+        "kn": "ಬದರಿನಾಥ್ ದೇವಾಲಯ",
+        "hi": "बद्रीनाथ मंदिर",
+        "te": "బద్రీనాథ్ ఆలయం"
+      }
     }
   ],
   "resources": [

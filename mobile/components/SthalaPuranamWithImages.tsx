@@ -1,5 +1,5 @@
 import { useState, type ReactElement } from "react";
-import { anchorFor } from "../../content-lib/inline-images.ts";
+import { anchorFor, captionFor } from "../../content-lib/inline-images.ts";
 import { StyleSheet, Text, View } from "react-native";
 import type { MobileImageEntry } from "../../content-lib/mobile-content.ts";
 import { imagesByUuid } from "../content-lib/image-manifest.generated.ts";
@@ -9,7 +9,7 @@ import { useLanguage } from "../language-context.ts";
 import { readingFont } from "../reading-font.ts";
 import { translateUi } from "../ui-strings.ts";
 import { FadeInImage, IMAGE_SIZE } from "./ContentImage";
-import { ImageViewerModal } from "./ImageViewerModal";
+import { ImageViewerModal, type ViewerImage } from "./ImageViewerModal";
 import {
   extractSpecialNote,
   isListItemLine,
@@ -82,11 +82,20 @@ function buildSegments(text: string, images: ResolvedImage[], language: string |
   return segments;
 }
 
-export function SthalaPuranamWithImages({ text, images }: { text: string; images: MobileImageEntry[] }) {
+export function SthalaPuranamWithImages({
+  text,
+  images,
+  gallery,
+}: {
+  text: string;
+  images: MobileImageEntry[];
+  /** All of the page's pictures, to swipe between in the full-screen viewer. */
+  gallery: ViewerImage[];
+}) {
   const theme = useTheme();
   const { preferences } = useReadingPreferences();
   const { language } = useLanguage();
-  const [viewerAsset, setViewerAsset] = useState<{ asset: number; label: string | null } | null>(null);
+  const [viewerIndex, setViewerIndex] = useState<number | null>(null);
 
   const resolved = images.flatMap((image) => {
     const asset = imagesByUuid[image.sourceAssetUuid.toLowerCase()];
@@ -129,8 +138,9 @@ export function SthalaPuranamWithImages({ text, images }: { text: string; images
                   key={image.assetId}
                   asset={asset}
                   label={image.alt}
-                  size={IMAGE_SIZE}
-                  onPress={() => setViewerAsset({ asset, label: image.alt })}
+                  caption={captionFor(image, language)}
+                  width={IMAGE_SIZE}
+                  onPress={() => setViewerIndex(gallery.findIndex(({ id }) => id === image.assetId))}
                 />
               ))}
             </View>,
@@ -205,10 +215,9 @@ export function SthalaPuranamWithImages({ text, images }: { text: string; images
       })}
 
       <ImageViewerModal
-        visible={viewerAsset !== null}
-        asset={viewerAsset?.asset ?? null}
-        label={viewerAsset?.label}
-        onClose={() => setViewerAsset(null)}
+        images={viewerIndex !== null ? gallery : null}
+        initialIndex={viewerIndex ?? 0}
+        onClose={() => setViewerIndex(null)}
       />
     </View>
   );

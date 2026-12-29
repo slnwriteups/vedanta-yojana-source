@@ -29,7 +29,14 @@
       "sourceAssetUuid": "bdd0fd29-44bc-4a4f-91ef-08648e74b648",
       "sourceOriginalName": "108-65.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Naavai Mukundan",
+      "captionTranslations": {
+        "ta": "நாவாய் முகுந்தன்",
+        "kn": "ನಾವಾಯ್ ಮುಕುಂದನ್",
+        "hi": "नावाय् मुकुंदन्",
+        "te": "నావాయ్ ముకుందన్"
+      }
     }
   ],
   "resources": [

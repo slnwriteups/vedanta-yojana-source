@@ -29,7 +29,14 @@
       "sourceAssetUuid": "ef68270a-90e6-461a-a8df-3c7df8fb8722",
       "sourceOriginalName": "108-82.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Kaaisinavendan",
+      "captionTranslations": {
+        "ta": "காய்சின வேந்தன்",
+        "kn": "ಕಾಯಿಸಿನ ವೇಂದನ್",
+        "hi": "कायसिन वेंदन्",
+        "te": "కాయ్‌సినవేందన్"
+      }
     }
   ],
   "resources": [

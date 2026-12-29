@@ -29,7 +29,14 @@
       "sourceAssetUuid": "d969ffb9-3713-43a0-9da7-aa80a7b1b5e6",
       "sourceOriginalName": "108-2.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Azhagiya Māṇavāḷan",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ அழகிய மணவாளன்",
+        "kn": "ಶ್ರೀ ಅೞಗಿಯ ಮಣವಾಳನ್",
+        "hi": "श्री अऴगिय मणवाळन्",
+        "te": "శ్రీ అళగియ మణవాళన్"
+      }
     }
   ],
   "resources": [

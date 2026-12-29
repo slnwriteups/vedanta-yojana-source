@@ -29,7 +29,14 @@
       "sourceAssetUuid": "4a736baa-eaac-4866-ab60-4196cbaf302d",
       "sourceOriginalName": "108-11.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Aandalukum Aiyyan Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ஆண்டாளுக்கும் ஐயன் பெருமாள்",
+        "kn": "ಶ್ರೀ ಆಂಡಾಳುಕುಂ ಐಯ್ಯನ್ ಪೆರುಮಾಳ್",
+        "hi": "श्री आण्डाळुकुम् ऐय्यन् पेरुमाल",
+        "te": "శ్రీ ఆండాళక్కుం ఐయ్యన్ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

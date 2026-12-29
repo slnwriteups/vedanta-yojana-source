@@ -29,7 +29,14 @@
       "sourceAssetUuid": "25c442cf-9ea4-452b-b14e-6753c5973c79",
       "sourceOriginalName": "108-75.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Ananthapadhmanabha Swāmy",
+      "captionTranslations": {
+        "ta": "அனந்தபத்மநாப ஸ்வாமி",
+        "kn": "ಅನಂತಪದ್ಮನಾಭ ಸ್ವಾಮಿ",
+        "hi": "अनंतपद्मनाभ स्वामी",
+        "te": "అనంతపద్మనాభ స్వామి"
+      }
     }
   ],
   "resources": [

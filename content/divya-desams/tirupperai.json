@@ -29,7 +29,14 @@
       "sourceAssetUuid": "ce331fd5-2421-4792-8ba4-213a242659a2",
       "sourceOriginalName": "108-86.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Makara Nedunkuzhaikkadan",
+      "captionTranslations": {
+        "ta": "மகர நெடுங்குழைக்காதன்",
+        "kn": "ಮಕರ ನೆಡುಂಗುೞೈಕ್ಕಾಧನ್",
+        "hi": "मकर नेडुंगुऴैक्काधन्",
+        "te": "మకర నెడుంగుళైక్కాదన్"
+      }
     }
   ],
   "resources": [

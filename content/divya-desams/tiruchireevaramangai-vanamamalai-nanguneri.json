@@ -29,7 +29,14 @@
       "sourceAssetUuid": "6a3242b0-8954-4110-946e-928434d6568f",
       "sourceOriginalName": "108-79.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Totadrinathan / Daivanayakan",
+      "captionTranslations": {
+        "ta": "தோடாத்ரிநாதன் / தெய்வநாயகன்",
+        "kn": "ತೋಟಾದ್ರಿನಾಥನ್ / ದೈವನಾಯಕನ್",
+        "hi": "तोटाद्रिनाथन् / दैवनायकन्",
+        "te": "తోతాద్రినాథన్ / దైవనాయకన్"
+      }
     },
     {
       "assetId": "tiruchireevaramangai-vanamamalai-nanguneri-2",
@@ -38,7 +45,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "After the abhishekam is performed, all the oil is collected and poured into a well that is 25 feet deep. This well is known as the yennai kannar. The oil from this well ages over time and undergoes multiple chemical reactions when exposed to sunlight. All devotees who visit this kshethram take some amount of this oil with them to their households without fail. This oil has multiple medicinal benefits, including the ability to alleviate arthritis symptoms, and it can also be used to treat leprosy."
+      "placementAnchor": "After the abhishekam is performed, all the oil is collected and poured into a well that is 25 feet deep. This well is known as the yennai kannar. The oil from this well ages over time and undergoes multiple chemical reactions when exposed to sunlight. All devotees who visit this kshethram take some amount of this oil with them to their households without fail. This oil has multiple medicinal benefits, including the ability to alleviate arthritis symptoms, and it can also be used to treat leprosy.",
+      "caption": "Yennai Kannar, the oil well",
+      "captionTranslations": {
+        "ta": "எண்ணை கண்ணார் எண்ணெய்க் கிணறு",
+        "kn": "ಎಣ್ಣೈ ಕಣ್ಣಾರ್ ಎಣ್ಣೆಯ ಬಾವಿ",
+        "hi": "एण्णै कण्णार् तेल का कुआँ",
+        "te": "ఎణ్ణై కణ్ణార్ నూనె బావి"
+      }
     }
   ],
   "resources": [

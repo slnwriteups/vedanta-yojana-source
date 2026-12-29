@@ -29,7 +29,14 @@
       "sourceAssetUuid": "32e5d846-f122-4be3-a734-9a8c3d69b0a8",
       "sourceOriginalName": "108-33.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Vaikunthanathar",
+      "captionTranslations": {
+        "ta": "வைகுண்டநாதர்",
+        "kn": "ವೈಕುಂಠನಾಥರ್",
+        "hi": "वैकुंठनाथर",
+        "te": "వైకుంఠనాథర్"
+      }
     }
   ],
   "resources": [

@@ -29,7 +29,14 @@
       "sourceAssetUuid": "39904cc2-6f82-428c-8a4c-8cf160d38911",
       "sourceOriginalName": "108-62.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Lakshmī Varāha Perumāl / Nitya Kalyana Perumāl",
+      "captionTranslations": {
+        "ta": "லக்ஷ்மி வராஹ பெருமாள் / நித்ய கல்யாண பெருமாள்",
+        "kn": "ಲಕ್ಷ್ಮಿ ವರಾಹ ಪೆರುಮಾಳ್ / ನಿತ್ಯ ಕಲ್ಯಾಣ ಪೆರುಮಾಳ್",
+        "hi": "लक्ष्मी वराह पेरुमाल / नित्य कल्याण पेरुमाल",
+        "te": "లక్ష్మీ వరాహ పెరుమాళ్ / నిత్య కళ్యాణ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

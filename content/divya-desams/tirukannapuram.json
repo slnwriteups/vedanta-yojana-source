@@ -29,7 +29,14 @@
       "sourceAssetUuid": "da45c201-30f5-44a0-9440-192d3c859b9a",
       "sourceOriginalName": "108-17.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sowriraja Perumāl / Neelamegha Perumāl",
+      "captionTranslations": {
+        "ta": "சௌரிராஜ பெருமாள் / நீலமேக பெருமாள்",
+        "kn": "ಸೌರಿರಾಜ ಪೆರುಮಾಳ್ / ನೀಲಮೇಘ ಪೆರುಮಾಳ್",
+        "hi": "सौरिराज पेरुमाल / नीलमेघ पेरुमाल",
+        "te": "శౌరిరాజ పెరుమాళ్ / నీలమేఘ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

@@ -28,28 +28,56 @@
       "sourceAssetUuid": "36782663-27f9-4f4a-a07d-4cdea30b26a9",
       "sourceOriginalName": "image220.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Rāmar",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ராமர்",
+        "kn": "ಶ್ರೀ ರಾಮರ್",
+        "hi": "श्री रामर",
+        "te": "శ్రీ రామర్"
+      }
     },
     {
       "assetId": "tiruayodhi-ayodhya-2",
       "sourceAssetUuid": "a98dfccd-e02c-4ee0-8d0f-8438d8a196a2",
       "sourceOriginalName": "image215.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Rāmar, Sītā Devī",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ராமர், சீதா தேவி",
+        "kn": "ಶ್ರೀ ರಾಮರ್, ಸೀತಾ ದೇವಿ",
+        "hi": "श्री रामर, सीता देवी",
+        "te": "శ్రీ రామర్, సీతా దేవి"
+      }
     },
     {
       "assetId": "tiruayodhi-ayodhya-3",
       "sourceAssetUuid": "681fd778-a7dd-4bb8-b590-7b6fcc8cf7bb",
       "sourceOriginalName": "RJB.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Ayodhyā Ram Janmabhoomi Mandir",
+      "captionTranslations": {
+        "ta": "அயோத்யா ராம் ஜென்மபூமி மந்திர்",
+        "kn": "ಅಯೋಧ್ಯಾ ರಾಮ ಜನ್ಮಭೂಮಿ ಮಂದಿರ",
+        "hi": "अयोध्या राम जन्मभूमि मंदिर",
+        "te": "అయోధ్య రామ జన్మభూమి మందిరం"
+      }
     },
     {
       "assetId": "tiruayodhi-ayodhya-4",
       "sourceAssetUuid": "6eef4d6f-6930-4304-8ff3-fa6194e85e3a",
       "sourceOriginalName": "108-96.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Rāmar",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ராமர்",
+        "kn": "ಶ್ರೀ ರಾಮರ್",
+        "hi": "श्री रामर",
+        "te": "శ్రీ రామర్"
+      }
     },
     {
       "assetId": "tiruayodhi-ayodhya-5",
@@ -57,7 +85,14 @@
       "sourceOriginalName": "108-96H1.jpeg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Hanumān Gadhi",
+      "captionTranslations": {
+        "ta": "அனுமன் கடி",
+        "kn": "ಹನುಮಾನ್ ಗಢಿ",
+        "hi": "हनुमान गढ़ी",
+        "te": "హనుమాన్ గఢీ"
+      }
     },
     {
       "assetId": "tiruayodhi-ayodhya-6",
@@ -65,7 +100,14 @@
       "sourceOriginalName": "108-96H.jpeg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Lord Hanumān, Hanumān Gadhi",
+      "captionTranslations": {
+        "ta": "அனுமார், அனுமன் கடி",
+        "kn": "ಹನುಮಂತ ಸ್ವಾಮಿ, ಹನುಮಾನ್ ಗಢಿ",
+        "hi": "हनुमानजी, हनुमान गढ़ी",
+        "te": "హనుమంతుడు, హనుమాన్ గఢీ"
+      }
     },
     {
       "assetId": "tiruayodhi-ayodhya-book-1",
@@ -73,14 +115,28 @@
       "sourceOriginalName": "108-divyadesam-book-page293-img231.png (synthetic name -- the source PDF has no embedded per-image filename)",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Saryu River",
+      "captionTranslations": {
+        "ta": "சரயு நதி",
+        "kn": "ಸರಯೂ ನದಿ",
+        "hi": "सरयू नदी",
+        "te": "సరయూ నది"
+      }
     },
     {
       "assetId": "tiruayodhi-ayodhya-book-8",
       "sourceAssetUuid": "4beffa70-d127-43c4-a1ce-cd71589ce901",
       "sourceOriginalName": "108-divyadesam-book-page293-img230.png (synthetic name -- the source PDF has no embedded per-image filename)",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Rāmar",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ராமர்",
+        "kn": "ಶ್ರೀ ರಾಮರ್",
+        "hi": "श्री रामर",
+        "te": "శ్రీ రామర్"
+      }
     }
   ],
   "resources": [

@@ -29,7 +29,14 @@
       "sourceAssetUuid": "ab861bdb-5029-42fe-bfeb-21b82f1bc525",
       "sourceOriginalName": "108-29.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Kudamaadukoothan",
+      "captionTranslations": {
+        "ta": "குடமாடுகூத்தன்",
+        "kn": "ಕುಡಮಾಡುಕೂತ್ತನ್",
+        "hi": "कुडमाडुकूत्तन्",
+        "te": "కుడమాడుకూత్తన్"
+      }
     }
   ],
   "resources": [

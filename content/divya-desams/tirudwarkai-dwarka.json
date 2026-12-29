@@ -45,21 +45,42 @@
       "sourceAssetUuid": "09ccb601-6edb-4f27-82c5-70fea16440af",
       "sourceOriginalName": "108-104.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Dwarkadeesh / Kalyana Nārāyaṇa Perumāl",
+      "captionTranslations": {
+        "ta": "த்வாரகாதீஷ் / கல்யாண நாராயண பெருமாள்",
+        "kn": "ದ್ವಾರಕಾಧೀಶ್ / ಕಲ್ಯಾಣ ನಾರಾಯಣ ಪೆರುಮಾಳ್",
+        "hi": "द्वारकाधीश / कल्याण नारायण पेरुमाल",
+        "te": "ద్వారకాధీశ్ / కళ్యాణ నారాయణ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tirudwarkai-dwarka-2",
       "sourceAssetUuid": "7d705247-8903-4277-8711-940c38cab01e",
       "sourceOriginalName": "Dwaraka.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Dvārakā Temple",
+      "captionTranslations": {
+        "ta": "த்வாரகா கோயில்",
+        "kn": "ದ್ವಾರಕಾ ದೇವಾಲಯ",
+        "hi": "द्वारका मंदिर",
+        "te": "ద్వారక ఆలయం"
+      }
     },
     {
       "assetId": "tirudwarkai-dwarka-3",
       "sourceAssetUuid": "cdf1f59a-5d91-40ae-b496-941142fa9884",
       "sourceOriginalName": "108-104T.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Dvārakā Temple",
+      "captionTranslations": {
+        "ta": "த்வாரகா கோயில்",
+        "kn": "ದ್ವಾರಕಾ ದೇವಾಲಯ",
+        "hi": "द्वारका मंदिर",
+        "te": "ద్వారక ఆలయం"
+      }
     },
     {
       "assetId": "tirudwarkai-dwarka-4",
@@ -68,7 +89,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Rukmiṇī Dvārakā:"
+      "placementAnchor": "Rukmiṇī Dvārakā:",
+      "caption": "Rukmiṇī Dvārakā",
+      "captionTranslations": {
+        "ta": "ருக்மிணி த்வாரகா",
+        "kn": "ರುಕ್ಮಿಣಿ ದ್ವಾರಕಾ",
+        "hi": "रुक्मिणी द्वारका",
+        "te": "రుక్మిణీ ద్వారక"
+      }
     },
     {
       "assetId": "tirudwarkai-dwarka-5",
@@ -77,7 +105,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Beyt Dvārakā:"
+      "placementAnchor": "Beyt Dvārakā:",
+      "caption": "Beyt Dvārakā",
+      "captionTranslations": {
+        "ta": "பேட் த்வாரகா",
+        "kn": "ಬೇಟ್ ದ್ವಾರಕಾ",
+        "hi": "बेयट द्वारका",
+        "te": "బేట్ ద్వారక"
+      }
     },
     {
       "assetId": "tirudwarkai-dwarka-6",
@@ -86,7 +121,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Dakor Dvārakā:"
+      "placementAnchor": "Dakor Dvārakā:",
+      "caption": "Dakor Dvārakā",
+      "captionTranslations": {
+        "ta": "டகோர் த்வாரகா",
+        "kn": "ಡಕೋರ್ ದ್ವಾರಕಾ",
+        "hi": "डाकोर द्वारका",
+        "te": "డాకోర్ ద్వారక"
+      }
     },
     {
       "assetId": "tirudwarkai-dwarka-7",
@@ -95,7 +137,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Shrīnāthji Dvārakā:"
+      "placementAnchor": "Shrīnāthji Dvārakā:",
+      "caption": "Shrīnāthji Dvārakā",
+      "captionTranslations": {
+        "ta": "ஸ்ரீநாத்ஜி த்வாரகா",
+        "kn": "ಶ್ರೀನಾಥ್‌ಜಿ ದ್ವಾರಕಾ",
+        "hi": "श्रीनाथजी द्वारका",
+        "te": "శ్రీనాథ్‌జీ ద్వారక"
+      }
     }
   ],
   "resources": [

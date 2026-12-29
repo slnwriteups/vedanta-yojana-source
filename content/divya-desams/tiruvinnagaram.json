@@ -29,7 +29,14 @@
       "sourceAssetUuid": "958cbde8-31ad-4dbf-9f98-5692db0e693b",
       "sourceOriginalName": "108-13.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Uppiliappan",
+      "captionTranslations": {
+        "ta": "உப்பிலியப்பன்",
+        "kn": "ಉಪ್ಪಿಲಿಯಪ್ಪನ್",
+        "hi": "उप्पिलियप्पन्",
+        "te": "ఉప్పిలియప్పన్"
+      }
     }
   ],
   "resources": [

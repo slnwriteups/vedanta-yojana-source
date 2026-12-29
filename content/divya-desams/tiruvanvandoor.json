@@ -29,7 +29,14 @@
       "sourceAssetUuid": "6df7df8a-3e8c-42c9-bef6-9e2a6daa1b00",
       "sourceOriginalName": "108-74.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Paambanaiyappan",
+      "captionTranslations": {
+        "ta": "பாம்பணையப்பன்",
+        "kn": "ಪಾಂಬಣೈಯಪ್ಪನ್",
+        "hi": "पांबणैयप्पन्",
+        "te": "పాంబణైయప్పన్"
+      }
     }
   ],
   "resources": [

@@ -59,7 +59,7 @@ test("maxPanOffset: a wider box allows proportionally more pan at the same zoom 
 });
 
 
-const still = { dx: 0, dy: 0, vy: 0, hadMultitouch: false, scale: 1 };
+const still = { dx: 0, dy: 0, vx: 0, vy: 0, hadMultitouch: false, scale: 1, pageWidth: 400 };
 
 test("Release: a barely-moving single finger is a tap, zoomed or not", () => {
   assert.equal(classifyRelease(still), "tap");
@@ -83,6 +83,25 @@ test("Release: swiping while zoomed in pans instead of closing", () => {
 });
 
 test("Release: sideways or upward drags don't close", () => {
-  assert.equal(classifyRelease({ ...still, dx: 200, dy: 130 }), "none");
+  assert.notEqual(classifyRelease({ ...still, dx: 200, dy: 130 }), "dismiss");
   assert.equal(classifyRelease({ ...still, dy: -300, vy: -3 }), "none");
+});
+
+test("Release: right-to-left goes to the next picture, left-to-right to the previous one", () => {
+  assert.equal(classifyRelease({ ...still, dx: -100 }), "next");
+  assert.equal(classifyRelease({ ...still, dx: 100 }), "previous");
+});
+
+test("Release: a short quick sideways flick turns the picture, a short slow drag does not", () => {
+  assert.equal(classifyRelease({ ...still, dx: -50, vx: -0.8 }), "next");
+  assert.equal(classifyRelease({ ...still, dx: 50, vx: 0.8 }), "previous");
+  assert.equal(classifyRelease({ ...still, dx: -50, vx: -0.1 }), "none");
+  // Dragged left, then flicked back right: the reader changed their mind.
+  assert.equal(classifyRelease({ ...still, dx: -50, vx: 0.8 }), "none");
+});
+
+test("Release: diagonal drags, pinches and zoomed-in pans never turn the picture", () => {
+  assert.equal(classifyRelease({ ...still, dx: -200, dy: -190 }), "none");
+  assert.equal(classifyRelease({ ...still, dx: -200, hadMultitouch: true }), "none");
+  assert.equal(classifyRelease({ ...still, dx: -200, vx: -2, scale: 2 }), "none");
 });

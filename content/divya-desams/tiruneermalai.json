@@ -29,7 +29,14 @@
       "sourceAssetUuid": "c82a0e49-9ec9-4288-a895-03bae5c2f5c5",
       "sourceOriginalName": "108-61.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Neervannan Perumāl/Raṅganāthar/Rāmar/Narasimha",
+      "captionTranslations": {
+        "ta": "நீர்வண்ணன் பெருமாள் / ரங்கநாதர் / இராமர் / நரசிம்மர்",
+        "kn": "ನೀರ್ವಣ್ಣನ್ ಪೆರುಮಾಳ್ / ರಂಗನಾಥರ್ / ರಾಮರ್ / ನರಸಿಂಹರ್",
+        "hi": "नीर्वण्णन् पेरुमाल / रंगनाथर / रामर / नरसिंहर",
+        "te": "నీర్వణ్ణన్ పెరుమాళ్/రంగనాథర్/రామర్/నరసింహ"
+      }
     }
   ],
   "resources": [

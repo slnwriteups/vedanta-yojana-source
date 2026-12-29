@@ -37,14 +37,28 @@
       "sourceAssetUuid": "ed019e47-6c39-4712-8895-ce6e152e94a4",
       "sourceOriginalName": "108-34-1.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Lakshmī Narasimhar",
+      "captionTranslations": {
+        "ta": "லக்ஷ்மி நரசிம்மர்",
+        "kn": "ಲಕ್ಷ್ಮಿ ನರಸಿಂಹರ್",
+        "hi": "लक्ष्मी नरसिंहर",
+        "te": "లక్ష్మీ నరసింహర్"
+      }
     },
     {
       "assetId": "tiruvaali-tirunagari-2",
       "sourceAssetUuid": "bd877ec4-6dcc-418a-ab37-e3dfcc398862",
       "sourceOriginalName": "108-34-2.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Vayalali Māṇavāḷan",
+      "captionTranslations": {
+        "ta": "வயலாலி மணவாளன்",
+        "kn": "ವಯಲಾಲಿ ಮಣವಾಳನ್",
+        "hi": "वयलालि मणवाळन्",
+        "te": "వయలాలి మణవాళన్"
+      }
     },
     {
       "assetId": "tiruvaali-tirunagari-3",
@@ -53,7 +67,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "All of this is performed as a drama to date on Pankuni Uttaram day. Find the pictures of the utsavam attached below."
+      "placementAnchor": "All of this is performed as a drama to date on Pankuni Uttaram day. Find the pictures of the utsavam attached below.",
+      "caption": "Vedupari Utsavam",
+      "captionTranslations": {
+        "ta": "வேடுபாரி உற்சவம்",
+        "kn": "ವೇಡುಪಾರಿ ಉತ್ಸವ",
+        "hi": "वेडुपारि उत्सवम्",
+        "te": "వేడుపఱి ఉత్సవం"
+      }
     },
     {
       "assetId": "tiruvaali-tirunagari-4",
@@ -62,7 +83,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "All of this is performed as a drama to date on Pankuni Uttaram day. Find the pictures of the utsavam attached below."
+      "placementAnchor": "All of this is performed as a drama to date on Pankuni Uttaram day. Find the pictures of the utsavam attached below.",
+      "caption": "Vedupari Utsavam",
+      "captionTranslations": {
+        "ta": "வேடுபாரி உற்சவம்",
+        "kn": "ವೇಡುಪಾರಿ ಉತ್ಸವ",
+        "hi": "वेडुपारि उत्सवम्",
+        "te": "వేడుపఱి ఉత్సవం"
+      }
     }
   ],
   "resources": [

@@ -29,7 +29,14 @@
       "sourceAssetUuid": "70694b73-6184-4e1c-ad67-26d90de225b6",
       "sourceOriginalName": "108-6.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Appa Kuduthan",
+      "captionTranslations": {
+        "ta": "அப்பக்குடுத்தான்",
+        "kn": "ಅಪ್ಪಕ್ಕುಡುತ್ತಾನ್",
+        "hi": "अप्पक्कुडुत्तान्",
+        "te": "అప్పక్కుడుత్తాన్"
+      }
     }
   ],
   "resources": [

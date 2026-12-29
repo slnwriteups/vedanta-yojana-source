@@ -29,7 +29,14 @@
       "sourceAssetUuid": "06a21566-a57a-4da7-bcdb-d5efcc2d6ba7",
       "sourceOriginalName": "108-41.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Moovaragiya Oruvan",
+      "captionTranslations": {
+        "ta": "மூவராகிய ஒருவன்",
+        "kn": "ಮೂವರಾಗಿಯ ಒರುವನ್",
+        "hi": "मूवरागिय ओरुवन्",
+        "te": "మూవరాగియ ఒరువన్"
+      }
     },
     {
       "assetId": "tiruvahindrapuram-2",
@@ -37,7 +44,14 @@
       "sourceOriginalName": "108-41H.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Lord Hayagrīva",
+      "captionTranslations": {
+        "ta": "ஹயக்ரீவப் பெருமான்",
+        "kn": "ಹಯಗ್ರೀವ ಸ್ವಾಮಿ",
+        "hi": "हयग्रीव स्वामी",
+        "te": "హయగ్రీవ స్వామి"
+      }
     },
     {
       "assetId": "tiruvahindrapuram-3",
@@ -45,7 +59,14 @@
       "sourceOriginalName": "Hayagreeva Stotram.png",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Hayagrīva Stotram",
+      "captionTranslations": {
+        "ta": "ஹயக்ரீவ ஸ்தோத்திரம்",
+        "kn": "ಹಯಗ್ರೀವ ಸ್ತೋತ್ರಂ",
+        "hi": "हयग्रीव स्तोत्रम्",
+        "te": "హయగ్రీవ స్తోత్రం"
+      }
     },
     {
       "assetId": "tiruvahindrapuram-4",
@@ -54,7 +75,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "The idol of Lakshmī Hayagrīva that was handed to Svāmi Deshikan"
+      "placementAnchor": "The idol of Lakshmī Hayagrīva that was handed to Svāmi Deshikan",
+      "caption": "The idol of Lakshmī Hayagrīva that was handed to Svāmi Deshikan",
+      "captionTranslations": {
+        "ta": "ஸ்வாமி தேசிகனிடம் அளிக்கப்பட்ட லக்ஷ்மி ஹயக்ரீவரின் விக்ரகம்",
+        "kn": "ಸ್ವಾಮಿ ದೇಶಿಕನ್‌ಗೆ ನೀಡಲಾದ ಲಕ್ಷ್ಮಿ ಹಯಗ್ರೀವರ ವಿಗ್ರಹ",
+        "hi": "स्वामी देशिकन् को दी गई लक्ष्मी हयग्रीवर की मूर्ति",
+        "te": "స్వామి దేశికన్‌కు అందజేయబడిన లక్ష్మీ హయగ్రీవుని విగ్రహం"
+      }
     }
   ],
   "resources": [

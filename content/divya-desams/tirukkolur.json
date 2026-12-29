@@ -29,7 +29,14 @@
       "sourceAssetUuid": "619f24af-e266-4e61-9760-d15f2167e32c",
       "sourceOriginalName": "108-85.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Vaithamanidhi Perumāl",
+      "captionTranslations": {
+        "ta": "வைத்தமாநிதி பெருமாள்",
+        "kn": "ವೈತಮಾನಿಧಿ ಪೆರುಮಾಳ್",
+        "hi": "वैतमानिधि पेरुमाल",
+        "te": "వైత్తమానిధి పెరుమాళ్"
+      }
     }
   ],
   "resources": [

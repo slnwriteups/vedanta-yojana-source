@@ -41,14 +41,28 @@
       "sourceAssetUuid": "f56fe075-2721-4ebe-b6ef-f2a057cd0f06",
       "sourceOriginalName": "108-36.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Pallikonda Raṅganāthar",
+      "captionTranslations": {
+        "ta": "பள்ளிகொண்ட ரங்கநாதர்",
+        "kn": "ಪಳ್ಳಿಕೊಂಡ ರಂಗನಾಥರ್",
+        "hi": "पळ्ळिकोंड रंगनाथर",
+        "te": "పళ్లికొండ రంగనాథర్"
+      }
     },
     {
       "assetId": "tiruttetriambalam-tirumanikoodam-2",
       "sourceAssetUuid": "c7a8e2a5-43be-44d1-86ab-6fafbba18ba4",
       "sourceOriginalName": "108-37.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Varadarajan",
+      "captionTranslations": {
+        "ta": "வரதராஜன்",
+        "kn": "ವರದರಾಜನ್",
+        "hi": "वरदराजन्",
+        "te": "వరదరాజన్"
+      }
     }
   ],
   "resources": [

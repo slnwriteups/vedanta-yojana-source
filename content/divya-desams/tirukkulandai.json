@@ -29,7 +29,14 @@
       "sourceAssetUuid": "0b23e413-f5b0-4cb2-a93f-2316567c5839",
       "sourceOriginalName": "108-84.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Mayakoothan",
+      "captionTranslations": {
+        "ta": "மாயக்கூத்தன்",
+        "kn": "ಮಾಯಕ್ಕೂತ್ತನ್",
+        "hi": "मायक्कूथन",
+        "te": "మాయక్కూత్తన్"
+      }
     }
   ],
   "resources": [

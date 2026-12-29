@@ -70,6 +70,7 @@ for (const file of files) {
     if (t) texts.push(...strings(t));
     for (const p of r.parts ?? []) if (p.translations?.[lang]) texts.push(p.translations[lang].title);
     for (const img of r.images ?? []) if (img.placementAnchorTranslations?.[lang]) texts.push(img.placementAnchorTranslations[lang]);
+    for (const img of r.images ?? []) if (img.captionTranslations?.[lang]) texts.push(img.captionTranslations[lang]);
     if (!texts.length) continue;
     for (const text of texts) for (const f of scriptFindings(text, lang)) results.push({ file, lang, finding: f });
     if (typeof r.body === "string" && typeof t?.body === "string") {

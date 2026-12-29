@@ -1,11 +1,12 @@
 import { useRef, useState } from "react";
-import { Animated, Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from "react-native";
+import { Animated, Pressable, StyleSheet, Text, View, type DimensionValue } from "react-native";
+import { captionFor } from "../../content-lib/inline-images.ts";
 import type { MobileImageEntry } from "../../content-lib/mobile-content.ts";
 import { imagesByUuid } from "../content-lib/image-manifest.generated.ts";
-import { useTheme } from "../theme";
+import { spacing, typography, useTheme } from "../theme";
 import { useLanguage } from "../language-context.ts";
 import { translateUi } from "../ui-strings.ts";
-import { ImageViewerModal } from "./ImageViewerModal";
+import { ImageViewerModal, type ViewerImage } from "./ImageViewerModal";
 
 /**
  * Phase 6B/6C -- resolves images[] the same way the web app's
@@ -35,19 +36,29 @@ import { ImageViewerModal } from "./ImageViewerModal";
  */
 export type ImageAsset = number | { uri: string };
 
+/** A Divya Desam's pictures, resolved for the full-screen viewer; one with no matching file is dropped, as in the page itself. */
+export function toViewerImages(images: MobileImageEntry[], language: string | null): ViewerImage[] {
+  return images.flatMap((image) => {
+    const asset = imagesByUuid[image.sourceAssetUuid.toLowerCase()];
+    return asset !== undefined ? [{ id: image.assetId, asset, caption: captionFor(image, language), label: image.alt }] : [];
+  });
+}
+
 export function FadeInImage({
   asset,
   label,
-  size,
-  frameStyle,
+  caption = null,
+  width,
+  aspectRatio = 1,
   fill = false,
   onPress,
 }: {
   asset: ImageAsset;
   label: string | null;
-  size?: number;
-  /** Sizes the frame instead of `size` (feature layout: a width plus an aspectRatio). */
-  frameStyle?: StyleProp<ViewStyle>;
+  /** What the picture shows, printed under it. */
+  caption?: string | null;
+  width: DimensionValue;
+  aspectRatio?: number;
   /** Fill the frame ("cover") instead of showing the whole image ("contain"). */
   fill?: boolean;
   onPress: () => void;
@@ -57,33 +68,48 @@ export function FadeInImage({
   const opacity = useRef(new Animated.Value(0)).current;
 
   return (
-    <Pressable
-      onPress={onPress}
-      accessibilityRole="imagebutton"
-      accessibilityLabel={label ?? translateUi("viewImageFullScreen", language)}
-      style={[styles.thumbWrap, size !== undefined ? { width: size, height: size } : null, frameStyle, { backgroundColor: theme.colors.border }]}
-    >
-      <Animated.Image
-        source={asset}
-        accessibilityLabel={label ?? undefined}
-        style={[styles.thumb, { opacity, borderRadius: theme.scheme === "dark" ? 10 : 10 }]}
-        resizeMode={fill ? "cover" : "contain"}
-        onLoad={() => {
-          Animated.timing(opacity, { toValue: 1, duration: 200, useNativeDriver: true }).start();
-        }}
-      />
-    </Pressable>
+    <View style={{ width }}>
+      <Pressable
+        onPress={onPress}
+        accessibilityRole="imagebutton"
+        accessibilityLabel={caption ?? label ?? translateUi("viewImageFullScreen", language)}
+        style={[styles.thumbWrap, { aspectRatio, backgroundColor: theme.colors.border }]}
+      >
+        <Animated.Image
+          source={asset}
+          accessibilityLabel={label ?? undefined}
+          style={[styles.thumb, { opacity, borderRadius: theme.scheme === "dark" ? 10 : 10 }]}
+          resizeMode={fill ? "cover" : "contain"}
+          onLoad={() => {
+            Animated.timing(opacity, { toValue: 1, duration: 200, useNativeDriver: true }).start();
+          }}
+        />
+      </Pressable>
+      {/* Hidden from screen readers: the picture button above already reads it out. */}
+      {caption ? (
+        <Text
+          style={[styles.caption, { color: theme.colors.muted }]}
+          accessibilityElementsHidden
+          importantForAccessibility="no"
+        >
+          {caption}
+        </Text>
+      ) : null}
+    </View>
   );
 }
 
 export function ContentImage({
   images,
   resolveLocalUri,
+  gallery,
   feature = false,
 }: {
   images: MobileImageEntry[];
   /** When set, resolves each image's local file:// URI (a downloaded book's chapter images) instead of the default Metro imagesByUuid lookup (Divya Desam images). Unset for every existing caller -- behavior there is completely unchanged. */
   resolveLocalUri?: (sourceAssetUuid: string) => string | null;
+  /** All of the page's pictures, to swipe between in the full-screen viewer. Unset: the viewer shows only the tapped picture. */
+  gallery?: ViewerImage[];
   /**
    * Lead with the first image large (a record's top images, same as the
    * website): one image across the full width at 4:3; two side by side at
@@ -92,7 +118,8 @@ export function ContentImage({
    */
   feature?: boolean;
 }) {
-  const [viewerAsset, setViewerAsset] = useState<{ asset: ImageAsset; label: string | null } | null>(null);
+  const { language } = useLanguage();
+  const [viewer, setViewer] = useState<{ images: ViewerImage[]; index: number } | null>(null);
 
   const resolved = images.flatMap((image) => {
     const asset: ImageAsset | undefined = resolveLocalUri
@@ -114,29 +141,35 @@ export function ContentImage({
             key={image.assetId}
             asset={asset}
             label={image.alt}
+            caption={captionFor(image, language)}
             {...(feature
-              ? {
-                  frameStyle:
-                    resolved.length === 2 ? styles.featurePair : index === 0 ? styles.featureLead : styles.featureRest,
-                  fill: true,
-                }
-              : { size: IMAGE_SIZE })}
-            onPress={() => setViewerAsset({ asset, label: image.alt })}
+              ? { ...(resolved.length === 2 ? FEATURE_PAIR : index === 0 ? FEATURE_LEAD : FEATURE_REST), fill: true }
+              : { width: IMAGE_SIZE })}
+            onPress={() =>
+              setViewer(
+                gallery
+                  ? { images: gallery, index: gallery.findIndex(({ id }) => id === image.assetId) }
+                  : { images: [{ id: image.assetId, asset, caption: captionFor(image, language), label: image.alt }], index: 0 }
+              )
+            }
           />
         ))}
       </View>
 
       <ImageViewerModal
-        visible={viewerAsset !== null}
-        asset={viewerAsset?.asset ?? null}
-        label={viewerAsset?.label}
-        onClose={() => setViewerAsset(null)}
+        images={viewer?.images ?? null}
+        initialIndex={viewer?.index ?? 0}
+        onClose={() => setViewer(null)}
       />
     </View>
   );
 }
 
 export const IMAGE_SIZE = 140;
+
+const FEATURE_LEAD = { width: "100%", aspectRatio: 4 / 3 } as const;
+const FEATURE_REST = { width: "48.5%", aspectRatio: 1 } as const;
+const FEATURE_PAIR = { width: "48.5%", aspectRatio: 4 / 3 } as const;
 
 const styles = StyleSheet.create({
   section: {
@@ -147,19 +180,13 @@ const styles = StyleSheet.create({
     flexWrap: "wrap",
     gap: 8,
   },
-  featureLead: {
-    width: "100%",
-    aspectRatio: 4 / 3,
-  },
-  featureRest: {
-    width: "48.5%",
-    aspectRatio: 1,
-  },
-  featurePair: {
-    width: "48.5%",
-    aspectRatio: 4 / 3,
+  caption: {
+    marginTop: spacing.xs,
+    fontSize: typography.small,
+    textAlign: "center",
   },
   thumbWrap: {
+    width: "100%",
     borderRadius: 10,
     overflow: "hidden",
   },

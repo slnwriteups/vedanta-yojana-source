@@ -29,7 +29,14 @@
       "sourceAssetUuid": "e9bea576-f3bf-4fc2-a07d-8b8e1a5a8661",
       "sourceOriginalName": "108-38.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Annan Perumāl",
+      "captionTranslations": {
+        "ta": "அண்ணன் பெருமாள்",
+        "kn": "ಅಣ್ಣನ್ ಪೆರುಮಾಳ್",
+        "hi": "अण्णन् पेरुमाल",
+        "te": "అణ్ణన్ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

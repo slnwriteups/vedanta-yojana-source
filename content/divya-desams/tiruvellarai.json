@@ -29,7 +29,14 @@
       "sourceAssetUuid": "fa88f1b8-3368-492d-b95d-fbc845b413dc",
       "sourceOriginalName": "108-4.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Pundarikaksha Perumāl",
+      "captionTranslations": {
+        "ta": "புண்டரீகாக்ஷ பெருமாள்",
+        "kn": "ಪುಂಡರೀಕಾಕ್ಷ ಪೆರುಮಾಳ್",
+        "hi": "पुंडरीकाक्ष पेरुमाल",
+        "te": "పుండరీకాక్ష పెరుమాళ్"
+      }
     }
   ],
   "resources": [

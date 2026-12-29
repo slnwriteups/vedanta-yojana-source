@@ -41,6 +41,14 @@ export function anchorFor(
   return (language && image.placementAnchorTranslations?.[language]) || image.placementAnchor || null;
 }
 
+/** What an image shows, in `language` when translated, otherwise in English; null for an image with no caption. */
+export function captionFor(
+  image: { caption?: string | null; captionTranslations?: Partial<Record<string, string>> | null },
+  language: string | null
+): string | null {
+  return (language && image.captionTranslations?.[language]) || image.caption || null;
+}
+
 export function placeInlineImages<
   T extends { placementAnchor?: string | null; placementAnchorTranslations?: Partial<Record<string, string>> | null },
 >(paragraphs: string[], images: T[], language: string | null = null): InlineImagePlacement<T> {

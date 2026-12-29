@@ -29,7 +29,14 @@
       "sourceAssetUuid": "d7dd6f62-4cdc-4227-81d2-80fce7dea432",
       "sourceOriginalName": "108-72.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Mayapiran",
+      "captionTranslations": {
+        "ta": "மாயப்பிரான்",
+        "kn": "ಮಾಯಪ್ಪಿರಾನ್",
+        "hi": "मायप्पिरान्",
+        "te": "మాయప్పిరాన్"
+      }
     },
     {
       "assetId": "tirupuliyur-2",
@@ -37,7 +44,14 @@
       "sourceOriginalName": "108-72M.jpeg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Bhīma's mace",
+      "captionTranslations": {
+        "ta": "பீமனின் கதாயுதம்",
+        "kn": "ಭೀಮನ ಗದೆ",
+        "hi": "भीम की गदा",
+        "te": "భీముని గద"
+      }
     }
   ],
   "resources": [

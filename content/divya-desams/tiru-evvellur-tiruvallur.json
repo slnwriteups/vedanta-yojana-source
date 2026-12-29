@@ -29,7 +29,14 @@
       "sourceAssetUuid": "a86d7ee3-64ec-4966-b6eb-c61bfced9e70",
       "sourceOriginalName": "108-59.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Veeraraghava Perumāl",
+      "captionTranslations": {
+        "ta": "வீரராகவ பெருமாள்",
+        "kn": "ವೀರರಾಘವ ಪೆರುಮಾಳ್",
+        "hi": "वीरराघव पेरुमाल",
+        "te": "వీరరాఘవ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

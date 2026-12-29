@@ -29,7 +29,14 @@
       "sourceAssetUuid": "eadac604-7ed7-447a-831b-55e3a1e7318d",
       "sourceOriginalName": "108-63.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sthalashayana Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்தலசயன பெருமாள்",
+        "kn": "ಸ್ಥಲಶಯನ ಪೆರುಮಾಳ್",
+        "hi": "स्थलशयन पेरुमाल",
+        "te": "స్థలశయన పెరుమాళ్"
+      }
     }
   ],
   "resources": [

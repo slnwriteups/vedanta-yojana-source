@@ -29,7 +29,14 @@
       "sourceAssetUuid": "fea05460-edcc-4c2d-8618-c881859a58ea",
       "sourceOriginalName": "108-66.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Uyyavantha Perumāl",
+      "captionTranslations": {
+        "ta": "உய்யவந்த பெருமாள்",
+        "kn": "ಉಯ್ಯವಂತ ಪೆರುಮಾಳ್",
+        "hi": "उय्यवंत पेरुमाल",
+        "te": "ఉయ్యవంద పెరుమాళ్"
+      }
     }
   ],
   "resources": [

@@ -29,7 +29,14 @@
       "sourceAssetUuid": "6c8a2289-d189-4a3f-867e-ad229fffd349",
       "sourceOriginalName": "108-31.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Hemarangar / Perarulaalan",
+      "captionTranslations": {
+        "ta": "ஹேமரங்கர் / பேரருளாளன்",
+        "kn": "ಹೇಮರಂಗರ್ / ಪೇರರುಳಾಳನ್",
+        "hi": "हेमरंगर / पेररुळाळन्",
+        "te": "హేమరంగర్ / పేరరుళాళన్"
+      }
     }
   ],
   "resources": [

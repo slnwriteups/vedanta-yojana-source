@@ -29,7 +29,14 @@
       "sourceAssetUuid": "141559bf-a973-4bec-a914-4342a190d434",
       "sourceOriginalName": "108-60.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Venkatakrishna Perumāl",
+      "captionTranslations": {
+        "ta": "வேங்கடகிருஷ்ண பெருமாள்",
+        "kn": "ವೆಂಕಟಕೃಷ್ಣ ಪೆರುಮಾಳ್",
+        "hi": "वेंकटकृष्ण पेरुमाल",
+        "te": "వేంకటకృష్ణ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

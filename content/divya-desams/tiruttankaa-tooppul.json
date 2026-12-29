@@ -28,7 +28,14 @@
       "sourceAssetUuid": "8addfcfc-51b2-4054-b6de-e75777b6e048",
       "sourceOriginalName": "108-45.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Deepaprakasar",
+      "captionTranslations": {
+        "ta": "தீபப்பிரகாசர்",
+        "kn": "ದೀಪಪ್ರಕಾಶರ್",
+        "hi": "दीपप्रकाशर",
+        "te": "దీపప్రకాశర్"
+      }
     },
     {
       "assetId": "tiruttankaa-tooppul-2",
@@ -36,7 +43,14 @@
       "sourceOriginalName": "Vedanta Desikan.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Svāmi Vedānta Deshikan",
+      "captionTranslations": {
+        "ta": "ஸ்வாமி வேதாந்த தேசிகன்",
+        "kn": "ಸ್ವಾಮಿ ವೇದಾಂತ ದೇಶಿಕನ್",
+        "hi": "स्वामी वेदांत देशिकन्",
+        "te": "స్వామి వేదాంత దేశికన్"
+      }
     }
   ],
   "resources": [

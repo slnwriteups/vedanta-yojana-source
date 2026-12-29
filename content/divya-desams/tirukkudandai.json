@@ -29,7 +29,14 @@
       "sourceAssetUuid": "0cbaecba-7c83-4dd6-a908-2bed1daac09e",
       "sourceOriginalName": "108-12.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Aravamudham Perumāl",
+      "captionTranslations": {
+        "ta": "ஆரவமுதம் பெருமாள்",
+        "kn": "ಆರವಮುಧಂ ಪೆರುಮಾಳ್",
+        "hi": "आरवमुधम् पेरुमाल",
+        "te": "ఆరావముదం పెరుమాళ్"
+      }
     }
   ],
   "resources": [

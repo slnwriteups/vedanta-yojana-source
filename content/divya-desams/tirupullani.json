@@ -29,14 +29,28 @@
       "sourceAssetUuid": "f9f9da3f-6e3b-409b-91ef-f18f0487c5d7",
       "sourceOriginalName": "108-94.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Ādi Jagannatha Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ ஆதி ஜகந்நாத பெருமாள்",
+        "kn": "ಶ್ರೀ ಆದಿ ಜಗನ್ನಾಥ ಪೆರುಮಾಳ್",
+        "hi": "श्री आदि जगन्नाथ पेरुमाल",
+        "te": "శ్రీ ఆది జగన్నాథ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tirupullani-2",
       "sourceAssetUuid": "73a7f041-6686-4660-a718-50dd329b3ad5",
       "sourceOriginalName": "108-94DSR.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Darbhashayana Rāmar",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ தர்ப்பசயன ராமர்",
+        "kn": "ಶ್ರೀ ದರ್ಭಶಯನ ರಾಮರ್",
+        "hi": "श्री दर्भशयन रामर",
+        "te": "శ్రీ దర్భశయన రామర్"
+      }
     }
   ],
   "resources": [

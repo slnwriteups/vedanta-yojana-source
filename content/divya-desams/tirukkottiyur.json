@@ -29,21 +29,42 @@
       "sourceAssetUuid": "8550d339-6acc-4312-b391-de69bab09493",
       "sourceOriginalName": "108-93.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sowmya Nārāyaṇa Perumāl",
+      "captionTranslations": {
+        "ta": "சௌம்ய நாராயண பெருமாள்",
+        "kn": "ಸೌಮ್ಯ ನಾರಾಯಣ ಪೆರುಮಾಳ್",
+        "hi": "सौम्य नारायण पेरुमाल",
+        "te": "సౌమ్య నారాయణ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tirukkottiyur-2",
       "sourceAssetUuid": "f161f44d-0406-4f6e-85f5-779eda6961fc",
       "sourceOriginalName": "108-93-2.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Perumāl in a standing posture",
+      "captionTranslations": {
+        "ta": "நின்ற திருக்கோலத்தில் பெருமாள்",
+        "kn": "ನಿಂತ ಭಂಗಿಯಲ್ಲಿ ಪೆರುಮಾಳ್",
+        "hi": "खड़ी मुद्रा में पेरुमाल",
+        "te": "నిలిచిన భంగిమలో పెరుమాళ్"
+      }
     },
     {
       "assetId": "tirukkottiyur-3",
       "sourceAssetUuid": "4e9236b3-500e-4146-b27a-fa2774fac598",
       "sourceOriginalName": "108-93-3.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Perumāl in a seated posture",
+      "captionTranslations": {
+        "ta": "அமர்ந்த திருக்கோலத்தில் பெருமாள்",
+        "kn": "ಕುಳಿತ ಭಂಗಿಯಲ್ಲಿ ಪೆರುಮಾಳ್",
+        "hi": "बैठी मुद्रा में पेरुमाल",
+        "te": "కూర్చున్న భంగిమలో పెరుమాళ్"
+      }
     },
     {
       "assetId": "tirukkottiyur-4",
@@ -51,7 +72,14 @@
       "sourceOriginalName": "108-93V.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Ashṭāṅga Vimānam with the arch from where Swāmy Rāmānujar performed mantropadesham",
+      "captionTranslations": {
+        "ta": "இராமானுஜர் மந்திரோபதேசம் செய்த வளைவுடன் கூடிய அஷ்டாங்க விமானம்",
+        "kn": "ರಾಮಾನುಜರು ಮಂತ್ರೋಪದೇಶ ಮಾಡಿದ ಕಮಾನಿನೊಂದಿಗೆ ಅಷ್ಟಾಂಗ ವಿಮಾನ",
+        "hi": "रामानुजर द्वारा मंत्रोपदेश किए गए मेहराब सहित अष्टांग विमान",
+        "te": "స్వామి రామానుజర్ మంత్రోపదేశం చేసిన తోరణంతో కూడిన అష్టాంగ విమానం"
+      }
     }
   ],
   "resources": [

@@ -28,14 +28,28 @@
       "sourceAssetUuid": "835b32a4-464c-4955-9838-a3f0bca79684",
       "sourceOriginalName": "NavaNarasimha.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Nava Narasimhas of Ahobilam",
+      "captionTranslations": {
+        "ta": "அஹோபிலத்தின் நவ நரசிம்மர்கள்",
+        "kn": "ಅಹೋಬಿಲದ ನವ ನರಸಿಂಹರು",
+        "hi": "अहोबिलम् के नव नरसिंह",
+        "te": "అహోబిలం నవ నరసింహులు"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-2",
       "sourceAssetUuid": "0caa13ee-28b6-4e31-9e35-5b90ae5d3f84",
       "sourceOriginalName": "Ahobilam.JPG",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Temples of Ahobilam",
+      "captionTranslations": {
+        "ta": "அஹோபிலத்தின் கோயில்கள்",
+        "kn": "ಅಹೋಬಿಲದ ದೇವಾಲಯಗಳು",
+        "hi": "अहोबिलम् के मंदिर",
+        "te": "అహోబిలం ఆలయాలు"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-3",
@@ -44,7 +58,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "1. Bhargava Narasimha Swāmy"
+      "placementAnchor": "1. Bhargava Narasimha Swāmy",
+      "caption": "Bhargava Narasimha Swāmy",
+      "captionTranslations": {
+        "ta": "பார்கவ நரசிம்ம சுவாமி",
+        "kn": "ಭಾರ್ಗವ ನರಸಿಂಹ ಸ್ವಾಮಿ",
+        "hi": "भार्गव नरसिंह स्वामी",
+        "te": "భార్గవ నరసింహ స్వామి"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-4",
@@ -53,7 +74,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "2. Yogananda Narasimha Swāmy"
+      "placementAnchor": "2. Yogananda Narasimha Swāmy",
+      "caption": "Yogananda Narasimha Swāmy",
+      "captionTranslations": {
+        "ta": "யோகானந்த நரசிம்ம சுவாமி",
+        "kn": "ಯೋಗಾನಂದ ನರಸಿಂಹ ಸ್ವಾಮಿ",
+        "hi": "योगानंद नरसिंह स्वामी",
+        "te": "యోగానంద నరసింహ స్వామి"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-5",
@@ -62,7 +90,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "3. Chatravata Narasimha Swāmy"
+      "placementAnchor": "3. Chatravata Narasimha Swāmy",
+      "caption": "Chatravata Narasimha Swāmy",
+      "captionTranslations": {
+        "ta": "சத்ரவட நரசிம்ம சுவாமி",
+        "kn": "ಛತ್ರವಟ ನರಸಿಂಹ ಸ್ವಾಮಿ",
+        "hi": "छत्रवट नरसिंह स्वामी",
+        "te": "ఛత్రవట నరసింహ స్వామి"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-6",
@@ -71,7 +106,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "4. Ahobila Narasimha Swāmy"
+      "placementAnchor": "4. Ahobila Narasimha Swāmy",
+      "caption": "Ahobila Narasimha Swāmy",
+      "captionTranslations": {
+        "ta": "அஹோபில நரசிம்ம சுவாமி",
+        "kn": "ಅಹೋಬಿಲ ನರಸಿಂಹ ಸ್ವಾಮಿ",
+        "hi": "अहोबिल नरसिंह स्वामी",
+        "te": "అహోబిల నరసింహ స్వామి"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-7",
@@ -80,7 +122,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "5. Krodakara (Varāha) Narasimha Swāmy"
+      "placementAnchor": "5. Krodakara (Varāha) Narasimha Swāmy",
+      "caption": "Krodakara (Varāha) Narasimha Swāmy",
+      "captionTranslations": {
+        "ta": "க்ரோடாகார (வராக) நரசிம்ம சுவாமி",
+        "kn": "ಕ್ರೋಡಾಕಾರ (ವರಾಹ) ನರಸಿಂಹ ಸ್ವಾಮಿ",
+        "hi": "क्रोडाकार (वराह) नरसिंह स्वामी",
+        "te": "క్రోడాకార (వరాహ) నరసింహ స్వామి"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-8",
@@ -89,7 +138,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "6. Karanja Narasimha Swāmy"
+      "placementAnchor": "6. Karanja Narasimha Swāmy",
+      "caption": "Karanja Narasimha Swāmy",
+      "captionTranslations": {
+        "ta": "கரஞ்ச நரசிம்ம சுவாமி",
+        "kn": "ಕರಂಜ ನರಸಿಂಹ ಸ್ವಾಮಿ",
+        "hi": "करंज नरसिंह स्वामी",
+        "te": "కరంజ నరసింహ స్వామి"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-9",
@@ -98,7 +154,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "7. Malola Narasimha Swāmy"
+      "placementAnchor": "7. Malola Narasimha Swāmy",
+      "caption": "Malola Narasimha Swāmy",
+      "captionTranslations": {
+        "ta": "மலோல நரசிம்ம சுவாமி",
+        "kn": "ಮಲೋಲ ನರಸಿಂಹ ಸ್ವಾಮಿ",
+        "hi": "मलोल नरसिंह स्वामी",
+        "te": "మాలోల నరసింహ స్వామి"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-10",
@@ -107,7 +170,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "7. Malola Narasimha Swāmy"
+      "placementAnchor": "7. Malola Narasimha Swāmy",
+      "caption": "Malola Narasimha Swāmy",
+      "captionTranslations": {
+        "ta": "மலோல நரசிம்ம சுவாமி",
+        "kn": "ಮಲೋಲ ನರಸಿಂಹ ಸ್ವಾಮಿ",
+        "hi": "मलोल नरसिंह स्वामी",
+        "te": "మాలోల నరసింహ స్వామి"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-11",
@@ -116,7 +186,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "8. Jwala Narasimha Swāmy"
+      "placementAnchor": "8. Jwala Narasimha Swāmy",
+      "caption": "Jwala Narasimha Swāmy",
+      "captionTranslations": {
+        "ta": "ஜ்வாலா நரசிம்ம சுவாமி",
+        "kn": "ಜ್ವಾಲಾ ನರಸಿಂಹ ಸ್ವಾಮಿ",
+        "hi": "ज्वाला नरसिंह स्वामी",
+        "te": "జ్వాలా నరసింహ స్వామి"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-12",
@@ -125,7 +202,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "9. Pavana Narasimha Swāmy"
+      "placementAnchor": "9. Pavana Narasimha Swāmy",
+      "caption": "Pavana Narasimha Swāmy",
+      "captionTranslations": {
+        "ta": "பவன நரசிம்ம சுவாமி",
+        "kn": "ಪಾವನ ನರಸಿಂಹ ಸ್ವಾಮಿ",
+        "hi": "पावन नरसिंह स्वामी",
+        "te": "పావన నరసింహ స్వామి"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-13",
@@ -134,7 +218,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Ugra Sthambham"
+      "placementAnchor": "Ugra Sthambham",
+      "caption": "Ugra Sthambham",
+      "captionTranslations": {
+        "ta": "உக்ர ஸ்தம்பம்",
+        "kn": "ಉಗ್ರ ಸ್ತಂಭ",
+        "hi": "उग्र स्तंभ",
+        "te": "ఉగ్ర స్తంభం"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-14",
@@ -143,14 +234,28 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Ugra Sthambham"
+      "placementAnchor": "Ugra Sthambham",
+      "caption": "Ugra Sthambham",
+      "captionTranslations": {
+        "ta": "உக்ர ஸ்தம்பம்",
+        "kn": "ಉಗ್ರ ಸ್ತಂಭ",
+        "hi": "उग्र स्तंभ",
+        "te": "ఉగ్ర స్తంభం"
+      }
     },
     {
       "assetId": "singavelkundram-ahobilam-book-16",
       "sourceAssetUuid": "8b4a495c-8a51-409f-b8e4-280278ab828d",
       "sourceOriginalName": "108-divyadesam-book-page327-img271.png (synthetic name -- the source PDF has no embedded per-image filename)",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Prahlādavardhan",
+      "captionTranslations": {
+        "ta": "பிரஹலாதவரதன்",
+        "kn": "ಪ್ರಹ್ಲಾದವರದನ್",
+        "hi": "प्रह्लादवरदन्",
+        "te": "ప్రహ్లాదవర్ధన్"
+      }
     }
   ],
   "resources": [

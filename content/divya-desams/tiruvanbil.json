@@ -29,7 +29,14 @@
       "sourceAssetUuid": "10a7dcd6-19ea-4671-a072-d03c1b66c662",
       "sourceOriginalName": "108-5.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Vadivazhagiya Nambi",
+      "captionTranslations": {
+        "ta": "வடிவழகிய நம்பி",
+        "kn": "ವಡಿವೞಗಿಯ ನಂಬಿ",
+        "hi": "वडिवऴगिय नंबि",
+        "te": "వడివళగియ నంబి"
+      }
     }
   ],
   "resources": [

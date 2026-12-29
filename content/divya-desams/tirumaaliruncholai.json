@@ -29,7 +29,14 @@
       "sourceAssetUuid": "e6cee936-3612-48ee-908f-92981f5b72e6",
       "sourceOriginalName": "108-91.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Kallazhagar / Sundararaja Perumāl",
+      "captionTranslations": {
+        "ta": "கள்ளழகர் / சுந்தரராஜ பெருமாள்",
+        "kn": "ಕಳ್ಳೞಗರ್ / ಸುಂದರರಾಜ ಪೆರುಮಾಳ್",
+        "hi": "कळ्ळऴगर / सुंदरराज पेरुमाल",
+        "te": "కళ్ళళగర్ / సుందరరాజ పెరుమాళ్"
+      }
     },
     {
       "assetId": "tirumaaliruncholai-2",
@@ -37,7 +44,14 @@
       "sourceOriginalName": "108-91N.jpg",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Thotti Tirumañjanam",
+      "captionTranslations": {
+        "ta": "தொட்டி திருமஞ்சனம்",
+        "kn": "ತೊಟ್ಟಿ ತಿರುಮಂಜನಂ",
+        "hi": "थोट्टि तिरुमंजनम्",
+        "te": "తొట్టి తిరుమంజనం"
+      }
     },
     {
       "assetId": "tirumaaliruncholai-3",
@@ -46,7 +60,14 @@
       "alt": null,
       "altStatus": "needs-review",
       "placement": "after-sthala-puranam",
-      "placementAnchor": "Gangalam"
+      "placementAnchor": "Gangalam",
+      "caption": "Gangalam",
+      "captionTranslations": {
+        "ta": "கங்காளம்",
+        "kn": "ಗಂಗಾಳಂ",
+        "hi": "गंगाळम्",
+        "te": "గంగాళం"
+      }
     }
   ],
   "resources": [

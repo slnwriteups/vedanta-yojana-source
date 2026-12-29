@@ -29,7 +29,14 @@
       "sourceAssetUuid": "7ff08df4-86aa-44f3-9f79-0559a7aa9b76",
       "sourceOriginalName": "108-8.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Vayyum Katha Perumāl / Sri Jagath Rakshaka Perumāl",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ வையும் காத்த பெருமாள் / ஸ்ரீ ஜகத் ரக்ஷக பெருமாள்",
+        "kn": "ಶ್ರೀ ವೈಯುಂ ಕಾಥ ಪೆರುಮಾಳ್ / ಶ್ರೀ ಜಗತ್ ರಕ್ಷಕ ಪೆರುಮಾಳ್",
+        "hi": "श्री वैयुम् काथ पेरुमाल / श्री जगत् रक्षक पेरुमाल",
+        "te": "శ్రీ వైయుం కాత్త పెరుమాళ్ / శ్రీ జగత్ రక్షక పెరుమాళ్"
+      }
     }
   ],
   "resources": [

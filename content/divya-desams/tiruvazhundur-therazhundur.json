@@ -29,7 +29,14 @@
       "sourceAssetUuid": "4e73ddf8-6ad1-4a70-ab49-c8fc98c29a77",
       "sourceOriginalName": "108-23.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Aamaruviyappan",
+      "captionTranslations": {
+        "ta": "ஆமருவியப்பன்",
+        "kn": "ಆಮರುವಿಯಪ್ಪನ್",
+        "hi": "आमरुवियप्पन्",
+        "te": "ఆమరువియప్పన్"
+      }
     }
   ],
   "resources": [

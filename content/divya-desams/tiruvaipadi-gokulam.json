@@ -29,7 +29,14 @@
       "sourceAssetUuid": "6d8ba091-0ac6-40f0-9e28-682c87da15d6",
       "sourceOriginalName": "108-103.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Sri Nand Yashodha Bhavan",
+      "captionTranslations": {
+        "ta": "ஸ்ரீ நந்த யசோதா பவனம்",
+        "kn": "ಶ್ರೀ ನಂದ ಯಶೋದಾ ಭವನ",
+        "hi": "श्री नंद यशोदा भवन",
+        "te": "శ్రీ నంద యశోదా భవనం"
+      }
     },
     {
       "assetId": "tiruvaipadi-gokulam-2",
@@ -37,7 +44,14 @@
       "sourceOriginalName": "108-103R.png",
       "alt": null,
       "altStatus": "needs-review",
-      "placement": "after-sthala-puranam"
+      "placement": "after-sthala-puranam",
+      "caption": "Rāman Reti",
+      "captionTranslations": {
+        "ta": "ராமன் ரேதி",
+        "kn": "ರಾಮನ್ ರೇತಿ",
+        "hi": "रामन रेती",
+        "te": "రామన్ రేతి"
+      }
     }
   ],
   "resources": [

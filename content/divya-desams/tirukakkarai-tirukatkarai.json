@@ -28,7 +28,14 @@
       "sourceAssetUuid": "bf484780-f6a6-4517-b3de-9e47dee2d7f9",
       "sourceOriginalName": "108-67.webp",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Katkaraiyappan Perumāl",
+      "captionTranslations": {
+        "ta": "கட்கரையப்பன் பெருமாள்",
+        "kn": "ಕಟ್ಕರೈಯಪ್ಪನ್ ಪೆರುಮಾಳ್",
+        "hi": "कट्करैयप्पन् पेरुमाल",
+        "te": "కట్కరైయప్పన్ పెరుమాళ్"
+      }
     }
   ],
   "resources": [

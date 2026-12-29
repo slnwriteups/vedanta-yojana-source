@@ -98,6 +98,8 @@ export const MobileImageEntrySchema = z.object({
   placement: ImagePlacementSchema.optional(),
   placementAnchor: z.string().min(1).optional(),
   placementAnchorTranslations: translationsSchemaFor(z.string().min(1)).optional(),
+  caption: z.string().min(1).optional(),
+  captionTranslations: translationsSchemaFor(z.string().min(1)).optional(),
 });
 export type MobileImageEntry = z.infer<typeof MobileImageEntrySchema>;
 

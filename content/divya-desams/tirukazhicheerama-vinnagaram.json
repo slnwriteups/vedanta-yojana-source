@@ -29,7 +29,14 @@
       "sourceAssetUuid": "37f98544-fa5c-4642-9f5a-32c9fe8bcca9",
       "sourceOriginalName": "108-28.jpg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Trivikramar",
+      "captionTranslations": {
+        "ta": "திரிவிக்ரமர்",
+        "kn": "ತ್ರಿವಿಕ್ರಮರ್",
+        "hi": "त्रिविक्रमर",
+        "te": "త్రివిక్రమర్"
+      }
     }
   ],
   "resources": [

@@ -28,7 +28,14 @@
       "sourceAssetUuid": "39108525-fd8a-43f0-b9f7-00db6997d3a8",
       "sourceOriginalName": "108-56.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Vaikuntha Nathan",
+      "captionTranslations": {
+        "ta": "வைகுண்ட நாதன்",
+        "kn": "ವೈಕುಂಠ ನಾಥನ್",
+        "hi": "वैकुंठ नाथन्",
+        "te": "వైకుంఠనాథన్"
+      }
     }
   ],
   "resources": [

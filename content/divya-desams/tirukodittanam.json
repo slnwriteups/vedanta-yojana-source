@@ -29,7 +29,14 @@
       "sourceAssetUuid": "1adee969-6c44-4ef2-83fd-ee0fd55ad778",
       "sourceOriginalName": "108-70.png",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Adbutha Nārāyaṇan",
+      "captionTranslations": {
+        "ta": "அத்புத நாராயணன்",
+        "kn": "ಅದ್ಭುತ ನಾರಾಯಣನ್",
+        "hi": "अद्भुत नारायणन्",
+        "te": "అద్భుత నారాయణన్"
+      }
     }
   ],
   "resources": [

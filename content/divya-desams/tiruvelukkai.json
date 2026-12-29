@@ -28,7 +28,14 @@
       "sourceAssetUuid": "28c6ad0d-7bd2-49b8-943a-671f914cd47b",
       "sourceOriginalName": "108-46.jpeg",
       "alt": null,
-      "altStatus": "needs-review"
+      "altStatus": "needs-review",
+      "caption": "Azhagiyasinga Perumāl",
+      "captionTranslations": {
+        "ta": "அழகியசிங்க பெருமாள்",
+        "kn": "ಅೞಗಿಯಸಿಂಗ ಪೆರುಮಾಳ್",
+        "hi": "अऴगियसिंग पेरुमाल",
+        "te": "అళగియసింగ పెరుమాళ్"
+      }
     }
   ],
   "resources": [
