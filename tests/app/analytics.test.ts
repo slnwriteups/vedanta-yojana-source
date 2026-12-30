@@ -163,6 +163,26 @@ test("the analytics Worker records no identifier and cannot break the request it
   assert.ok(source.includes("return fetch(request);"));
 });
 
+test("automated traffic is tagged from the network and the page's own report, storing only the tag", () => {
+  const worker = read("cloudflare/request-analytics/worker.js");
+  const code = worker.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "");
+  // The network number decides the tag and is never written itself.
+  assert.ok(code.includes("DATA_CENTRE_ASNS.has(Number(cf.asn))"));
+  assert.ok(!/blobs:[^\]]*asn/.test(code), "the network number must not be stored");
+  // Networks that carry iCloud Private Relay and WARP readers are not data centres.
+  for (const asn of [13335, 20940, 16625, 36183, 54113]) {
+    assert.ok(!new RegExp(`\\b${asn}\\b`).test(code), `AS${asn} carries readers`);
+  }
+  // Every row kind carries the tag in blob10.
+  assert.equal((code.match(/, bot\]|\bbot,\s*\]/g) || []).length, 3);
+  assert.ok(code.includes('geo.region, "", "", "", "", automation(request, url)]'));
+
+  // The page sends only the answer; the browser's name stays in the browser.
+  const ping = read("components/SitePing.tsx").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "");
+  assert.ok(ping.includes('automated() ? "&a=1" : ""'));
+  assert.ok(!/sendBeacon[^;]*userAgent/.test(ping), "the browser's name must not be sent");
+});
+
 test("the analytics Worker is scoped to the app's two manifests, not the whole site", () => {
   const worker = read("cloudflare/request-analytics/worker.js");
   const config = read("cloudflare/request-analytics/wrangler.toml");
