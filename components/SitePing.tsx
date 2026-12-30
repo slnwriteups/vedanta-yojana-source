@@ -48,6 +48,21 @@ function sourceHost(): string {
 }
 
 /**
+ * Whether this page is being run by a machine rather than read: a browser
+ * driven by automation (it says so in `navigator.webdriver`) or one whose
+ * own name declares a crawler or headless browser. Checked here so that
+ * only the answer, `a=1`, is sent; the browser's name never leaves it.
+ */
+function automated(): boolean {
+  try {
+    if (navigator.webdriver) return true;
+    return /bot|crawl|spider|slurp|headless|lighthouse|preview|phantom|puppeteer|playwright|selenium/i.test(navigator.userAgent);
+  } catch {
+    return false;
+  }
+}
+
+/**
  * How far down the page the reader has been, as a percentage, counting
  * the bottom of the viewport. A page shorter than the window counts as
  * fully read, because there was nothing further to reach.
@@ -112,7 +127,7 @@ export function SitePing() {
       try {
         const bucket = depthBucket(Math.max(depth.current, readDepth()));
         navigator.sendBeacon?.(
-          `${PING_PATH}?t=d&p=${encodeURIComponent(depthPage.current)}&d=${bucket}`,
+          `${PING_PATH}?t=d&p=${encodeURIComponent(depthPage.current)}&d=${bucket}${automated() ? "&a=1" : ""}`,
         );
       } catch {
         // Measurement must never be able to break the page it measures.
@@ -157,7 +172,8 @@ export function SitePing() {
       const query = visit ? `v=1&s=${encodeURIComponent(sourceHost())}` : "v=0";
       const page = `&p=${encodeURIComponent(pathname)}&l=${language ?? "en"}`;
       const hop = from ? `&f=${encodeURIComponent(from)}` : "";
-      navigator.sendBeacon?.(`${PING_PATH}?${query}${page}${hop}`);
+      const auto = automated() ? "&a=1" : "";
+      navigator.sendBeacon?.(`${PING_PATH}?${query}${page}${hop}${auto}`);
     } catch {
       // Measurement must never be able to break the page it measures.
     }

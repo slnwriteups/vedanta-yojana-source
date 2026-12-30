@@ -102,6 +102,54 @@ function geography(request) {
 }
 
 /**
+ * Networks that are data centres and clouds rather than homes, offices or
+ * phone carriers, by Cloudflare's autonomous-system number for the
+ * connection. Search-engine and social crawlers (Googlebot, Bingbot,
+ * Meta's and Apple's), uptime checkers, scrapers and CI runners all arrive
+ * from these; readers almost never do. Deliberately absent: Cloudflare,
+ * Akamai and Fastly, whose networks carry iCloud Private Relay and WARP
+ * users, and every consumer ISP and mobile carrier.
+ */
+const DATA_CENTRE_ASNS = new Set([
+  8075, 8068, // Microsoft (Azure, Bingbot, GitHub Actions runners)
+  15169, 19527, 396982, // Google (Googlebot, Google Cloud)
+  16509, 14618, // Amazon Web Services
+  32934, // Meta (link previews and crawlers)
+  714, // Apple (Applebot)
+  31898, // Oracle Cloud
+  36351, // IBM Cloud
+  14061, // DigitalOcean
+  16276, // OVHcloud
+  24940, // Hetzner
+  63949, // Akamai Connected Cloud (Linode)
+  20473, // Vultr
+  51167, // Contabo
+  12876, // Scaleway
+  60781, // Leaseweb
+  9009, // M247
+  45102, 37963, // Alibaba Cloud
+  132203, 45090, // Tencent Cloud
+  136907, // Huawei Cloud
+]);
+
+/**
+ * Whether a row is automated traffic rather than a reader, recorded as a
+ * tag and never as the evidence behind it: "dc" when the connection comes
+ * from a data-centre network (above), "auto" when the website's own page
+ * found itself running in an automated or self-declared crawler browser
+ * (it sends `a=1`; the browser's details never leave it), "vb" when
+ * Cloudflare marks the client a verified bot, and "" for everything else.
+ * The dashboard leaves every tagged row out of its counts.
+ */
+function automation(request, url) {
+  const cf = request.cf ?? {};
+  if (cf.botManagement?.verifiedBot) return "vb";
+  if (DATA_CENTRE_ASNS.has(Number(cf.asn))) return "dc";
+  if (url.searchParams.get("a") === "1") return "auto";
+  return "";
+}
+
+/**
  * Where a visit came from, as sent by the page: the referring site's host
  * name only ("google.com"), "(direct)" when there was none, and "" for a
  * page view that did not begin a visit. Anything that is not a plain host
@@ -170,6 +218,8 @@ export default {
         if (request.method === "POST" && env.REQUEST_STATS) {
           const geo = geography(request);
           const depth = readDepth(url);
+          // blob10 on every row: the automation tag (see automation()).
+          const bot = automation(request, url);
 
           // The Android and iOS apps report the same two things the
           // website does, from mobile/services/readingPingService.ts.
@@ -196,6 +246,7 @@ export default {
                 pagePath(url),
                 isDepth ? "" : pageLanguage(url),
                 isDepth ? "" : fromPath(url),
+                bot,
               ],
               // A depth row is not a screen view and must never be
               // counted as one, exactly as on the website.
@@ -212,7 +263,7 @@ export default {
             // sources, pages, languages, places -- is unaffected by it.
             if (depth >= 0) {
               env.REQUEST_STATS.writeDataPoint({
-                blobs: [geo.country, "web-depth", geo.colo, geo.city, geo.region, "", pagePath(url), ""],
+                blobs: [geo.country, "web-depth", geo.colo, geo.city, geo.region, "", pagePath(url), "", "", bot],
                 // double1 is 0: this row is not a page view and must
                 // never be counted as one. double3 carries the quarter.
                 doubles: [0, 0, depth],
@@ -226,7 +277,7 @@ export default {
               // blob6: the visit's source (see visitSource). blob7: the page
               // viewed (see pagePath). blob8: its language (see pageLanguage).
               // blob9: the page this one was reached from (see fromPath).
-              blobs: [geo.country, "web", geo.colo, geo.city, geo.region, visitSource(url), pagePath(url), pageLanguage(url), fromPath(url)],
+              blobs: [geo.country, "web", geo.colo, geo.city, geo.region, visitSource(url), pagePath(url), pageLanguage(url), fromPath(url), bot],
               // double1: one page view. double2: 1 when that view began a
               // visit, so SUM(double2 * _sample_interval) counts visits.
               doubles: [1, url.searchParams.get("v") === "1" ? 1 : 0],
@@ -255,7 +306,9 @@ export default {
           // blob1: country, blob2: path, blob3: edge colo, blob4: city,
           // blob5: region. City and region were appended after the first
           // deploy, so older rows read as empty strings there.
-          blobs: [geo.country, url.pathname, geo.colo, geo.city, geo.region],
+          // blob10: the automation tag (see automation()); 6 to 9 are
+          // the page-view fields, unused here.
+          blobs: [geo.country, url.pathname, geo.colo, geo.city, geo.region, "", "", "", "", automation(request, url)],
           // Analytics Engine samples under load; every query must sum
           // _sample_interval rather than count rows (see
           // docs/ANALYTICS.md). double1 is kept at 1 so that

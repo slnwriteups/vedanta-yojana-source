@@ -101,6 +101,15 @@ IP, no User-Agent, no cookie, no identifier. The Worker passes every
 request straight through to GitHub Pages and swallows any analytics
 error, so a failure here can never suppress an update prompt.
 
+Automated traffic: every row also carries a tag in `blob10` — `dc` when
+the connection comes from a data-centre or cloud network (Cloudflare's
+network number for it, checked against `DATA_CENTRE_ASNS` in the Worker
+and never stored), `auto` when the website's page found itself in an
+automated or crawler browser (it sends `a=1`; the browser's name stays in
+the browser), `vb` for a Cloudflare-verified bot, and empty otherwise.
+Count readers with `AND blob10 = ''`. Rows written before the tag existed
+read as empty.
+
 Why Analytics Engine rather than the built-in traffic dashboard: free-plan
 zone analytics is sampled and retained for days, which answers "where is
 traffic from right now" but cannot produce a trend line. Analytics Engine
