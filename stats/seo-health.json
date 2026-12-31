@@ -3330,6 +3330,27 @@
           "warnings": 1
         }
       }
+    },
+    {
+      "checkedAt": "2026-12-31T01:53:10.740Z",
+      "trigger": "deploy",
+      "pages": 595,
+      "errors": 0,
+      "warnings": 17,
+      "byCheck": {
+        "page weight": {
+          "errors": 0,
+          "warnings": 1
+        },
+        "title": {
+          "errors": 0,
+          "warnings": 15
+        },
+        "duplicate title": {
+          "errors": 0,
+          "warnings": 1
+        }
+      }
     }
   ]
 }
