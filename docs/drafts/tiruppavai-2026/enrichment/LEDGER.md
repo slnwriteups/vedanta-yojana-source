@@ -162,11 +162,15 @@ Total ledger rows: 111.
 
 | Item | Source (PDF / printed) | Tamil anchor (read on scan) | Type | Placement | Reader gain |
 |---|---|---|---|---|---|
-| 19-1 | 124 / 123 | "நம்மைப்போல் 'பொழுது விடிந்தது செய்வதென்?' என்று அஞ்சாமலும், இருட்டில் தேடவேண்டாமலும், விளக்கொளியிற் கிடந்து அவனுடைய முகத்தைக் கண்டு களிக்கப்பெற்ற இந்நப்பின்னை என்ன நோன்பு நோற்றாள் கொலோ?" | New contrast | P5 | Joins the lamps to the long run of dawn signs, Days 6–18 |
-| 19-2 | 125 / 124 | "தளிர், மலர், பஞ்சு, மெல்லிய கம்பளம், பட்டு என்னும் இவ்வைந்து வஸ்துக்களினால் செய்யப்பட்ட சயநம்"; "மெத்தென்ற என்று தனியே கூறியது … மென்மை படுக்கைக்கு விசேஷகுணமாதலால்" | Alternative reading | P6 | A physical image beside the list of qualities |
-| 19-3 | 125 / 124 | "'மலர்மார்பா!' என்றது … விகாஸம் … ஸம்ஸாரிகளுக்குக் கருமமடியாக வரும் விகாரங்கள் … எம்பெருமான் ஆச்ரித ஸம்ச்லேஷத்தில் விகாஸமுறுவது அவ்யபம்" | Doctrinal reconciliation | P7 | Unchanging Lord, real delight in His devotees |
+| 19-1 | 124 / 123 | "நம்மைப்போல் 'பொழுது விடிந்தது செய்வதென்?' என்று அஞ்சாமலும், இருட்டில் தேடவேண்டாமலும், விளக்கினொளியிற் கிடந்து க்ருஷ்ணன் முகத்தைக் கண்டு களிக்கப்பெறுகின்ற இந்நப்பின்னை என்ன நோன்பு நோற்றாள் கொலோ?" | New contrast | P5 | Joins the lamps to the long run of dawn signs, Days 6–18 |
+| 19-2 | 125 / 124 | "துளிர், மலர், பஞ்சு, மெல்லிய கம்பளம், பட்டு என்னும் இவ்வைந்து வஸ்துக்களினால் செய்யப்பட்ட சயநம்"; "மெத்தன்ன என்று தனியே கூறியது … மென்மை படுக்கைக்கு விசேஷகுணமாதலால்" | Alternative reading | P6 | A physical image beside the list of qualities |
+| 19-3 | 125 / 124 | "'மலர்மார்பா!' என்றது … விகாஸம் … ஸம்ஸாரிகளுக்குக் கருமமடியாக ஸங்கோசவிகாஸங்கள் வருவதுபோல் … எம்பெருமான் ஆச்ரித ஸம்ச்லேஷத்தில் விகாஸமுறுவது அவ்யபம்" | Doctrinal reconciliation | P7 | Unchanging Lord, real delight in His devotees |
 | 19-4 | 127 / 126 | "தத்துவம் அன்று தகவு என்பதற்கு இருவகையாகப் பொருள் கூறுவர்"; "தகவு தத்துவம் அன்று என இயைத்து …" | Alternative constructions | End of P11 | Shows the richness of the closing line |
 | 19-A | 126–127 / 125–126 | Kuṟuntokai; Tirukkuṟaḷ on pallor and pond moss | Archive only | Not in post | — |
+| 19-B1 | Anbil Ramaswamy, *Andal's Thiruppavai*, p. 60 | "kuththu viLakkeriyak": the mouse that brightened a lamp became queen of the Kāśi king | Illustration | End of P5, unattributed in the post | Even an unintended service bears fruit |
+| 19-B2 | Anbil Ramaswamy, p. 60 | "vaiththuk kitan^tha": poison at Pūtanā's breast, no swoon; won Nīḷā by wager; arm as pillow | Playful teasing | P7, after the malar mārbā reconciliation | The girls' affectionate banter |
+| 19-B3 | Anbil Ramaswamy, p. 61 | "eththanai pOthum": the creditor who stands, sits, then lies down in protest | Image | End of P9 | The girls' persistence |
+| 19-B4 | Anbil Ramaswamy, p. 61 | "thakavu", SvaapadEsam: the Āchārya, unlike the Lord, does not give by karma | Inner reading | End of P11, unattributed in the post | Why one appeals to the Āchārya |
 
 ## Day 20: Muppattu Mūvar  (publishAt 2027-01-04T06:30:00+05:30, status published)
 
